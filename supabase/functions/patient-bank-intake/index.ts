@@ -18,8 +18,9 @@ const getCorsHeaders = (req: Request) => {
 const reply = (req: Request, body: Record<string, unknown>, status = 200) =>
   new Response(JSON.stringify(body), {
     status,
-    headers: { ...getCorsHeaders(req), "Content-Type": "application/json" },
+    headers: { ...getCorsHeaders(req), "Content-Type": "application/json", "Cache-Control": "no-store" },
   });
+const caseIdPattern = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 const clean = (v: unknown, max: number) => typeof v === "string" ? v.trim().slice(0, max) : "";
 
 async function hashIp(ip: string, secret: string) {
@@ -39,15 +40,19 @@ Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return reply(req, { error: "Método no permitido." }, 405);
   try {
     const body = await req.json();
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return reply(req, { error: "El formato de la solicitud no es válido." }, 400);
+    }
     const name = clean(body.name, 100);
     const phone = clean(body.phone, 30);
+    const phoneDigits = phone.replace(/\D/g, "").length;
     const summary = clean(body.summary, 500);
     const area = clean(body.area, 80);
     const availability = clean(body.availability, 100);
     const source = body.source === "student" ? "student" : "patient";
 
     if (body.consent !== true) return reply(req, { error: "Necesitamos tu autorización para gestionar la solicitud." }, 400);
-    if (name.length < 2 || phone.replace(/\D/g, "").length < 6 || summary.length < 5) {
+    if (name.length < 2 || phoneDigits < 6 || phoneDigits > 15 || summary.length < 5) {
       return reply(req, { error: "Revisa el nombre, teléfono y descripción antes de enviar." }, 400);
     }
 
@@ -75,14 +80,15 @@ Deno.serve(async (req: Request) => {
       p_source: source,
       p_student_id: studentId,
     });
-    if (error) throw error;
+    if (error?.code === "P0001" && error.message === "Has enviado varias solicitudes. Inténtalo más tarde.") {
+      return reply(req, { error: error.message }, 429);
+    }
+    if (error || typeof data !== "string" || !caseIdPattern.test(data)) {
+      return reply(req, { error: "No pudimos confirmar el registro de la solicitud." }, 500);
+    }
     return reply(req, { ok: true, case_id: data });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "No se pudo procesar la solicitud.";
-    return reply(req, {
-      error: message.includes("varias solicitudes")
-        ? message
-        : "No pudimos registrar la solicitud. Revisa los datos e inténtalo nuevamente.",
-    }, 400);
+    if (error instanceof SyntaxError) return reply(req, { error: "El formato de la solicitud no es válido." }, 400);
+    return reply(req, { error: "No pudimos confirmar el registro de la solicitud." }, 500);
   }
 });
