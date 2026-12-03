@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { escape, navigationLinks, origin, page } from './public-shell.mjs';
 import { toolingRoutes } from './generate-herramientas.mjs';
 import { libraryMarkup, libraryRoute } from './public-library.mjs';
+import { opportunityHead, opportunityMarkup } from './public-opportunities.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -20,7 +21,7 @@ const areas = {
   universidad: ['Universidad de Cartagena', 'Guías para entender la oferta académica, preparar trámites y encontrar los servicios de la Universidad de Cartagena.'],
   cartagena: ['Vida estudiantil en Cartagena', 'Organiza tus desplazamientos, presupuesto y vida universitaria en Cartagena con fuentes que puedes consultar directamente.'],
   odontologia: ['Guías de odontología', 'Temas de estudio y recursos para complementar lo que aprendes en la Academia de OdontoUdeC.'],
-  oportunidades: ['Oportunidades para estudiantes', 'Consulta dónde se publican becas, formación y convocatorias, y cómo verificar si te puedes postular.'],
+  oportunidades: ['Oportunidades para estudiantes', 'Consulta becas, prácticas, formación y convocatorias con sus fuentes, fechas verificadas y guías de postulación.'],
   pacientes: ['Salud oral para pacientes', 'Información educativa para preparar una consulta odontológica y entender conceptos de salud oral.'],
   biblioteca: [libraryRoute.title, libraryRoute.description],
   actualidad: ['Actualidad universitaria', 'Canales para consultar avisos de la Universidad de Cartagena y novedades que afectan la vida estudiantil.']
@@ -41,8 +42,8 @@ const intro = (title, description) => `<header class="public-intro">
 <h1>${escape(title)}</h1>
 <p>${escape(description)}</p>
 </header>`;
-const list = items => `<ul class="public-list">${items.map(item =>
-  `<li><h2><a href="${escape(item.path)}">${escape(item.title)}</a></h2><p>${escape(item.description)}</p></li>`
+const list = (items, heading = 'h2') => `<ul class="public-list">${items.map(item =>
+  `<li><${heading}><a href="${escape(item.path)}">${escape(item.title)}</a></${heading}><p>${escape(item.description)}</p></li>`
 ).join('\n')}</ul>`;
 
 const guides = [];
@@ -94,6 +95,12 @@ for (const [area, [title, description]] of Object.entries(areas)) {
     add(libraryRoute, intro(title, description) + libraryMarkup(resources, items), {
       head: '<link rel="stylesheet" href="/assets/public-library.css">\n<script src="/assets/public-library.js" defer></script>'
     });
+    continue;
+  }
+  if (area === 'oportunidades') {
+    add({ path: areaPath(area), title, description },
+      intro(title, description) + opportunityMarkup() + '<h2>Guías para postularte</h2>' + list(items, 'h3'),
+      { head: opportunityHead });
     continue;
   }
   const programs = items.filter(item => item.slug?.startsWith('programa-'));

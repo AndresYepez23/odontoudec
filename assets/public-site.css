@@ -41,7 +41,8 @@
 .public-footer nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
 .public-search { display: flex; align-items: flex-end; gap: .65rem; flex-wrap: wrap; margin-block: 1.5rem; }
 .public-search label { display: grid; gap: .25rem; flex: 1 1 16rem; font-weight: 700; }
-.public-search input, .public-search button { font: inherit; min-height: 2.75rem; border-radius: .35rem; padding: .35rem .7rem; }
-.public-search input { width: 100%; border: 1px solid #807289; }
+.public-search input, .public-search select, .public-search button { font: inherit; min-height: 2.75rem; border-radius: .35rem; padding: .35rem .7rem; }
+.public-search input, .public-search select { width: 100%; border: 1px solid #807289; }
+.public-search select { background: #fff; color: var(--public-ink); }
 .public-search button { background: #32105f; color: #fff; border: 1px solid #32105f; cursor: pointer; }
 .public-share { margin-top: 1.5rem; }

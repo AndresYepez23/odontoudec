@@ -1,0 +1,53 @@
+#opportunity-filters[hidden], #opportunity-list [hidden] { display: none; }
+
+#opportunity-list .opportunity-label {
+  color: #54218b;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+#opportunity-list dl {
+  display: grid;
+  gap: .4rem;
+  margin: .6rem 0;
+}
+
+#opportunity-list dl div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 12rem) minmax(0, 1fr);
+  gap: .3rem .75rem;
+}
+
+#opportunity-list dt { font-weight: 700; }
+#opportunity-list dd { margin: 0; }
+
+#opportunity-list .opportunity-source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .8rem;
+  font-size: .9rem;
+}
+
+[data-opportunity-reminder] {
+  min-height: 2.75rem;
+  padding: .35rem .7rem;
+  border: 1px solid #54218b;
+  border-radius: .35rem;
+  background: #fff;
+  color: #54218b;
+  font: inherit;
+  cursor: pointer;
+}
+
+.opportunity-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+@media (max-width: 32rem) {
+  #opportunity-list dl div { grid-template-columns: 1fr; }
+}

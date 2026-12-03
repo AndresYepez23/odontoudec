@@ -1,0 +1,101 @@
+[
+  {
+    "id": "cartageneidad-accion-2026",
+    "title": "Cartageneidad en acción 2026",
+    "type": "cultura",
+    "organizer": "Escuela de Gobierno y Liderazgo de Cartagena y Corporación Universitaria Rafael Núñez",
+    "description": "Convocatoria para que organizaciones del Distrito presenten iniciativas de cultura ciudadana en sus comunidades.",
+    "requirements": "La postulación es de la organización. Revisa las categorías admitidas, los requisitos jurídicos y la forma de acreditar experiencia de trabajo en la zona.",
+    "location": "Distrito de Cartagena, incluidas sus zonas rurales",
+    "mode": "Radicación virtual",
+    "opens": "2026-11-30",
+    "closes": "2026-12-04T17:00:00-05:00",
+    "url": "https://www.cartagena.gov.co/sites/default/files/2026-12/T%C3%89RMINOS%20DE%20REFERENCIA%20CONVOCATORIA%20P%C3%9ABLICA%20ICC%20CARTAGENEIDAD%20EN%20ACCI%C3%93N%20INICIATIVAS%20QUE%20TRANSFORMAN.pdf#page=14",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "icetex-tu-eliges-2027-1",
+    "title": "Crédito de pregrado ICETEX 2027-1 · Tú Eliges 30 %",
+    "type": "financiacion",
+    "organizer": "ICETEX",
+    "description": "Calendario de solicitud de un crédito educativo. La entidad puede cerrar el formulario antes de la fecha prevista si se agotan los recursos.",
+    "requirements": "Consulta la línea correspondiente a tu programa, los requisitos de admisión y los documentos de evaluación. El trámite está sujeto a aprobación.",
+    "location": "Colombia",
+    "mode": "Solicitud virtual",
+    "opens": "2026-11-03",
+    "closes": "2026-12-04T23:59:00-05:00",
+    "confirmAvailability": true,
+    "url": "https://politecnicojic.edu.co/images/downloads/docs/2026/comunicado-apertura-convocatoria-2027-1.pdf#page=2",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "mi-primera-chamba-2027-1",
+    "title": "Mi Primera Chamba · Primer semestre de 2027",
+    "type": "practicas",
+    "organizer": "Alcaldía Mayor de Cartagena de Indias",
+    "description": "Prácticas laborales en dependencias del Distrito. Las inscripciones finalizaron y la Alcaldía publica las fechas de preselección en el cronograma.",
+    "requirements": "La convocatoria se dirigió a jóvenes de 18 a 28 años residentes en Cartagena. Consulta los perfiles de práctica y los soportes del programa.",
+    "location": "Cartagena de Indias",
+    "mode": "Inscripción virtual",
+    "opens": "2026-10-13",
+    "closes": "2026-11-20",
+    "url": "https://cartagena.gov.co/convocatorias/convocatoria-mi-primera-chamba-primer-semestre-2027-para-vinculacion-practicantes-laborales-reconocimiento-subsidio-transporte-alimentacion-alcaldia-mayor-artagena-indias-dt-c-15668",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "la-u-a-tu-localidad-2027-1",
+    "title": "La U a tu Localidad · Becas Cartagena 500 Años 2027-1",
+    "type": "financiacion",
+    "organizer": "Secretaría de Educación Distrital de Cartagena",
+    "description": "Oferta de programas tecnológicos vinculada a la convocatoria distrital de 2027-1. Consulta la fase de legalización y firma de garantías si ya te postulaste.",
+    "requirements": "Revisa la población destinataria, los programas de cada sede y las condiciones de financiación en los términos enlazados por el Distrito.",
+    "location": "Pasacaballos y Barú",
+    "mode": "Formación presencial o a distancia, según programa",
+    "opens": "2026-10-19",
+    "closes": "2026-11-05",
+    "url": "https://cartagena.gov.co/noticias/como-iniciativa-gobierno-alcalde-dumek-turbay-mas-350-cupos-educacion-superior-llegan-pasacaballos-baru-el-programa-u-tu-localidad",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "becas-exterior-icetex",
+    "title": "Becas para estudios en el exterior",
+    "type": "becas",
+    "organizer": "ICETEX",
+    "description": "Buscador del Sistema Nacional de Información de Becas y Créditos Educativos. Puedes filtrar por país, nivel académico y tipo de oferta.",
+    "requirements": "Comprueba en cada ficha el perfil, los documentos, el idioma, los costos cubiertos y la fecha de cierre.",
+    "url": "https://snibce.icetex.gov.co/",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "formacion-betowa-sena",
+    "title": "Oferta de formación del SENA",
+    "type": "formacion",
+    "organizer": "Servicio Nacional de Aprendizaje (SENA)",
+    "description": "Consulta el catálogo Betowa para conocer cursos y programas por área, duración y región.",
+    "requirements": "Abre la ficha del programa para comprobar edad, nivel de formación, fechas y condiciones de inscripción.",
+    "mode": "Virtual o presencial, según programa",
+    "url": "https://betowa.sena.edu.co/oferta",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "investigacion-adaggio",
+    "title": "Convocatorias de investigación y semilleros",
+    "type": "investigacion",
+    "organizer": "Universidad de Cartagena",
+    "description": "ADAGGIO reúne llamados de investigación, formación y financiación. El portal distingue procesos abiertos, en revisión y cerrados.",
+    "requirements": "Consulta si la convocatoria admite postulaciones individuales o exige el respaldo de un grupo, semillero o docente.",
+    "url": "https://adaggio.unicartagena.edu.co/",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "convocatorias-cultura-ipcc",
+    "title": "Convocatorias culturales del IPCC",
+    "type": "cultura",
+    "organizer": "Instituto de Patrimonio y Cultura de Cartagena",
+    "description": "Canal para consultar bases de estímulos, certámenes y actividades del sector cultural de Cartagena.",
+    "requirements": "Comprueba los términos de cada convocatoria y revisa si corresponde inscribirse como persona, colectivo u organización.",
+    "location": "Cartagena de Indias",
+    "url": "https://convocatorias.ipcc.gov.co/",
+    "verified": "2026-12-03"
+  }
+]

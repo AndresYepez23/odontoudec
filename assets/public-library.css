@@ -1,15 +1,5 @@
 #library-filters[hidden], #library-resources [hidden] { display: none; }
 
-#library-filters select {
-  min-height: 2.75rem;
-  border: 1px solid #807289;
-  border-radius: .35rem;
-  padding: .35rem .7rem;
-  background: #fff;
-  color: #292235;
-  font: inherit;
-}
-
 #library-filters .library-saved-filter {
   display: flex;
   gap: .5rem;
