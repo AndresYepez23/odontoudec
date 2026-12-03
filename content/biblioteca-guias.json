@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "leer-criticamente-un-articulo",
+    "area": "biblioteca",
+    "title": "Cómo leer críticamente un artículo científico",
+    "description": "Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones.",
+    "reviewedAt": "2026-12-03",
+    "sections": [
+      {
+        "title": "Resume la pregunta y el diseño",
+        "paragraphs": ["Escribe en una frase a quién estudiaron, qué midieron y qué querían averiguar. Busca esa información en los métodos. La forma de evaluar el artículo cambia si se trata de un ensayo, un estudio observacional o una revisión sistemática. Selecciona la lista de verificación que corresponda al diseño."]
+      },
+      {
+        "title": "Sigue el resultado desde los métodos",
+        "paragraphs": ["Elige el resultado principal y comprueba cómo lo definieron. Anota el número de participantes analizados, los valores comparados y sus intervalos de confianza si se informan. En las tablas, comprueba el denominador antes de comparar porcentajes. Lee qué pérdidas o datos faltantes reportaron los autores."]
+      },
+      {
+        "title": "Prepara una discusión para clase",
+        "paragraphs": ["Lleva una nota con la pregunta, un resultado expresado en tus palabras y una limitación que afecte su interpretación. Separa el resultado que reporta el estudio de cualquier aplicación que propongas. Si el artículo estudió una población distinta de la de tu pregunta, explica esa diferencia en la discusión."]
+      }
+    ],
+    "sources": [
+      {"label": "CASP · Listas de lectura crítica", "url": "https://casp-uk.net/casp-tools-checklists/"},
+      {"label": "EQUATOR Network · Biblioteca de guías de reporte", "url": "https://www.equator-network.org/library/"}
+    ]
+  },
+  {
+    "slug": "organizar-referencias-con-zotero",
+    "area": "biblioteca",
+    "title": "Organiza tus referencias académicas con Zotero",
+    "description": "Crea una colección por trabajo, revisa los metadatos importados y comparte una bibliografía verificable.",
+    "reviewedAt": "2026-12-03",
+    "sections": [
+      {
+        "title": "Crea una colección por trabajo",
+        "paragraphs": ["Abre una colección con el nombre del proyecto y guarda allí los artículos que consultarás. Añade etiquetas para tareas como «por leer», «revisar métodos» o «citado». Puedes usar la misma referencia en varias colecciones sin crear una entrada adicional."]
+      },
+      {
+        "title": "Comprueba lo que se importó",
+        "paragraphs": ["Desde la página del artículo guarda la referencia con el conector o añade su DOI. Compara el registro con la ficha del editor y corrige autores, tipo de documento, revista, año, páginas y DOI cuando haga falta. Usa la vista de duplicados para revisar registros que parecen corresponder al mismo artículo."]
+      },
+      {
+        "title": "Entrega la bibliografía",
+        "paragraphs": ["Selecciona el estilo solicitado por tu docente. Genera la bibliografía desde Zotero o con su complemento para el procesador de texto. Antes de entregar, compara varias entradas con la fuente y verifica que las citas del documento tengan su referencia. Si compartes un archivo de referencias, revisa antes qué campos y notas vas a exportar."]
+      }
+    ],
+    "sources": [
+      {"label": "Zotero · Guía de inicio", "url": "https://www.zotero.org/support/quick_start_guide"},
+      {"label": "Zotero · Detección de duplicados", "url": "https://www.zotero.org/support/duplicate_detection"}
+    ]
+  },
+  {
+    "slug": "encontrar-texto-completo-academico",
+    "area": "biblioteca",
+    "title": "Cómo encontrar el texto completo de un artículo",
+    "description": "Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar.",
+    "reviewedAt": "2026-12-03",
+    "sections": [
+      {
+        "title": "Confirma que encontraste la referencia correcta",
+        "paragraphs": ["Copia el DOI o el título completo y comprueba autores, revista y año. Si una base muestra solo el resumen, abre el enlace que apunta al editor o al repositorio. Así puedes distinguir el registro bibliográfico del artículo que vas a leer."]
+      },
+      {
+        "title": "Prueba repositorios y acceso institucional",
+        "paragraphs": ["En biomedicina, revisa si PubMed enlaza una copia en PubMed Central. También puedes buscar el título en un repositorio académico o en SciELO. Si el acceso está restringido, consulta el portal de bases de datos de la Universidad de Cartagena y verifica los requisitos de ingreso."]
+      },
+      {
+        "title": "Registra la versión y las condiciones de uso",
+        "paragraphs": ["Anota si el documento corresponde a un manuscrito aceptado o a la versión publicada. Conserva el DOI y el enlace de origen. Para compartirlo con tu grupo de estudio, envía la dirección del editor o el repositorio. Consulta la licencia del documento antes de redistribuir el archivo."]
+      }
+    ],
+    "sources": [
+      {"label": "PubMed · Ayuda sobre búsqueda y texto completo", "url": "https://pubmed.ncbi.nlm.nih.gov/help/"},
+      {"label": "PubMed Central · Acerca del repositorio", "url": "https://pmc.ncbi.nlm.nih.gov/about/intro/"},
+      {"label": "Universidad de Cartagena · Portal de bases de datos", "url": "https://bdmenu.unicartagenaproxy.elogim.com/"}
+    ]
+  }
+]

@@ -3,6 +3,7 @@ import { readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { escape, navigationLinks, origin, page } from './public-shell.mjs';
 import { toolingRoutes } from './generate-herramientas.mjs';
+import { libraryMarkup, libraryRoute } from './public-library.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -21,6 +22,7 @@ const areas = {
   odontologia: ['Guías de odontología', 'Temas de estudio y recursos para complementar lo que aprendes en la Academia de OdontoUdeC.'],
   oportunidades: ['Oportunidades para estudiantes', 'Consulta dónde se publican becas, formación y convocatorias, y cómo verificar si te puedes postular.'],
   pacientes: ['Salud oral para pacientes', 'Información educativa para preparar una consulta odontológica y entender conceptos de salud oral.'],
+  biblioteca: [libraryRoute.title, libraryRoute.description],
   actualidad: ['Actualidad universitaria', 'Canales para consultar avisos de la Universidad de Cartagena y novedades que afectan la vida estudiantil.']
 };
 const areaPath = area => `/${area}.html`;
@@ -72,10 +74,10 @@ const existing = [
 routes.push(...existing);
 
 const supplemental = {
-  odontologia: [...existing.slice(1, 4), existing.at(-1)],
+  odontologia: [...existing.slice(1, 4), libraryRoute, existing.at(-1)],
   universidad: [
     { path: '/#agenda', title: 'Calendario de la comunidad', description: 'Agenda compartida por estudiantes. Confirma las fechas con la dependencia o asignatura correspondiente.' },
-    { path: '/#biblioteca', title: 'Biblioteca estudiantil', description: 'Accede a los recursos académicos y a las opciones de aporte de materiales.' }
+    libraryRoute
   ],
   actualidad: [
     { path: '/#anuncios', title: 'Avisos de OdontoUdeC', description: 'Consulta los avisos publicados en la portada de la comunidad.' },
@@ -87,6 +89,13 @@ const supplemental = {
 
 for (const [area, [title, description]] of Object.entries(areas)) {
   const items = [...guides.filter(guide => guide.area === area), ...(supplemental[area] || [])];
+  if (area === 'biblioteca') {
+    const resources = JSON.parse(read('content/biblioteca/recursos.json'));
+    add(libraryRoute, intro(title, description) + libraryMarkup(resources, items), {
+      head: '<link rel="stylesheet" href="/assets/public-library.css">\n<script src="/assets/public-library.js" defer></script>'
+    });
+    continue;
+  }
   const programs = items.filter(item => item.slug?.startsWith('programa-'));
   const topics = items.filter(item => !item.slug?.startsWith('programa-'));
   const titleMarkup = area === 'universidad' ? '<h2>Trámites y servicios</h2>' : '';

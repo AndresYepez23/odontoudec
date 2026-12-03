@@ -15,6 +15,11 @@
     "description": "Canales para consultar avisos de la Universidad de Cartagena y novedades que afectan la vida estudiantil."
   },
   {
+    "path": "/biblioteca.html",
+    "title": "Biblioteca académica",
+    "description": "Recursos de odontología, investigación y Universidad de Cartagena. Filtra por tema, tipo de recurso o disponibilidad."
+  },
+  {
     "path": "/cartagena.html",
     "title": "Vida estudiantil en Cartagena",
     "description": "Organiza tus desplazamientos, presupuesto y vida universitaria en Cartagena con fuentes que puedes consultar directamente."
@@ -83,6 +88,11 @@
     "path": "/herramientas/tareas.html",
     "title": "Organizador de tareas",
     "description": "Crea una lista de tareas y marca los pendientes que termines."
+  },
+  {
+    "path": "/herramientas/tarjetas.html",
+    "title": "Tarjetas de estudio",
+    "description": "Crea preguntas y respuestas para practicar de memoria y repasa tus tarjetas desde el mismo navegador."
   },
   {
     "path": "/herramientas/temporizador.html",
@@ -155,6 +165,16 @@
     "description": "Reconoce señales que conviene comentar con el equipo odontológico y reúne información útil sobre el sangrado."
   },
   {
+    "path": "/lectura-encontrar-texto-completo-academico.html",
+    "title": "Cómo encontrar el texto completo de un artículo",
+    "description": "Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar."
+  },
+  {
+    "path": "/lectura-leer-criticamente-un-articulo.html",
+    "title": "Cómo leer críticamente un artículo científico",
+    "description": "Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones."
+  },
+  {
     "path": "/lectura-matricula-y-admisiones.html",
     "title": "De la admisión a la matrícula en Unicartagena",
     "description": "Organiza resultados, documentos y comprobantes para tramitar tu ingreso a la Universidad de Cartagena."
@@ -163,6 +183,11 @@
     "path": "/lectura-odontogenesis-para-estudiar.html",
     "title": "Odontogénesis y origen de los tejidos dentales",
     "description": "Organiza el desarrollo dental en un esquema que conecte el órgano del esmalte, la papila y el folículo."
+  },
+  {
+    "path": "/lectura-organizar-referencias-con-zotero.html",
+    "title": "Organiza tus referencias académicas con Zotero",
+    "description": "Crea una colección por trabajo, revisa los metadatos importados y comparte una bibliografía verificable."
   },
   {
     "path": "/lectura-periodonto-ubicacion-y-funcion.html",
