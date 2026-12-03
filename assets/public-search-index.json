@@ -60,6 +60,11 @@
     "description": "Averigua qué promedio necesitas en las evaluaciones pendientes para llegar a tu meta."
   },
   {
+    "path": "/herramientas/planificador-estudio.html",
+    "title": "Planificador semanal de estudio",
+    "description": "Organiza sesiones de estudio por semana, calcula el tiempo previsto y marca las que completes."
+  },
+  {
     "path": "/herramientas/presupuesto.html",
     "title": "Calculadora de presupuesto estudiantil",
     "description": "Compara tus ingresos y gastos en pesos colombianos para planear el mes."
@@ -78,6 +83,11 @@
     "path": "/herramientas/referencias-vancouver.html",
     "title": "Generador de referencias Vancouver",
     "description": "Da formato Vancouver a la referencia de un artículo de revista usando la abreviatura de la publicación."
+  },
+  {
+    "path": "/herramientas/registro-gastos.html",
+    "title": "Registro mensual de gastos",
+    "description": "Registra gastos en pesos colombianos y consulta el total de cada mes sin iniciar sesión."
   },
   {
     "path": "/herramientas/simulador-semestre.html",

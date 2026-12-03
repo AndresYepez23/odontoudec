@@ -43,6 +43,18 @@ const scheduleFields = rows('Clase',
   '<label class="tools-field">Hora de inicio<input type="time" name="row-start" required></label><label class="tools-field">Hora de fin<input type="time" name="row-end" required></label>',
   1);
 
+const recordsFields = ({ inputLabel, amount, submit, periodType, periodLabel, empty, category = '' }) => `<fieldset class="tools-flash-fields" disabled>
+${text('description', inputLabel, true, 100)}
+<label class="tools-field">Fecha<input type="date" name="date" required></label>
+${amount}${category}
+<button class="tools-button" type="submit">${submit}</button>
+<label class="tools-field">${periodLabel}<input type="${periodType}" name="period"></label>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<p data-summary role="status"></p>
+<p data-empty>${empty}</p>
+<ul class="tools-tasks tools-records" data-entries></ul>`;
+
 const tools = [
   {
     slug: 'calculadora-notas',
@@ -156,6 +168,39 @@ const tools = [
     example: 'Agrega «Confirmar el horario de la monitoría», «Revisar requisitos de la convocatoria» y «Preparar instrumental para la práctica».',
     fields: `${form('<label class="tools-field">Nueva tarea<input type="text" name="task" maxlength="180" autocomplete="off" required></label>', 'Agregar tarea')}
 <p data-empty>No tienes tareas en la lista.</p><ul class="tools-tasks" data-tasks aria-label="Tareas"></ul>`
+  },
+  {
+    slug: 'planificador-estudio',
+    title: 'Planificador semanal de estudio',
+    category: 'Organización personal',
+    heading: 'Organiza tus sesiones',
+    module: 'herramientas-registros.mjs',
+    description: 'Organiza sesiones de estudio por semana, calcula el tiempo previsto y marca las que completes.',
+    explanation: 'Asigna una fecha y una duración a cada sesión. Selecciona cualquier día para ver su semana, de lunes a domingo. El plan se guarda en este navegador cuando el almacenamiento local está disponible.',
+    example: 'Programa 45 minutos para repasar anatomía el lunes y 30 minutos de ejercicios el miércoles. Tendrás 75 minutos previstos esa semana.',
+    fields: recordsFields({
+      inputLabel: 'Tema o actividad',
+      amount: numeric('amount', 'Duración en minutos', { min: 1, max: 720, step: '1' }),
+      submit: 'Agregar sesión', periodType: 'date', periodLabel: 'Ver semana de esta fecha',
+      empty: 'Todavía no hay sesiones para esta semana.'
+    })
+  },
+  {
+    slug: 'registro-gastos',
+    title: 'Registro mensual de gastos',
+    category: 'Organización personal',
+    heading: 'Anota tus gastos',
+    module: 'herramientas-registros.mjs',
+    description: 'Registra gastos en pesos colombianos y consulta el total de cada mes sin iniciar sesión.',
+    explanation: 'Anota el valor en pesos enteros y la categoría de cada gasto. Elige un mes para consultar sus movimientos y su total. Los registros se guardan en este navegador. Evita incluir nombres, cuentas o datos bancarios.',
+    example: 'Un viaje de 3.500 COP y un almuerzo de 12.000 COP en el mismo mes suman 15.500 COP.',
+    fields: recordsFields({
+      inputLabel: 'Concepto del gasto',
+      amount: numeric('amount', 'Valor en pesos colombianos', { min: 1, max: 999999999, step: '1' }),
+      category: '<label class="tools-field">Categoría<select name="category"><option>Alimentación</option><option>Transporte</option><option>Materiales</option><option>Alojamiento</option><option>Otro</option></select></label>',
+      submit: 'Agregar gasto', periodType: 'month', periodLabel: 'Ver mes',
+      empty: 'Todavía no hay gastos para este mes.'
+    })
   },
   {
     slug: 'tarjetas',

@@ -109,3 +109,5 @@
 .tools-flash-card [data-flash-question], .tools-flash-card [data-flash-answer] { white-space: pre-wrap; }
 .tools-flash-card [data-flash-answer] { border-top: 1px solid #ded2e7; padding-top: .5rem; }
 .tools-flash-position { color: #564761; font-size: .9rem; font-weight: 700; }
+.tools-records .tools-task > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.tools-records .tools-task > button { flex-shrink: 0; }
