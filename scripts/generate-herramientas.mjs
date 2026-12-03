@@ -1,0 +1,221 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { page } from './public-shell.mjs';
+import { scheduleDays } from '../assets/herramientas-academicas.mjs';
+
+const hub = {
+  path: '/herramientas.html',
+  title: 'Herramientas estudiantiles',
+  description: 'Calcula notas, organiza tus tareas y prepara tu presupuesto con herramientas gratuitas de OdontoUdeC.'
+};
+
+const numeric = (name, label, { min = 0, max, step = '0.01', value } = {}) =>
+  `<label class="tools-field">${label}<input type="number" name="${name}" inputmode="${step === '1' ? 'numeric' : 'decimal'}" min="${min}"${max === undefined ? '' : ` max="${max}"`} step="${step}"${value === undefined ? '' : ` value="${value}"`} required></label>`;
+
+const maxGrade = numeric('maximum', 'Nota máxima de tu escala', { min: 0.01, max: 1000 });
+const targetGrade = numeric('target', 'Nota final que quieres alcanzar', { max: 1000 });
+const grade = numeric('row-grade', 'Nota', { max: 1000 });
+const credit = numeric('row-weight', 'Créditos', { min: 0.01, max: 1000 });
+const weight = numeric('row-weight', 'Peso (%)', { min: 0.01, max: 100 });
+const form = (fields, action = 'Calcular') => `${fields}<button class="tools-button" type="submit">${action}</button><div class="tools-result" data-result role="status"></div>`;
+
+const rows = (legend, fields, minimum = 2) => `<div class="tools-rows" data-rows data-min="${minimum}"></div>
+<template data-row-template><fieldset class="tools-row"><legend>${legend}</legend>${fields}
+<button class="tools-button secondary" type="button" data-remove-row>Quitar</button></fieldset></template>
+<button class="tools-button secondary" type="button" data-add-row>Agregar ${legend.toLowerCase()}</button>`;
+
+const text = (name, label, required = false, length = 160) =>
+  `<label class="tools-field">${label}<input type="text" name="${name}" maxlength="${length}"${required ? ' required' : ''}></label>`;
+
+const authors = rows('Autor', text('row-surname', 'Apellidos', true) + text('row-initials', 'Iniciales (ejemplo, AM)', true, 25), 1);
+const referenceFields = (journalLabel) => form(authors +
+  numeric('year', 'Año de publicación', { min: 1000, max: 9999, step: '1' }) +
+  text('title', 'Título del artículo', true, 300) +
+  text('journal', journalLabel, true) +
+  text('volume', 'Volumen', false, 20) +
+  text('issue', 'Número', false, 20) +
+  text('pages', 'Páginas o número de artículo', false, 35) +
+  text('doi', 'DOI (opcional)', false, 200), 'Generar referencia');
+
+const scheduleFields = rows('Clase',
+  text('row-class', 'Asignatura o actividad', true, 100) +
+  `<label class="tools-field">Día<select name="row-day">${scheduleDays.map((day, index) => `<option value="${index}">${day}</option>`).join('')}</select></label>` +
+  '<label class="tools-field">Hora de inicio<input type="time" name="row-start" required></label><label class="tools-field">Hora de fin<input type="time" name="row-end" required></label>',
+  1);
+
+const tools = [
+  {
+    slug: 'calculadora-notas',
+    title: 'Calculadora de notas',
+    category: 'Rendimiento académico',
+    description: 'Combina las notas y porcentajes de una asignatura para obtener tu nota final.',
+    explanation: 'Multiplica cada nota por su peso, suma los productos y divide entre 100. Los pesos deben sumar 100 %. Usa la escala de tu asignatura.',
+    example: 'En una escala de 0 a 5, una nota de 4 con peso de 40 % y una de 3 con peso de 60 % dan una nota final de 3,4.',
+    fields: form(maxGrade + rows('Evaluación', grade + weight))
+  },
+  {
+    slug: 'promedio-ponderado',
+    title: 'Calculadora de promedio ponderado',
+    category: 'Rendimiento académico',
+    description: 'Calcula el promedio de tus asignaturas según los créditos de cada una.',
+    explanation: 'Cada nota se multiplica por los créditos de su asignatura. Se suman esos productos y se dividen entre el total de créditos ingresados. Incluye las materias que correspondan según tu reglamento.',
+    example: 'En una escala de 0 a 5, una nota de 4 en una asignatura de 3 créditos y una de 3 en otra de 2 créditos dan un promedio de 3,6.',
+    fields: form(maxGrade + rows('Asignatura', grade + credit, 1))
+  },
+  {
+    slug: 'nota-necesaria',
+    title: 'Calculadora de nota necesaria',
+    category: 'Rendimiento académico',
+    description: 'Averigua qué promedio necesitas en las evaluaciones pendientes para llegar a tu meta.',
+    explanation: 'Ingresa únicamente las evaluaciones que ya tienen nota. La herramienta resta su aporte de tu meta y divide el resultado por la proporción pendiente. Si hay varias evaluaciones pendientes, el resultado es su promedio ponderado necesario.',
+    example: 'Si llevas 3,5 en el 60 % de una asignatura y tu meta es 4 en una escala de 0 a 5, necesitas 4,75 en el 40 % pendiente.',
+    fields: form(maxGrade + targetGrade + rows('Evaluación calificada', grade + weight, 1))
+  },
+  {
+    slug: 'simulador-semestre',
+    title: 'Simulador de promedio semestral',
+    category: 'Rendimiento académico',
+    description: 'Compara dos escenarios de notas y observa cuánto cambiaría tu promedio del semestre.',
+    explanation: 'Usa los mismos créditos en ambos escenarios. Para las asignaturas que ya terminaron, repite la nota. Para las pendientes, escribe la nota esperada en cada escenario.',
+    example: 'Si en una materia de 4 créditos propones 3,5 y 4,5, y en otra de 2 créditos mantienes 4 en ambos escenarios, los promedios serán 3,67 y 4,33.',
+    fields: form(maxGrade + rows('Asignatura', numeric('row-first', 'Nota del escenario A', { max: 1000 }) + numeric('row-second', 'Nota del escenario B', { max: 1000 }) + credit, 1), 'Comparar escenarios')
+  },
+  {
+    slug: 'asistencia',
+    title: 'Calculadora de asistencia',
+    category: 'Rendimiento académico',
+    description: 'Compara tus asistencias con una meta que puedes configurar.',
+    explanation: 'Divide tus asistencias entre el total de sesiones del período que elegiste. Para calcular el mínimo de sesiones de una meta, multiplica el total por su porcentaje y redondea hacia arriba. Usa el mismo período para ambos conteos.',
+    example: 'En 16 sesiones, una meta del 80 % requiere por lo menos 13 asistencias.',
+    fields: form(numeric('total', 'Sesiones del período', { min: 1, max: 10000, step: '1' }) + numeric('attended', 'Sesiones asistidas', { max: 10000, step: '1' }) + numeric('goal', 'Meta de asistencia (%)', { max: 100 }))
+  },
+  {
+    slug: 'presupuesto',
+    title: 'Calculadora de presupuesto estudiantil',
+    category: 'Organización personal',
+    description: 'Compara tus ingresos y gastos en pesos colombianos para planear el mes.',
+    explanation: 'Incluye ingresos y gastos del mismo período. El saldo es la diferencia entre los ingresos y el total de gastos. Un saldo negativo indica cuánto falta para cubrir los gastos previstos.',
+    example: 'Con ingresos de $850.000 y gastos de $400.000 en alojamiento, $150.000 en transporte y $240.000 en comida, quedan $60.000.',
+    fields: form(numeric('income', 'Ingresos del mes (COP)', { max: 1_000_000_000 }) + rows('Gasto', '<label class="tools-field">Concepto (opcional)<input type="text" maxlength="100" autocomplete="off"></label>' + numeric('row-expense', 'Valor (COP)', { max: 1_000_000_000 }), 1))
+  },
+  {
+    slug: 'dias-academicos',
+    title: 'Contador de días académicos',
+    category: 'Organización personal',
+    description: 'Cuenta los días de lunes a viernes entre dos fechas y descuenta las fechas sin clase.',
+    explanation: 'Se incluyen las dos fechas del intervalo. Para excluir un festivo, receso o día sin clase que caiga de lunes a viernes, agrega su fecha. Consulta el calendario oficial para saber qué días debes descontar.',
+    example: 'Del lunes 7 al domingo 13 de diciembre de 2026 hay siete días calendario y cinco entre semana. Al descontar el martes 8, quedan cuatro entre semana.',
+    fields: form('<label class="tools-field">Fecha inicial<input type="date" name="start" required></label><label class="tools-field">Fecha final<input type="date" name="end" required></label>' + rows('Fecha sin clase', '<label class="tools-field">Fecha<input type="date" name="row-exclusion" required></label>', 0))
+  },
+  {
+    slug: 'horario',
+    title: 'Generador de horario semanal',
+    category: 'Organización personal',
+    description: 'Ordena tus clases por día y hora y comprueba si hay cruces entre actividades.',
+    explanation: 'Agrega una fila por sesión. Si una asignatura se reúne en varios días, registra cada sesión por separado. Los cruces se señalan cuando dos sesiones del mismo día tienen tiempo en común; una clase puede empezar justo cuando termina la anterior.',
+    example: 'Una clase el lunes de 08:00 a 10:00 y una monitoría el lunes de 09:00 a 11:00 se cruzan. Una actividad que comienza a las 10:00 puede ir después de la primera clase.',
+    fields: form(scheduleFields, 'Organizar horario')
+  },
+  {
+    slug: 'referencias-apa',
+    title: 'Generador de referencias APA',
+    category: 'Escritura académica',
+    description: 'Da formato APA 7 a la referencia de un artículo de revista con sus autores, año y datos de publicación.',
+    explanation: 'Ingresa cada autor en el orden del artículo. Conserva los apellidos, tildes y mayúsculas del original. Escribe el nombre completo de la revista y el título del artículo con las mayúsculas indicadas por APA. El DOI puede ingresarse como identificador o enlace.',
+    example: 'Como modelo de formato, una referencia sigue este orden: Apellido, A. A. (Año). Título del artículo. Nombre de la revista, volumen(número), páginas. https://doi.org/DOI',
+    fields: referenceFields('Nombre completo de la revista')
+  },
+  {
+    slug: 'referencias-vancouver',
+    title: 'Generador de referencias Vancouver',
+    category: 'Escritura académica',
+    description: 'Da formato Vancouver a la referencia de un artículo de revista usando la abreviatura de la publicación.',
+    explanation: 'Ingresa los autores en el orden del artículo y usa la abreviatura de la revista indicada en el catálogo de la NLM. Esta variante usa los seis primeros autores y «et al.» si hay más. Si tu revista exige una variante, adapta el resultado a sus instrucciones.',
+    example: 'Como modelo de formato, una referencia sigue este orden: Apellido AA. Título del artículo. Abrev Rev. Año;volumen(número):páginas. doi: DOI.',
+    fields: referenceFields('Abreviatura de la revista')
+  },
+  {
+    slug: 'temporizador',
+    title: 'Temporizador de concentración',
+    category: 'Organización personal',
+    description: 'Configura un bloque de concentración con un temporizador que puedes pausar y reanudar.',
+    explanation: 'Elige la duración del bloque antes de comenzar. Puedes pausarlo, reanudarlo o reiniciarlo. Mantén esta página abierta para conservar el temporizador.',
+    example: 'Configura 25 minutos para leer un capítulo. Cuando termine el bloque, elige la duración del descanso y vuelve a iniciar.',
+    fields: `${numeric('minutes', 'Duración en minutos', { min: 1, max: 180, step: '1', value: 25 })}
+<div class="tools-timer" data-timer role="timer" aria-live="off">25:00</div>
+<div class="tools-actions"><button class="tools-button" type="submit" data-start>Iniciar</button>
+<button class="tools-button secondary" type="button" data-reset>Reiniciar</button></div>
+<div class="tools-result" data-result role="status"></div>`
+  },
+  {
+    slug: 'tareas',
+    title: 'Organizador de tareas',
+    category: 'Organización personal',
+    description: 'Crea una lista de tareas y marca los pendientes que termines.',
+    explanation: 'Las tareas se guardan en este navegador cuando está disponible el almacenamiento local. Elimina una entrada con el botón Quitar. Usa esta lista para apuntar recordatorios y materiales que debes preparar.',
+    example: 'Agrega «Confirmar el horario de la monitoría», «Revisar requisitos de la convocatoria» y «Preparar instrumental para la práctica».',
+    fields: `${form('<label class="tools-field">Nueva tarea<input type="text" name="task" maxlength="180" autocomplete="off" required></label>', 'Agregar tarea')}
+<p data-empty>No tienes tareas en la lista.</p><ul class="tools-tasks" data-tasks aria-label="Tareas"></ul>`
+  }
+];
+
+export const toolingRoutes = [
+  hub,
+  ...tools.map(({ slug, title, description }) => ({ path: `/herramientas/${slug}.html`, title, description }))
+];
+
+const urlFor = ({ slug }) => `/herramientas/${slug}.html`;
+const categories = [...new Set(tools.map(({ category }) => category))];
+const area = '/academia.html';
+
+function renderHub() {
+  return page({
+    ...hub,
+    area,
+    head: '<link rel="stylesheet" href="/assets/herramientas.css">',
+    body: `<div>
+<header class="tools-intro"><h1>${hub.title}</h1><p>${hub.description}</p></header>
+<div class="tools-directory">
+${categories.map(category => `<section><h2>${category}</h2><ul>${tools.filter(tool => tool.category === category)
+  .map(tool => `<li><a href="${urlFor(tool)}">${tool.title}</a><p>${tool.description}</p></li>`).join('')}</ul></section>`).join('\n')}
+</div></div>`
+  });
+}
+
+function renderTool(tool) {
+  const related = tools.filter(item => item.category === tool.category && item !== tool).slice(0, 3);
+  return page({
+    ...tool,
+    path: urlFor(tool),
+    area,
+    crumbs: [[hub.title, hub.path]],
+    head: '<link rel="stylesheet" href="/assets/herramientas.css"><script type="module" src="/assets/herramientas.mjs"></script>',
+    body: `<div>
+<header class="tools-intro"><h1>${tool.title}</h1><p>${tool.description}</p></header>
+<div class="tools-layout">
+<section class="tools-panel" aria-labelledby="tool-heading">
+<h2 id="tool-heading">${tool.slug === 'tareas' ? 'Tu lista' : 'Datos de entrada'}</h2>
+<noscript><p>Activa JavaScript para usar esta herramienta.</p></noscript>
+<form class="tools-form" data-tool="${tool.slug}">${tool.fields}</form>
+</section>
+<aside aria-label="Ayuda de la herramienta">
+<h2>Cómo funciona</h2><p>${tool.explanation}</p>
+<h2>Ejemplo</h2><p>${tool.example}</p>
+<h2>Herramientas relacionadas</h2>
+<ul>${related.map(item => `<li><a href="${urlFor(item)}">${item.title}</a></li>`).join('')}</ul>
+<p><a href="${hub.path}">Ver todas las herramientas</a></p>
+</aside>
+</div></div>`
+  });
+}
+
+export async function generateTooling() {
+  await mkdir(new URL('../herramientas/', import.meta.url), { recursive: true });
+  const write = (path, body) => writeFile(new URL(`..${path}`, import.meta.url), body, 'utf8');
+  await Promise.all([
+    write(hub.path, renderHub()),
+    ...tools.map(tool => write(urlFor(tool), renderTool(tool)))
+  ]);
+}
+
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) await generateTooling();
