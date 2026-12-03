@@ -81,3 +81,31 @@
   .tools-layout { gap: 1.4rem; }
 }
 .tools-result[data-multiline] { white-space: pre-line; }
+.tools-flash-fields { border: 0; display: grid; gap: 1rem; margin: 0; min-width: 0; padding: 0; }
+.tools-flash-fields textarea {
+  width: 100%;
+  min-width: 0;
+  color: #241a2e;
+  background: white;
+  border: 1px solid #8f7d9e;
+  border-radius: .4rem;
+  padding: .5rem .65rem;
+  font: inherit;
+  resize: vertical;
+}
+.tools-flash-review h3 { margin: 0 0 .65rem; color: #32105f; }
+.tools-flash-review p { margin: 0; }
+.tools-flash-card {
+  display: grid;
+  gap: .5rem;
+  padding: .85rem;
+  margin-bottom: .75rem;
+  border: 1px solid #ded2e7;
+  border-inline-start: .25rem solid #d7a928;
+  border-radius: .4rem;
+  background: #faf7fc;
+  overflow-wrap: anywhere;
+}
+.tools-flash-card [data-flash-question], .tools-flash-card [data-flash-answer] { white-space: pre-wrap; }
+.tools-flash-card [data-flash-answer] { border-top: 1px solid #ded2e7; padding-top: .5rem; }
+.tools-flash-position { color: #564761; font-size: .9rem; font-weight: 700; }

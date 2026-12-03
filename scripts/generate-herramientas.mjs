@@ -156,6 +156,39 @@ const tools = [
     example: 'Agrega «Confirmar el horario de la monitoría», «Revisar requisitos de la convocatoria» y «Preparar instrumental para la práctica».',
     fields: `${form('<label class="tools-field">Nueva tarea<input type="text" name="task" maxlength="180" autocomplete="off" required></label>', 'Agregar tarea')}
 <p data-empty>No tienes tareas en la lista.</p><ul class="tools-tasks" data-tasks aria-label="Tareas"></ul>`
+  },
+  {
+    slug: 'tarjetas',
+    title: 'Tarjetas de estudio',
+    category: 'Organización personal',
+    heading: 'Crea una tarjeta',
+    module: 'herramientas-tarjetas.mjs',
+    description: 'Crea preguntas y respuestas para practicar de memoria y repasa tus tarjetas desde el mismo navegador.',
+    explanation: 'Agrega una pregunta y su respuesta. Intenta contestarla antes de mostrar el reverso. Usa Anterior y Siguiente para recorrer tus tarjetas. Se guardan en este navegador cuando el almacenamiento local está disponible. En equipos compartidos, usa preguntas sin datos personales.',
+    example: 'Pregunta: ¿Qué representa el denominador de una proporción? Respuesta: El total del grupo respecto al cual se calcula.',
+    fields: `<fieldset class="tools-flash-fields" data-flash-fields disabled>
+<label class="tools-field">Pregunta<textarea name="question" rows="2" maxlength="250" required></textarea></label>
+<label class="tools-field">Respuesta<textarea name="answer" rows="3" maxlength="600" required></textarea></label>
+<button class="tools-button" type="submit">Agregar tarjeta</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<section class="tools-flash-review" aria-labelledby="flash-review-heading">
+<h3 id="flash-review-heading">Repasa tus tarjetas</h3>
+<p data-flash-empty>Agrega una tarjeta para comenzar el repaso.</p>
+<div data-flash-deck hidden>
+<div class="tools-flash-card" aria-live="polite" aria-atomic="true">
+<p class="tools-flash-position" data-flash-position></p>
+<p data-flash-question></p>
+<p id="flash-answer" data-flash-answer hidden></p>
+</div>
+<div class="tools-actions">
+<button class="tools-button" type="button" data-flash-reveal aria-controls="flash-answer" aria-expanded="false">Mostrar respuesta</button>
+<button class="tools-button secondary" type="button" data-flash-prev>Anterior</button>
+<button class="tools-button secondary" type="button" data-flash-next>Siguiente</button>
+<button class="tools-button secondary" type="button" data-flash-remove>Quitar tarjeta</button>
+</div>
+</div>
+</section>`
   }
 ];
 
@@ -189,14 +222,14 @@ function renderTool(tool) {
     path: urlFor(tool),
     area,
     crumbs: [[hub.title, hub.path]],
-    head: '<link rel="stylesheet" href="/assets/herramientas.css"><script type="module" src="/assets/herramientas.mjs"></script>',
+    head: `<link rel="stylesheet" href="/assets/herramientas.css"><script type="module" src="/assets/${tool.module || 'herramientas.mjs'}"></script>`,
     body: `<div>
 <header class="tools-intro"><h1>${tool.title}</h1><p>${tool.description}</p></header>
 <div class="tools-layout">
 <section class="tools-panel" aria-labelledby="tool-heading">
-<h2 id="tool-heading">${tool.slug === 'tareas' ? 'Tu lista' : 'Datos de entrada'}</h2>
+<h2 id="tool-heading">${tool.heading || (tool.slug === 'tareas' ? 'Tu lista' : 'Datos de entrada')}</h2>
 <noscript><p>Activa JavaScript para usar esta herramienta.</p></noscript>
-<form class="tools-form" data-tool="${tool.slug}">${tool.fields}</form>
+<form class="tools-form" data-tool="${tool.slug}"${tool.module ? ' method="post"' : ''}>${tool.fields}</form>
 </section>
 <aside aria-label="Ayuda de la herramienta">
 <h2>Cómo funciona</h2><p>${tool.explanation}</p>
