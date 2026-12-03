@@ -62,3 +62,17 @@ No es un bloqueo para diseñar la encuesta. Antes de la prueba real de registro 
 - La consulta administrativa devuelve nombre, identificador público, semestre (si está informado), fecha y respuestas para atribución individual, según la decisión del propietario del proyecto.
 - La función tiene `verify_jwt = false` para admitir la publishable key nueva; por eso valida obligatoriamente el token de sesión dentro del código antes de cualquier acción. La clave secreta solo se lee desde variables de entorno del servidor.
 - La migración y la función son archivos de la rama; no se aplicaron ni desplegaron. Antes de activar: revisar permisos Data API, ejecutar migración en entorno controlado, desplegar función y probar con cuentas separadas.
+
+## Revisión de confiabilidad de la rama de expansión
+
+La rama base ya contiene la Edge Function, el catálogo vigente y una migración para conservar una respuesta por cuenta y encuesta. Los apartados anteriores documentan la propuesta original. Esta revisión se realizó sobre `fc4f9c5` con código local y servicios simulados.
+
+- La validación del contrato volvía a fallar al incorporar claves entre comillas al catálogo de TypeScript. El validador reconoce ambas formas y compara los catálogos completos con las 15 categorías del formulario.
+- El envío devuelve el identificador y la fecha generados por la base de datos. La acción `status` recupera esa misma constancia con la cuenta autenticada y la clave fija de encuesta, sin devolver respuestas. Si se pierde la confirmación del envío o hay un duplicado, el formulario consulta el estado antes de mostrar éxito. El índice único existente protege los reintentos concurrentes.
+- La administración consulta un total exacto y páginas de 25 participaciones. El servidor ordena por fecha e identificador y divide las consultas para respetar el límite de filas de la API. Las llamadas existentes de MCP sin número de página conservan la lista completa, ahora recuperada por lotes. Los registros históricos parciales se muestran tal como fueron guardados.
+- La función conserva la autenticación en servidor, la comprobación de rol en `user_roles` y los permisos de la migración existente. Los resultados con identidad siguen restringidos a administración. Esta encuesta se vincula con la cuenta y se debe distinguir de futuras encuestas anónimas.
+- No hay migración nueva ni cambios en datos. La configuración del proyecto remoto, el respaldo, los roles efectivos y la persistencia real siguen pendientes de verificación autorizada.
+
+Verificación local con Node.js 24: `node scripts/validate-survey-contract.mjs` y `node --test scripts/test-survey-reliability.mjs`. Se comprobó el formulario con Chromium a 390 y 1280 píxeles y una Edge Function simulada. Se verificaron la conservación de respuestas al fallar la conexión, la recuperación de constancia tras un envío confirmado por el servidor pero interrumpido en el navegador, la recarga y la paginación administrativa.
+
+En un entorno de pruebas con Supabase, validar los permisos directos de la tabla con clientes anónimo y autenticado. Con dos cuentas estudiantiles y una administradora, comprobar la ausencia de lectura ajena, la constancia tras reintento, los permisos, y que el total y las páginas coincidan con los registros existentes. Al publicar, desplegar primero la Edge Function compatible con el contrato anterior y comprobar el estado y el envío antes de actualizar la página. La versión nueva de la página requiere que la función devuelva constancia y metadatos de paginación.
