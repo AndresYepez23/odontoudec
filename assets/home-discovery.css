@@ -1,0 +1,46 @@
+.home-catalog-search { max-width: 36rem; margin-block: 1.5rem; }
+.home-catalog-search label { display: block; color: inherit; font-weight: 750; margin-bottom: .35rem; }
+.home-catalog-search div { display: flex; gap: .4rem; }
+.home-catalog-search input, .home-catalog-search button {
+  border: 1px solid #765892;
+  padding: .6rem .75rem;
+  min-height: 44px;
+  border-radius: 8px;
+  font: inherit;
+}
+.home-catalog-search input { flex: 1; min-width: 0; background: #fff; color: #292235; }
+.home-catalog-search button { background: #32105f; color: #fff; cursor: pointer; }
+.home-discovery {
+  grid-column: 1 / -1;
+  padding: 1rem clamp(.85rem, 3vw, 2rem);
+  color: #32105f;
+  background: #fff;
+  border: 1px solid #e3d8ee;
+  border-radius: 12px;
+}
+.home-discovery-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem; justify-content: space-between; }
+.home-discovery h2 { font-size: 1.35rem; color: #32105f; margin: 0; }
+.home-discovery-heading > a { color: #54218b; text-decoration: underline; text-underline-offset: 3px; }
+.home-discovery ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; padding: 0; margin: .65rem 0 0; }
+.home-discovery li { display: grid; align-content: start; gap: .15rem; border-top: 1px solid #e9dfef; padding: .55rem .55rem .55rem 0; }
+.home-discovery li a { font-weight: 750; font-size: .98rem; text-decoration: underline; text-underline-offset: 3px; }
+.home-discovery li span { font-size: .875rem; color: #594d63; }
+@media (max-width: 42rem) {
+  .home-discovery ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-discovery li span { font-size: .8rem; }
+}
+@media (max-width: 850px) {
+  .site-shell-header .navlinks > .home-wide-link { display: none !important; }
+}
+@media (max-width: 850px) {
+  .home-main .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-main .hero-grid > * { min-width: 0; }
+  .home-main .hero-seal img { max-width: 100%; }
+}
+@media (max-width: 360px) {
+  .site-shell-header .nav > .navlinks > a,
+  .site-shell-header .nav > .navlinks > .nav-more > summary {
+    font-size: .69rem !important;
+    padding-inline: 4px !important;
+  }
+}
