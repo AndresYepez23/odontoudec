@@ -138,6 +138,98 @@ function semesterValue(value) {
   return number;
 }
 
+const EDITORIAL_AREAS = new Set([
+  "universidad", "cartagena", "odontologia", "oportunidades", "pacientes", "actualidad", "biblioteca"
+]);
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+
+function editorialId(value) {
+  if (typeof value !== "string" || !UUID.test(value)) throw new Error("invalid_id");
+  return value;
+}
+
+function editorialPage(value) {
+  const page = value === undefined ? 1 : Number(value);
+  if (!Number.isSafeInteger(page) || page < 1 || page > 10000) throw new Error("invalid_page");
+  return page;
+}
+
+function validateEditorial(body) {
+  const slug = requireText(body.slug, 3, 90, "slug");
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error("invalid_slug");
+  const area = String(body.area || "");
+  if (!EDITORIAL_AREAS.has(area)) throw new Error("invalid_area");
+  const title = requireText(body.title, 8, 150, "title");
+  const description = requireText(body.description, 30, 300, "description");
+  if (!Array.isArray(body.sections) || body.sections.length < 2 || body.sections.length > 12) {
+    throw new Error("invalid_sections");
+  }
+  const sections = body.sections.map((section) => {
+    if (!section || typeof section !== "object" || Array.isArray(section) ||
+        !Array.isArray(section.paragraphs) || section.paragraphs.length < 1 || section.paragraphs.length > 8) {
+      throw new Error("invalid_sections");
+    }
+    return {
+      title: requireText(section.title, 4, 130, "sections"),
+      paragraphs: section.paragraphs.map((paragraph) => requireText(paragraph, 30, 3000, "sections"))
+    };
+  });
+  if (!Array.isArray(body.sources) || body.sources.length < 1 || body.sources.length > 12) {
+    throw new Error("invalid_sources");
+  }
+  const sources = body.sources.map((source) => {
+    if (!source || typeof source !== "object" || Array.isArray(source)) throw new Error("invalid_sources");
+    const label = requireText(source.label, 4, 160, "sources");
+    const rawUrl = requireText(source.url, 12, 1200, "sources");
+    let url;
+    try { url = new URL(rawUrl); } catch (_) { throw new Error("invalid_sources"); }
+    if (url.protocol !== "https:" || url.username || url.password) throw new Error("invalid_sources");
+    return { label, url: url.href };
+  });
+  return { slug, area, title, description, sections, sources };
+}
+
+async function editorialList(page) {
+  const limit = 25;
+  const result = await dbRequest("editorial_entries?" + queryString({
+    select: "id,slug,area,title,description,status,revision,scheduled_at,reviewed_at,updated_at",
+    order: "updated_at.desc", limit, offset: (page - 1) * limit
+  }), { prefer: "count=exact" });
+  const range = result.headers.get("content-range") || "";
+  const total = Number(range.split("/")[1]);
+  if (!Number.isSafeInteger(total)) throw new Error("editorial_count_failed");
+  return { entries: result.data || [], total, page, page_size: limit };
+}
+
+async function editorialEntry(id) {
+  const [entry] = await rows("editorial_entries", { select: "*", id: "eq." + editorialId(id), limit: 1 });
+  if (!entry) throw new Error("editorial_not_found");
+  return entry;
+}
+
+async function editorialHistory(id) {
+  await editorialEntry(id);
+  return rows("editorial_entry_revisions", {
+    select: "revision,editor_id,recorded_at,snapshot", entry_id: "eq." + id,
+    order: "revision.desc", limit: 20
+  });
+}
+
+function editorialRevision(body) {
+  const revision = Number(body.revision);
+  if (!Number.isSafeInteger(revision) || revision < 1) throw new Error("invalid_revision");
+  return revision;
+}
+
+async function updateEditorial(id, revision, payload) {
+  const result = await dbRequest("editorial_entries?" + queryString({
+    id: "eq." + id, revision: "eq." + revision
+  }), { method: "PATCH", prefer: "return=representation", body: { ...payload, revision: revision + 1 } });
+  const updated = Array.isArray(result.data) ? result.data[0] : null;
+  if (!updated) throw new Error("editorial_conflict");
+  return updated;
+}
+
 async function overview() {
   const [
     students, posts, resources, events, contentReports, chatReports,
@@ -271,6 +363,51 @@ async function getGroups() {
 
 async function handlePost(action, body, user) {
   if (!body || typeof body !== "object" || Array.isArray(body)) throw new Error("invalid_body");
+
+  if (action === "editorial-save") {
+    const content = validateEditorial(body);
+    if (!body.id) {
+      const result = await dbRequest("editorial_entries", {
+        method: "POST", prefer: "return=representation",
+        body: [{ ...content, author_id: user.id, last_editor_id: user.id }]
+      });
+      const entry = Array.isArray(result.data) ? result.data[0] : null;
+      if (!entry) throw new Error("editorial_write_failed");
+      return { ok: true, entry };
+    }
+    const id = editorialId(body.id);
+    const revision = editorialRevision(body);
+    const entry = await updateEditorial(id, revision, {
+      ...content, status: "draft", reviewed_by: null, reviewed_at: null,
+      scheduled_at: null, last_editor_id: user.id
+    });
+    return { ok: true, entry };
+  }
+
+  if (action === "editorial-status") {
+    const id = editorialId(body.id);
+    const revision = editorialRevision(body);
+    const current = await editorialEntry(id);
+    if (current.revision !== revision) throw new Error("editorial_conflict");
+    const allowed = {
+      draft: ["review"], review: ["draft", "approved"],
+      approved: ["draft", "archived"], archived: ["draft"]
+    };
+    const status = String(body.status || "");
+    if (!allowed[current.status]?.includes(status)) throw new Error("invalid_status");
+    let scheduledAt = null;
+    if (status === "approved" && body.scheduled_at) {
+      const scheduled = new Date(body.scheduled_at);
+      if (Number.isNaN(scheduled.getTime())) throw new Error("invalid_date");
+      scheduledAt = scheduled.toISOString();
+    }
+    const entry = await updateEditorial(id, revision, {
+      status, scheduled_at: scheduledAt, last_editor_id: user.id,
+      reviewed_by: status === "approved" ? user.id : null,
+      reviewed_at: status === "approved" ? new Date().toISOString() : null
+    });
+    return { ok: true, entry };
+  }
 
   if (action === "create-post" || action === "save-post") {
     const title = requireText(body.title, 3, 120, "title");
@@ -423,6 +560,20 @@ exports.handler = async function (event) {
     const params = event.queryStringParameters || {};
     const action = String(params.action || "");
     if (event.httpMethod === "GET") {
+      if (action === "editorial") return json(200, await editorialList(editorialPage(params.page)));
+      if (action === "editorial-item") return json(200, { entry: await editorialEntry(params.id) });
+      if (action === "editorial-history") return json(200, { revisions: await editorialHistory(params.id) });
+      if (action === "editorial-export") {
+        const entry = await editorialEntry(params.id);
+        if (entry.status !== "approved" || entry.scheduled_at && Date.parse(entry.scheduled_at) > Date.now()) {
+          return json(409, { code: "editorial_not_ready", message: "La lectura aún no está aprobada para exportación." });
+        }
+        return json(200, { content: [{
+          slug: entry.slug, area: entry.area, title: entry.title,
+          description: entry.description, sections: entry.sections, sources: entry.sources,
+          reviewedAt: entry.reviewed_at.slice(0, 10)
+        }] });
+      }
       if (action === "overview") return json(200, await overview());
       if (action === "posts") return json(200, await getPosts());
       if (action === "reports") return json(200, await getReports());
@@ -447,8 +598,12 @@ exports.handler = async function (event) {
     const validationErrors = new Set([
       "invalid_body", "invalid_title", "invalid_content", "invalid_semester",
       "invalid_id", "invalid_report", "invalid_report_target", "invalid_date",
-      "invalid_url", "invalid_status", "unknown_action"
+      "invalid_url", "invalid_status", "unknown_action", "invalid_page",
+      "invalid_slug", "invalid_area", "invalid_description", "invalid_sections",
+      "invalid_sources", "invalid_revision"
     ]);
+    if (code === "editorial_not_found") return json(404, { code, message: "La lectura ya no está disponible." });
+    if (code === "editorial_conflict") return json(409, { code, message: "La lectura cambió desde que la abriste. Actualiza y revisa los cambios antes de guardar." });
     if (validationErrors.has(code)) {
       return json(400, { code, message: "Revisa los datos del formulario e inténtalo nuevamente." });
     }

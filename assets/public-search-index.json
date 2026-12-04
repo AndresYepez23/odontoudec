@@ -45,6 +45,11 @@
     "description": "Combina las notas y porcentajes de una asignatura para obtener tu nota final."
   },
   {
+    "path": "/herramientas/cuestionarios.html",
+    "title": "Creador de cuestionarios",
+    "description": "Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado."
+  },
+  {
     "path": "/herramientas/dias-academicos.html",
     "title": "Contador de días académicos",
     "description": "Cuenta los días de lunes a viernes entre dos fechas y descuenta las fechas sin clase."
@@ -55,9 +60,19 @@
     "description": "Ordena tus clases por día y hora y comprueba si hay cruces entre actividades."
   },
   {
+    "path": "/herramientas/lista-materiales.html",
+    "title": "Lista de materiales por asignatura",
+    "description": "Apunta los materiales que necesitas en cada asignatura y registra cuántos tienes."
+  },
+  {
     "path": "/herramientas/nota-necesaria.html",
     "title": "Calculadora de nota necesaria",
     "description": "Averigua qué promedio necesitas en las evaluaciones pendientes para llegar a tu meta."
+  },
+  {
+    "path": "/herramientas/organizador-instrumental.html",
+    "title": "Organizador de instrumental",
+    "description": "Crea un inventario personal de instrumental por estuche y ubicación."
   },
   {
     "path": "/herramientas/planificador-estudio.html",
@@ -90,6 +105,11 @@
     "description": "Registra gastos en pesos colombianos y consulta el total de cada mes sin iniciar sesión."
   },
   {
+    "path": "/herramientas/requisitos-clinicos.html",
+    "title": "Control personal de requisitos clínicos",
+    "description": "Configura objetivos de actividades clínicas y registra tu avance personal sin datos de pacientes."
+  },
+  {
     "path": "/herramientas/simulador-semestre.html",
     "title": "Simulador de promedio semestral",
     "description": "Compara dos escenarios de notas y observa cuánto cambiaría tu promedio del semestre."
@@ -115,9 +135,19 @@
     "description": "Explora el asistente y las herramientas de inteligencia artificial de la comunidad."
   },
   {
+    "path": "/lectura-agenda-cultural-cartagena-estudiantes.html",
+    "title": "Cómo aprovechar la agenda cultural de Cartagena como estudiante",
+    "description": "Identifica actividades de la ciudad, confirma el acceso y planea una visita sin depender de listados vencidos."
+  },
+  {
     "path": "/lectura-anatomia-del-diente.html",
     "title": "Anatomía dental para estudiar corona, raíz y tejidos",
     "description": "Reconoce las regiones del diente y distingue esmalte, dentina, cemento y pulpa en un esquema."
+  },
+  {
+    "path": "/lectura-anatomia-pulpar-endodoncia.html",
+    "title": "Anatomía pulpar para estudiar endodoncia",
+    "description": "Relaciona la cámara pulpar y los conductos con la anatomía del diente, sus variaciones y el razonamiento diagnóstico."
   },
   {
     "path": "/lectura-bases-de-datos-biblioteca.html",
@@ -138,6 +168,11 @@
     "path": "/lectura-biofilm-y-cariologia-basica.html",
     "title": "Biofilm, azúcares y desmineralización en cariología",
     "description": "Comprende la relación entre biofilm, ácidos y pérdida mineral con un mapa de conceptos para estudiar."
+  },
+  {
+    "path": "/lectura-bioseguridad-atencion-odontologica.html",
+    "title": "Bioseguridad odontológica: precauciones estándar",
+    "description": "Estudia los componentes de prevención de infecciones y cómo se organizan en un servicio odontológico."
   },
   {
     "path": "/lectura-boca-seca-y-saliva.html",
@@ -170,6 +205,31 @@
     "description": "Consulta la oferta oficial del SENA y evalúa modalidad, duración y requisitos antes de inscribirte."
   },
   {
+    "path": "/lectura-deporte-recreacion-ider-cartagena.html",
+    "title": "Cómo consultar escenarios deportivos y recreativos del IDER",
+    "description": "Identifica un escenario deportivo en Cartagena y verifica directamente sus condiciones de uso."
+  },
+  {
+    "path": "/lectura-desvios-transcaribe-clases-cartagena.html",
+    "title": "Qué hacer si una ruta de TransCaribe cambia antes de clases",
+    "description": "Comprueba desvíos y paraderos afectados antes de elegir otro trayecto hacia la universidad."
+  },
+  {
+    "path": "/lectura-elegir-habitacion-cartagena-estudiantes.html",
+    "title": "Cómo comparar una habitación antes de mudarte a Cartagena",
+    "description": "Compara ubicación, traslado, reglas del alojamiento y documentos antes de comprometer tu presupuesto."
+  },
+  {
+    "path": "/lectura-embriologia-odontogenesis-etapas.html",
+    "title": "Embriología dental: de la lámina al diente",
+    "description": "Organiza las etapas de la odontogénesis y relaciona el epitelio y el ectomesénquima con los tejidos que originan."
+  },
+  {
+    "path": "/lectura-empleo-estudiantil-cartagena-busqueda.html",
+    "title": "Cómo buscar empleo compatible con tus estudios en Cartagena",
+    "description": "Usa la Agencia Pública de Empleo del SENA, verifica cada vacante y compara sus horarios con tu calendario académico."
+  },
+  {
     "path": "/lectura-encias-y-sangrado.html",
     "title": "Sangrado de encías: qué observar antes de la consulta",
     "description": "Reconoce señales que conviene comentar con el equipo odontológico y reúne información útil sobre el sangrado."
@@ -180,9 +240,49 @@
     "description": "Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar."
   },
   {
+    "path": "/lectura-entender-un-tratamiento-de-conductos.html",
+    "title": "Tratamiento de conductos: cómo prepararte para hablarlo",
+    "description": "Una guía de preguntas para comprender la valoración, las etapas posibles y el seguimiento de un tratamiento de conductos."
+  },
+  {
+    "path": "/lectura-entender-una-restauracion-dental.html",
+    "title": "Restauraciones dentales: preguntas para tu consulta",
+    "description": "Comprende qué suele evaluar el odontólogo antes de recomendar una restauración y qué información conviene llevar a la cita."
+  },
+  {
+    "path": "/lectura-epidemiologia-salud-oral.html",
+    "title": "Salud pública oral: de indicadores a decisiones",
+    "description": "Aprende a leer perfiles de salud oral y a distinguir prevalencia, factores de riesgo y cobertura de servicios."
+  },
+  {
+    "path": "/lectura-exodoncia-evaluacion-y-seguimiento.html",
+    "title": "Extracción dental: valoración y seguimiento informado",
+    "description": "Qué contar en la consulta y qué confirmar cuando un profesional considera la extracción de un diente."
+  },
+  {
+    "path": "/lectura-farmacologia-antibioticos-odontologia.html",
+    "title": "Farmacología odontológica: uso responsable de antibióticos",
+    "description": "Estudia indicaciones y límites de la evidencia sin convertir una guía académica en una receta."
+  },
+  {
+    "path": "/lectura-histologia-esmalte-dentina-cemento.html",
+    "title": "Histología del diente: esmalte, dentina y cemento",
+    "description": "Compara el origen, la ubicación y la función de tres tejidos dentales para estudiar histología sin memorizar listas aisladas."
+  },
+  {
     "path": "/lectura-leer-criticamente-un-articulo.html",
     "title": "Cómo leer críticamente un artículo científico",
     "description": "Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones."
+  },
+  {
+    "path": "/lectura-lluvia-cartagena-camino-universidad.html",
+    "title": "Cómo planear el trayecto a la universidad cuando llueve en Cartagena",
+    "description": "Consulta alertas oficiales, prevé una ruta alternativa y comunica cambios sin depender de pronósticos antiguos."
+  },
+  {
+    "path": "/lectura-materiales-restauradores-comparacion.html",
+    "title": "Materiales restauradores directos: cómo compararlos",
+    "description": "Usa una matriz para estudiar composición, indicaciones generales y límites de materiales de restauración directa."
   },
   {
     "path": "/lectura-matricula-y-admisiones.html",
@@ -190,9 +290,24 @@
     "description": "Organiza resultados, documentos y comprobantes para tramitar tu ingreso a la Universidad de Cartagena."
   },
   {
+    "path": "/lectura-microbiologia-biofilm-oral.html",
+    "title": "Microbiología oral: estudiar el biofilm",
+    "description": "Analiza el biofilm como comunidad microbiana y distingue colonización habitual, ambiente y enfermedad."
+  },
+  {
     "path": "/lectura-odontogenesis-para-estudiar.html",
     "title": "Odontogénesis y origen de los tejidos dentales",
     "description": "Organiza el desarrollo dental en un esquema que conecte el órgano del esmalte, la papila y el folículo."
+  },
+  {
+    "path": "/lectura-odontologia-digital-escaneo-intraoral.html",
+    "title": "Odontología digital: entender el escaneo intraoral",
+    "description": "Conoce qué produce un escáner intraoral, cómo se compara una captura y qué límites tiene su uso académico."
+  },
+  {
+    "path": "/lectura-odontopediatria-denticion-desarrollo.html",
+    "title": "Odontopediatría: dentición en desarrollo",
+    "description": "Estudia las etapas de la dentición y prepara una lectura crítica de recomendaciones pediátricas."
   },
   {
     "path": "/lectura-organizar-referencias-con-zotero.html",
@@ -200,9 +315,29 @@
     "description": "Crea una colección por trabajo, revisa los metadatos importados y comparte una bibliografía verificable."
   },
   {
+    "path": "/lectura-ortodoncia-oclusion-rasgos.html",
+    "title": "Ortodoncia: rasgos de oclusión para estudiar",
+    "description": "Ordena las relaciones dentarias que se describen en ortodoncia y diferencia la observación de una necesidad de tratamiento."
+  },
+  {
+    "path": "/lectura-patologia-oral-describir-lesiones.html",
+    "title": "Patología oral: describir una lesión sin diagnosticarla",
+    "description": "Practica un registro descriptivo de cambios de mucosa y aprende cuándo la valoración profesional es imprescindible."
+  },
+  {
+    "path": "/lectura-periodoncia-tejidos-soporte.html",
+    "title": "Periodoncia: tejidos de soporte y observación",
+    "description": "Ubica encía, ligamento periodontal, cemento y hueso alveolar, y organiza las preguntas de una valoración periodontal."
+  },
+  {
     "path": "/lectura-periodonto-ubicacion-y-funcion.html",
     "title": "Periodonto para estudiantes: ubicación y función",
     "description": "Estudia cómo encía, cemento, ligamento periodontal y hueso alveolar rodean y sostienen el diente."
+  },
+  {
+    "path": "/lectura-peticion-servicio-distrital-cartagena.html",
+    "title": "Cómo radicar y seguir una solicitud ante la Alcaldía de Cartagena",
+    "description": "Prepara una petición sobre un servicio distrital, identifica el canal oficial y conserva la constancia de radicación."
   },
   {
     "path": "/lectura-preparar-una-consulta-dental.html",
@@ -213,6 +348,11 @@
     "path": "/lectura-presupuesto-de-transporte-estudiantil.html",
     "title": "Presupuesto de transporte estudiantil en Cartagena",
     "description": "Calcula cuánto cuesta tu rutina de clases a partir de tus trayectos y precios verificados."
+  },
+  {
+    "path": "/lectura-presupuesto-primer-mes-cartagena.html",
+    "title": "Presupuesto para tu primer mes de estudios en Cartagena",
+    "description": "Separa gastos de instalación y gastos recurrentes para planear el inicio del semestre con cifras propias."
   },
   {
     "path": "/lectura-prevencion-de-caries.html",
@@ -300,6 +440,21 @@
     "description": "Lee la ficha de Trabajo Social, ubica su malla y prepara preguntas sobre prácticas y trabajo comunitario."
   },
   {
+    "path": "/lectura-protesis-removible-preguntas-consulta.html",
+    "title": "Prótesis removible: cómo preparar tus preguntas",
+    "description": "Organiza una conversación sobre adaptación, limpieza, controles y expectativas de una prótesis dental removible."
+  },
+  {
+    "path": "/lectura-radiologia-odontologica-seguridad.html",
+    "title": "Radiología odontológica: indicación y protección",
+    "description": "Aprende a leer una solicitud de imagen, reconocer sus límites y localizar principios de protección radiológica."
+  },
+  {
+    "path": "/lectura-saliva-y-funciones-orales.html",
+    "title": "Fisiología de la saliva para odontología",
+    "description": "Estudia cómo la secreción salival participa en la lubricación, la deglución, el gusto y la protección de la boca."
+  },
+  {
     "path": "/lectura-semilleros-de-investigacion-unicartagena.html",
     "title": "Cómo acercarte a un semillero de investigación en Unicartagena",
     "description": "Encuentra grupos y semilleros desde Adaggio y prepara una consulta para confirmar si reciben estudiantes."
@@ -310,9 +465,24 @@
     "description": "Identifica qué tipo de solicitud académica corresponde a tu situación y prepara el expediente para consultar los requisitos oficiales."
   },
   {
+    "path": "/lectura-transcaribe-accesibilidad-movilidad-reducida.html",
+    "title": "Accesibilidad en TransCaribe para estudiantes con movilidad reducida",
+    "description": "Consulta los canales oficiales y prepara un trayecto que contemple accesos, tarjeta y transbordos."
+  },
+  {
     "path": "/lectura-transcaribe-para-estudiantes.html",
     "title": "Cómo planear un trayecto en TransCaribe para ir a clases",
     "description": "Consulta rutas oficiales y compara tiempo en bus, caminata y transbordos antes de elegir un trayecto."
+  },
+  {
+    "path": "/lectura-ubicar-barrio-cartagena-tramites.html",
+    "title": "Cómo verificar barrio y localidad para un trámite en Cartagena",
+    "description": "Consulta los datos abiertos y el visor distrital antes de registrar una dirección en un formulario."
+  },
+  {
+    "path": "/lectura-wifi-publico-cartagena-estudiar.html",
+    "title": "Cómo encontrar una zona Wi-Fi pública para estudiar en Cartagena",
+    "description": "Usa el mapa distrital de zonas Wi-Fi y prepara una sesión de estudio que funcione aun si la conexión cambia."
   },
   {
     "path": "/literatura-cientifica.html",

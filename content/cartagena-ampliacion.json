@@ -1,0 +1,431 @@
+[
+  {
+    "slug": "wifi-publico-cartagena-estudiar",
+    "title": "Cómo encontrar una zona Wi-Fi pública para estudiar en Cartagena",
+    "description": "Usa el mapa distrital de zonas Wi-Fi y prepara una sesión de estudio que funcione aun si la conexión cambia.",
+    "sections": [
+      {
+        "title": "Elige un punto desde el mapa oficial",
+        "paragraphs": [
+          "Abre el mapa de Zonas Wi-Fi de la Alcaldía y busca por barrio, dirección o nombre. Selecciona dos puntos que queden cerca de tu recorrido habitual entre casa y universidad. Anota la dirección que muestra la ficha y comprueba en otro mapa cómo llegar. La cobertura indicada para una zona no confirma que cualquier mesa o sala del entorno tenga señal.",
+          "Antes de desplazarte solo para conectarte, revisa si el lugar es un espacio abierto, una biblioteca o un punto con reglas de ingreso. Consulta el horario y la disponibilidad con el responsable del sitio cuando corresponda. Si necesitas una videollamada de clase, prueba primero estabilidad, sonido y carga del dispositivo."
+        ]
+      },
+      {
+        "title": "Prepara el material para trabajar sin interrupciones",
+        "paragraphs": [
+          "Descarga antes de salir los artículos abiertos, apuntes y ejercicios que estés autorizado a conservar. Lleva los archivos identificados por asignatura y fecha. Si la conexión se interrumpe, puedes continuar la lectura, redactar una respuesta y sincronizarla después. Reserva la conexión para actividades que sí requieren acceso, como enviar una tarea.",
+          "En una red compartida evita abrir enlaces de acceso que te lleguen por desconocidos. Verifica que el sitio universitario use su dominio habitual y cierra las sesiones al terminar. No dejes documentos con información de pacientes o compañeros almacenados en un dispositivo público."
+        ]
+      },
+      {
+        "title": "Registra si ese lugar sirve para ti",
+        "paragraphs": [
+          "Durante la primera visita apunta la fecha, cuánto tiempo tardaste en llegar, si pudiste completar una tarea concreta y si había espacio para trabajar. Con esa observación decide si el punto conviene para lectura, envío de archivos o trabajo en grupo. Los servicios de conectividad pueden cambiar, por lo que el mapa y tu experiencia deben consultarse nuevamente."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alcaldía de Cartagena · Mapa de zonas Wi-Fi",
+        "url": "https://cartagena.gov.co/oficina-asesora-informatica/zonas-wifi"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "elegir-habitacion-cartagena-estudiantes",
+    "title": "Cómo comparar una habitación antes de mudarte a Cartagena",
+    "description": "Compara ubicación, traslado, reglas del alojamiento y documentos antes de comprometer tu presupuesto.",
+    "sections": [
+      {
+        "title": "Calcula el trayecto real hasta tus clases",
+        "paragraphs": [
+          "Pide la dirección completa y verifica el nombre del barrio en la cartografía distrital. Marca la entrada del campus que usarás, no solo el nombre de la universidad. Haz el recorrido de ida y vuelta en un día de clase o simúlalo con rutas oficiales de transporte. Compara el costo y el tiempo total, incluida la caminata y el regreso al finalizar actividades nocturnas.",
+          "Consulta cómo llegar a mercado, biblioteca o puntos de estudio desde la habitación. Una oferta aparentemente más económica puede exigir varios desplazamientos. Incluye esos viajes y el tiempo de traslado en una tabla junto al costo mensual del alojamiento."
+        ]
+      },
+      {
+        "title": "Pregunta por condiciones concretas",
+        "paragraphs": [
+          "Antes de pagar, solicita por escrito qué espacios usarás, quiénes compartirán cocina y baño, si se permiten visitas y qué servicios públicos e internet están incluidos. Pregunta cómo se calcula un consumo adicional y qué sucede si debes salir antes de lo previsto. Comprueba en persona el estado de cerraduras, ventilación, agua y conexión si es posible.",
+          "No envíes documentos sensibles ni anticipos por presión de una publicación. Confirma que la persona que ofrece el inmueble puede contratar y conserva el anuncio, la conversación y el comprobante del pago si decides avanzar. LegalApp del Ministerio de Justicia reúne orientaciones sobre situaciones de arrendamiento que puedes consultar antes de firmar."
+        ]
+      },
+      {
+        "title": "Deja una lista de decisiones verificables",
+        "paragraphs": [
+          "Registra la dirección, fecha de visita, tiempo de desplazamiento, valor anunciado, servicios incluidos, reglas y dudas pendientes para cada alternativa. Al comparar dos lugares, usa los mismos criterios. No tomes los precios de una guía antigua como referencia actual: confirma por escrito la oferta concreta y lee íntegro el acuerdo que te entreguen."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alcaldía de Cartagena · Barrios oficiales",
+        "url": "https://datosabiertos.cartagena.gov.co/dataset/barrios-oficiales-distrito-de-cartagena-de-indias"
+      },
+      {
+        "label": "Ministerio de Justicia · Orientación sobre arrendamientos en LegalApp",
+        "url": "https://www.minjusticia.gov.co/Sala-de-prensa/Paginas/Todo-lo-que-tiene-que-saber-sobre-arrendamientos-lo-encuentra-facil-y-rapidamente-en-LegalApp.aspx"
+      },
+      {
+        "label": "TransCaribe · Rutas del SITM",
+        "url": "https://transcaribe.gov.co/index.php/rutas-sitm/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "presupuesto-primer-mes-cartagena",
+    "title": "Presupuesto para tu primer mes de estudios en Cartagena",
+    "description": "Separa gastos de instalación y gastos recurrentes para planear el inicio del semestre con cifras propias.",
+    "sections": [
+      {
+        "title": "Haz dos listas de gastos",
+        "paragraphs": [
+          "En la primera anota los pagos que ocurren al instalarte, como traslado, adquisición de materiales, depósito pactado o elementos de estudio. En la segunda coloca vivienda, alimentación, transporte, conectividad y otros pagos mensuales. Usa cotizaciones que puedas comprobar y escribe la fecha junto a cada cifra. Deja en blanco aquello que todavía no hayas consultado.",
+          "Si te desplazarás entre sedes, estima el número de viajes de cada semana a partir del horario real. Revisa el operador y las rutas antes de asignar un valor a transporte. Calcula también cuánto tardarás en comprar alimentos y llegar a estudiar, porque ese tiempo afecta la viabilidad del plan."
+        ]
+      },
+      {
+        "title": "Ordena los pagos por fecha",
+        "paragraphs": [
+          "Anota cuándo debes pagar cada concepto, no solo cuánto cuesta. Distingue los pagos que vencen antes de recibir un ingreso o apoyo. Para alimentación, prepara una lista de productos que realmente comprarías, revisa sus precios en los lugares a los que puedes llegar y compara cantidades equivalentes. La estadística mayorista del DANE sirve para observar tendencias, no como precio de compra en un local.",
+          "Suma por separado el costo de instalarte y el gasto mensual. Después calcula cuánto dinero te queda para imprevistos. Si el resultado no alcanza, revisa primero los componentes que puedes cambiar sin afectar vivienda, salud o asistencia a clase, como la frecuencia de compras no esenciales."
+        ]
+      },
+      {
+        "title": "Contrasta el presupuesto con gastos reales",
+        "paragraphs": [
+          "Durante dos semanas guarda tus gastos por fecha y categoría. Compara el resultado con lo previsto y busca la causa de la diferencia: más viajes, comida comprada fuera de casa, material adicional o un servicio no incluido. Actualiza tu presupuesto para el resto del semestre y conserva las fechas de las cotizaciones originales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "DANE · Precios mayoristas SIPSA",
+        "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/agropecuario/sistema-de-informacion-de-precios-sipsa/componente-precios-mayoristas"
+      },
+      {
+        "label": "TransCaribe · Rutas del SITM",
+        "url": "https://transcaribe.gov.co/index.php/rutas-sitm/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "empleo-estudiantil-cartagena-busqueda",
+    "title": "Cómo buscar empleo compatible con tus estudios en Cartagena",
+    "description": "Usa la Agencia Pública de Empleo del SENA, verifica cada vacante y compara sus horarios con tu calendario académico.",
+    "sections": [
+      {
+        "title": "Prepara una búsqueda verificable",
+        "paragraphs": [
+          "Consulta la página de empleabilidad del SENA y abre la Agencia Pública de Empleo desde ese canal oficial. Filtra por ubicación, ocupación y jornada si el buscador ofrece esos campos. Antes de registrarte, define las franjas en las que puedes trabajar a partir de clases, prácticas, tiempo de traslado y estudio independiente.",
+          "Redacta un resumen de habilidades que puedas demostrar con proyectos, actividades académicas o experiencia previa. Mantén actualizados tus datos de contacto y el nivel de formación. Una vacante puede cambiar o cerrar, así que anota su fecha de publicación y vuelve a comprobarla en la plataforma de origen."
+        ]
+      },
+      {
+        "title": "Revisa cada vacante con la misma lista",
+        "paragraphs": [
+          "Registra empleador, lugar de trabajo, funciones, modalidad, horario, requisitos, forma de postulación y fuente. Calcula el viaje de ida y regreso desde la sede donde estarás ese día. Si faltan horario o remuneración, busca el detalle en la oferta oficial antes de aceptar una entrevista o una tarea de prueba.",
+          "No compartas contraseñas ni pagues por participar en un proceso de selección. Verifica que la solicitud se haga por los canales indicados por el empleador o la agencia autorizada. Para ofertas enviadas por redes, comprueba que también aparezcan en el portal o en el sitio institucional del convocante."
+        ]
+      },
+      {
+        "title": "Organiza las postulaciones",
+        "paragraphs": [
+          "Guarda el enlace, la fecha de postulación, la versión de tu hoja de vida y la respuesta recibida. Deja tiempo para preparar entrevistas sin sobreponerlas a evaluaciones obligatorias. Si consigues una oportunidad, confirma por escrito las condiciones y revisa si el horario sigue siendo sostenible durante semanas de parciales o prácticas. Revisa periódicamente el estado de la convocatoria y actualiza la información que presentaste si cambia tu disponibilidad."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "SENA · Busca empleo",
+        "url": "https://www.sena.edu.co/empleabilidad/busque-empleo"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "agenda-cultural-cartagena-estudiantes",
+    "title": "Cómo aprovechar la agenda cultural de Cartagena como estudiante",
+    "description": "Identifica actividades de la ciudad, confirma el acceso y planea una visita sin depender de listados vencidos.",
+    "sections": [
+      {
+        "title": "Busca la programación en el organizador",
+        "paragraphs": [
+          "El Instituto de Patrimonio y Cultura de Cartagena participa en la programación cultural del Distrito. Usa sus canales y los comunicados de la Alcaldía para identificar el evento que te interesa. Comprueba fecha, lugar, organizador, modalidad de entrada y posibles cambios. Una noticia sobre la agenda anual permite descubrir temas, pero cada actividad necesita verificación cercana al día de la visita.",
+          "Si una biblioteca pública anuncia un taller, revisa si exige inscripción o tiene cupos. Si el evento se realiza en un escenario deportivo o un teatro, consulta el acceso en la publicación específica. No presupongas que la entrada sea gratuita ni que el horario de una edición anterior se repita."
+        ]
+      },
+      {
+        "title": "Relaciona la actividad con tus estudios",
+        "paragraphs": [
+          "Elige un motivo para asistir: descansar, conocer la historia local, practicar fotografía, observar una puesta en escena o participar en una conversación sobre ciudad. Anota una pregunta antes de ir y una idea aprendida al regresar. Esto convierte una salida de fin de semana en una experiencia que puedes compartir con tu grupo sin atribuirle al evento un propósito académico que no tenía.",
+          "Si piensas publicar imágenes o reseñas, pide consentimiento a las personas reconocibles y verifica las reglas del recinto. Cuando compartas un evento, enlaza la convocatoria o agenda del organizador y menciona la fecha en que la consultaste."
+        ]
+      },
+      {
+        "title": "Planea el desplazamiento",
+        "paragraphs": [
+          "Ubica el lugar, el punto de entrada y la ruta de regreso. Compara el horario del evento con los servicios de transporte disponibles ese día. Si vas con un grupo, acuerda un punto de encuentro y una alternativa en caso de cambio de sede o cancelación. Consulta nuevamente el canal del organizador antes de salir."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alcaldía de Cartagena · Agenda cultural 2026",
+        "url": "https://cartagena.gov.co/noticias/heroica-vivira-cultura-todo-el-ano-alcaldia-cartagena-presenta-agenda-cultural-2026"
+      },
+      {
+        "label": "IPCC · Convocatorias culturales",
+        "url": "https://convocatorias.ipcc.gov.co/convocatorias"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "deporte-recreacion-ider-cartagena",
+    "title": "Cómo consultar escenarios deportivos y recreativos del IDER",
+    "description": "Identifica un escenario deportivo en Cartagena y verifica directamente sus condiciones de uso.",
+    "sections": [
+      {
+        "title": "Encuentra el escenario adecuado",
+        "paragraphs": [
+          "El IDER publica información sobre los escenarios deportivos que administra. Empieza por su directorio y elige un lugar según actividad, ubicación y facilidad de llegada desde casa o universidad. La ficha permite iniciar la búsqueda, pero conviene confirmar con el instituto si el espacio recibe público general, si hay programación y si existe alguna restricción temporal.",
+          "Distingue el uso individual de una solicitud para entrenar con un club o realizar una actividad colectiva. Los trámites pueden ser diferentes. Si estás organizando un grupo universitario, pregunta por la disponibilidad de la fecha concreta antes de invitar participantes."
+        ]
+      },
+      {
+        "title": "Consulta el procedimiento aplicable",
+        "paragraphs": [
+          "La sección de atención ciudadana del IDER reúne instructivos y formatos para solicitudes de préstamo de escenarios. Lee el documento correspondiente al tipo de actividad y comprueba quién debe presentarlo. Anota los soportes, plazos de respuesta y condiciones de uso que indica la versión vigente. No interpretes una ficha de escenario como una reserva confirmada.",
+          "Para una actividad recurrente prepara fechas alternativas, número estimado de asistentes y necesidades de accesibilidad. Pregunta también por implementos permitidos, reglas de cuidado y canales para informar un problema. Guarda la respuesta institucional antes de anunciar un horario."
+        ]
+      },
+      {
+        "title": "Evalúa el costo total de asistir",
+        "paragraphs": [
+          "Haz una visita de reconocimiento cuando sea posible. Registra ruta de ida y vuelta, tiempo de traslado, iluminación y elementos que debes llevar. Si se anuncia una actividad o inscripción, verifica su costo y requisitos en la publicación específica del IDER. Compara esa información con tu calendario académico para elegir una opción sostenible. Si vas con otras personas, acuerda antes cómo registrar asistentes y quién confirmará cualquier cambio con el instituto."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDER · Escenarios mayores",
+        "url": "https://ider.gov.co/escenarios-mayores/"
+      },
+      {
+        "label": "IDER · Préstamo de escenarios deportivos",
+        "url": "https://ider.gov.co/atencion-y-servicio-a-la-ciudadania/prestamos-de-escenarios-deportivos/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "transcaribe-accesibilidad-movilidad-reducida",
+    "title": "Accesibilidad en TransCaribe para estudiantes con movilidad reducida",
+    "description": "Consulta los canales oficiales y prepara un trayecto que contemple accesos, tarjeta y transbordos.",
+    "sections": [
+      {
+        "title": "Aclara tu necesidad antes de elegir una ruta",
+        "paragraphs": [
+          "Busca en el mapa de rutas la estación o parada cercana a tu destino y señala los tramos en los que necesitas apoyo, espacio o una entrada distinta. Consulta el estado del paradero y del vehículo en el canal de TransCaribe, porque una descripción general del sistema no garantiza las condiciones de un viaje específico. Guarda una ruta alternativa que puedas evaluar con seguridad.",
+          "Si requieres el acceso por puerta o torniquete para personas con movilidad reducida, lee el comunicado del operador sobre la tarjeta personalizada PMR. Allí se explica que una tarjeta común no habilita ese acceso y se indica el Centro de Atención al Usuario como canal de orientación. Confirma la documentación y el procedimiento vigentes antes de desplazarte."
+        ]
+      },
+      {
+        "title": "Calcula todo el desplazamiento",
+        "paragraphs": [
+          "Incluye el trayecto entre la parada y la entrada de tu sede, los cruces peatonales y cualquier transbordo. Compara la ida con el regreso: un sentido puede usar otra parada o exigir una caminata distinta. Si una estación o ascenso presenta una barrera, registra lugar, fecha y ruta para comunicar el problema al operador con datos concretos.",
+          "Antes del primer día de clase practica el recorrido en un horario parecido al que usarás. Lleva el tiempo real a tu calendario, especialmente si debes pasar de una sede a otra. Solicita una alternativa académica a la dependencia correspondiente cuando el desplazamiento afecte una actividad obligatoria."
+        ]
+      },
+      {
+        "title": "Actualiza el plan cuando haya cambios",
+        "paragraphs": [
+          "Revisa los avisos operativos antes de salir y cada vez que haya obras o desvíos. Conserva los canales de atención del operador para consultar accesos o reportar barreras. La información de esta guía es orientativa y la confirmación sobre accesibilidad de una ruta concreta debe venir de TransCaribe."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "TransCaribe · Comunicado sobre acceso PMR",
+        "url": "https://transcaribe.gov.co/index.php/noticia/comunicado-de-transcaribe-sobre-acceso-de-personas-con-movilidad-reducida-al-sistema/"
+      },
+      {
+        "label": "TransCaribe · Rutas del SITM",
+        "url": "https://transcaribe.gov.co/index.php/rutas-sitm/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "desvios-transcaribe-clases-cartagena",
+    "title": "Qué hacer si una ruta de TransCaribe cambia antes de clases",
+    "description": "Comprueba desvíos y paraderos afectados antes de elegir otro trayecto hacia la universidad.",
+    "sections": [
+      {
+        "title": "Comprueba si el aviso afecta tu sentido de viaje",
+        "paragraphs": [
+          "Abre el sitio del operador y localiza el aviso más reciente de la ruta que usas. Lee la fecha de publicación, el tramo intervenido, el sentido y los paraderos que dejan de atenderse. Una obra puede modificar solo una dirección, por lo que revisa por separado la ida y el regreso. El anuncio específico tiene prioridad sobre la ruta habitual que guardaste.",
+          "TransCaribe informó que dispone de un canal oficial de WhatsApp para novedades de operación. Si decides seguirlo, llega al canal desde la publicación del operador. Evita reenviar capturas antiguas sin fecha ni enlace, ya que un desvío temporal puede haber terminado."
+        ]
+      },
+      {
+        "title": "Calcula una alternativa completa",
+        "paragraphs": [
+          "Marca el último paradero que sí se atiende y busca una opción para llegar al campus desde allí. Comprueba la caminata y la necesidad de transbordo. Si dependes de un trayecto accesible, pregunta al operador qué alternativa cumple tus necesidades antes de viajar. Incluye tiempo adicional en el calendario cuando se anuncien obras o cierres viales.",
+          "Si vas a una práctica o examen, comunica con anticipación el cambio de transporte por el canal de la asignatura. Comparte el enlace oficial y la ruta afectada. Así la información puede verificarse sin divulgar datos personales ni afirmar que todas las personas de la clase están en la misma situación."
+        ]
+      },
+      {
+        "title": "Revisa el aviso después del viaje",
+        "paragraphs": [
+          "Al terminar la jornada, vuelve a comprobar si el operador publicó una actualización o restableció la ruta. Guarda una segunda alternativa para el día siguiente, pero ajusta el plan a la información vigente. Una noticia de desvío funciona como ejemplo del tipo de aviso que debes leer, no como una instrucción permanente de circulación."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "TransCaribe · Canal oficial de novedades",
+        "url": "https://transcaribe.gov.co/index.php/noticia/transcaribe-lanza-su-canal-oficial-de-whatsapp-para-informar-en-tiempo-real-novedades-de-su-operacion/"
+      },
+      {
+        "label": "TransCaribe · Portal de operación",
+        "url": "https://transcaribe.gov.co/"
+      },
+      {
+        "label": "TransCaribe · Ejemplo de aviso de desvío",
+        "url": "https://transcaribe.gov.co/index.php/noticia/por-obras-en-la-avenida-del-consulado-transcaribe-activa-desvio-en-su-ruta-x103/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "lluvia-cartagena-camino-universidad",
+    "title": "Cómo planear el trayecto a la universidad cuando llueve en Cartagena",
+    "description": "Consulta alertas oficiales, prevé una ruta alternativa y comunica cambios sin depender de pronósticos antiguos.",
+    "sections": [
+      {
+        "title": "Revisa la información reciente",
+        "paragraphs": [
+          "Antes de salir consulta el boletín vigente del IDEAM y las comunicaciones de gestión del riesgo de Cartagena. Fíjate en la hora de emisión y en el ámbito geográfico de la alerta. Un pronóstico para el departamento no describe necesariamente cada calle de tu recorrido. Comprueba por separado las novedades del transporte y las instrucciones de las autoridades.",
+          "Si se informa un cierre, encharcamiento o riesgo en un tramo, evita improvisar un paso por una calle desconocida. Busca una ruta autorizada y verifica si la parada o la entrada del campus siguen disponibles. Si hay instrucción oficial de no desplazarse, sigue esa comunicación."
+        ]
+      },
+      {
+        "title": "Prepara una alternativa académica",
+        "paragraphs": [
+          "Guarda los contactos oficiales de tu asignatura o dependencia para comunicar una demora o impedimento. Ten a mano el material de clase descargado para continuar una tarea desde un lugar seguro cuando la movilidad se interrumpa. Anota qué actividad exige presencia y cuál puedes avanzar a distancia, sin suponer que la universidad haya autorizado un cambio de modalidad.",
+          "Si el pronóstico empeora mientras estás en clase, revisa el regreso antes de salir. La disponibilidad de una ruta o de un paradero puede cambiar durante el día. Deja margen para el desplazamiento y evita fijar una segunda actividad inmediata si dependes de conexiones sucesivas."
+        ]
+      },
+      {
+        "title": "Distingue aviso y experiencia personal",
+        "paragraphs": [
+          "Si compartes una alerta con compañeros, incluye fuente, fecha y hora. Describe la ruta que tú verificaste y evita presentar una observación de un tramo como estado de toda la ciudad. Vuelve a consultar el boletín antes de tomar decisiones, ya que se actualiza y puede retirar o modificar alertas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDEAM · Boletín más reciente de condiciones y alertas",
+        "url": "https://ideam.gov.co/sala-de-prensa/boletines/ultimo/Bolet%C3%ADn-de-Condiciones-Hidrometeorol%C3%B3gicas-Actuales%2C-Alertas-y-Pron%C3%B3sticos-%28BCH%29"
+      },
+      {
+        "label": "Alcaldía de Cartagena · Información sobre lluvias y riesgo",
+        "url": "https://cartagena.gov.co/noticias/temporada-lluvias-pero-menos-lluvias-asi-puede-influir-el-nino-el-clima-cartagena"
+      },
+      {
+        "label": "TransCaribe · Operación y novedades",
+        "url": "https://transcaribe.gov.co/"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "ubicar-barrio-cartagena-tramites",
+    "title": "Cómo verificar barrio y localidad para un trámite en Cartagena",
+    "description": "Consulta los datos abiertos y el visor distrital antes de registrar una dirección en un formulario.",
+    "sections": [
+      {
+        "title": "Separa dirección, barrio y localidad",
+        "paragraphs": [
+          "Escribe la dirección tal como aparece en un documento o en la información que recibiste del lugar. Comprueba el nombre del barrio en el conjunto de datos de barrios oficiales del Distrito. Después identifica su localidad administrativa en el mismo recurso o en el conjunto de localidades. No deduzcas una localidad por proximidad a otro barrio, porque el límite puede no ser evidente en un mapa de calles.",
+          "La cartografía distrital es una ayuda para localizar el área. Si vas a diligenciar un formulario institucional, utiliza la clasificación que indique ese trámite. Guarda el nombre y la fecha de consulta de la fuente por si la plataforma ofrece una etiqueta distinta."
+        ]
+      },
+      {
+        "title": "Comprueba que el dato corresponde a tu lugar",
+        "paragraphs": [
+          "Compara la ubicación aproximada con una vía y un punto de referencia, y confirma el nombre en los datos abiertos del Distrito. Revisa que el nombre de barrio en el anuncio de arriendo, la factura o el registro no se refiera a una zona vecina. Si hay discrepancia, solicita a la entidad o al propietario la dirección utilizada en su base oficial.",
+          "Evita publicar en grupos abiertos tu dirección exacta junto con horarios personales o documentos de identidad. Para pedir orientación a compañeros suele bastar la zona general, la sede a la que viajas o el nombre del barrio."
+        ]
+      },
+      {
+        "title": "Registra una fuente para futuras consultas",
+        "paragraphs": [
+          "Anota la página y la fecha de consulta en tu carpeta de trámites. Cuando cambies de habitación o sede, revisa nuevamente el dato. Esta comprobación ayuda a completar formularios y planear desplazamientos, pero las condiciones de un servicio o beneficio dependen de sus propios requisitos oficiales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alcaldía de Cartagena · Barrios oficiales",
+        "url": "https://datosabiertos.cartagena.gov.co/dataset/barrios-oficiales-distrito-de-cartagena-de-indias"
+      },
+      {
+        "label": "Alcaldía de Cartagena · Localidades del Distrito",
+        "url": "https://datosabiertos.cartagena.gov.co/dataset/localidades-del-distrito-de-cartagena"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "slug": "peticion-servicio-distrital-cartagena",
+    "title": "Cómo radicar y seguir una solicitud ante la Alcaldía de Cartagena",
+    "description": "Prepara una petición sobre un servicio distrital, identifica el canal oficial y conserva la constancia de radicación.",
+    "sections": [
+      {
+        "title": "Define exactamente qué necesitas",
+        "paragraphs": [
+          "Antes de abrir el formulario de atención ciudadana, escribe el servicio, lugar y fecha relacionados con tu solicitud. Describe el hecho en orden y formula una petición concreta, por ejemplo pedir información sobre acceso a una zona Wi-Fi o reportar una falla en un espacio público. Reúne las pruebas pertinentes sin incluir datos privados de terceras personas que no sean necesarios.",
+          "En el portal de Servicio al Ciudadano se publican los enlaces de radicación de PQRSD y el canal de seguimiento. Comprueba que llegaste al dominio institucional antes de introducir datos personales. Si tu solicitud corresponde a una dependencia universitaria, usa los canales de la universidad en vez de enviarla al Distrito."
+        ]
+      },
+      {
+        "title": "Conserva la constancia",
+        "paragraphs": [
+          "Al enviar el formulario guarda el número o código de radicación y el comprobante que emita el sistema. Revisa el correo indicado para conocer la respuesta o solicitudes de información adicional. No confundas la confirmación de envío del navegador con una radicación efectiva: la referencia del sistema es la constancia que permite consultar el estado.",
+          "Si la plataforma presenta un error, evita enviar la misma petición varias veces sin revisar primero si existe un radicado. Consulta el seguimiento de correspondencia desde el portal de la Alcaldía o contacta su servicio de atención con la información que conservaste."
+        ]
+      },
+      {
+        "title": "Haz seguimiento al resultado",
+        "paragraphs": [
+          "Vuelve al portal de seguimiento con el código y la clave asociados al trámite. Guarda la fecha de cada respuesta y la acción indicada. Si compartes el caso con un grupo estudiantil, resume el resultado sin publicar códigos de acceso, direcciones exactas, números de documento o datos de quien presentó la petición."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alcaldía de Cartagena · Servicio al Ciudadano",
+        "url": "https://cartagena.gov.co/servicio-al-ciudadano"
+      }
+    ],
+    "area": "cartagena",
+    "reviewedAt": "2026-12-04"
+  }
+]

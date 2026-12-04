@@ -67,7 +67,7 @@ export function libraryMarkup(resources, guides) {
 <section aria-labelledby="biblioteca-comunidad">
 <h2 id="biblioteca-comunidad">Biblioteca de la comunidad</h2>
 <ul>
-<li><a href="/#biblioteca">Explorar materiales compartidos</a></li>
+<li><a href="/biblioteca-comunidad.html">Buscar materiales compartidos</a></li>
 <li><a href="/biblioteca-upload.html">Aportar material propio o autorizado</a></li>
 <li><a href="/literatura-cientifica.html">Buscar literatura científica</a></li>
 <li><a href="/politica-editorial.html">Reportar un enlace o solicitar una corrección</a></li>

@@ -5,16 +5,20 @@ import { escape, navigationLinks, origin, page } from './public-shell.mjs';
 import { toolingRoutes } from './generate-herramientas.mjs';
 import { libraryMarkup, libraryRoute } from './public-library.mjs';
 import { opportunityHead, opportunityMarkup } from './public-opportunities.mjs';
+import { communityLibraryBody, communityLibraryHead, communityLibraryRoute } from './community-library.mjs';
+import { marketRoute, marketMarkup, marketHead, marketAdminRoute, marketAdminMarkup, marketAdminHead } from './market-pages.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
 const disk = path => path === '/' ? 'index.html' : path.endsWith('/') ? `${path.slice(1)}index.html` : path.slice(1);
 const check = process.argv.includes('--check');
+const planned = new Map();
+const removed = [];
 
 function output(path, text) {
   const target = new URL(path, root);
   if (check) assert.equal(readFileSync(target, 'utf8'), text, `${path} está desactualizado`);
-  else writeFileSync(target, text);
+  else planned.set(path, text);
 }
 
 const areas = {
@@ -133,6 +137,14 @@ ${related.length ? `<section><h2>Lecturas relacionadas</h2><ul>${related.map(ite
 </article>`, { crumbs: [[areas[area][0], areaPath(area)]], area: areaPath(area), type: 'article' });
 }
 
+add(marketRoute, marketMarkup, { head: marketHead, robots: 'noindex, follow' });
+add(marketAdminRoute, marketAdminMarkup, { head: marketAdminHead, robots: 'noindex, follow' });
+
+add(communityLibraryRoute, communityLibraryBody, {
+  head: communityLibraryHead, robots: 'noindex, follow',
+  crumbs: [[libraryRoute.title, libraryRoute.path]]
+});
+
 const about = { path: '/sobre-odontoudec.html', title: 'Sobre OdontoUdeC', description: 'Conoce la comunidad estudiantil, sus recursos y sus canales de participación.' };
 add(about, `${intro(about.title, about.description)}
 <div class="public-reading">
@@ -158,10 +170,14 @@ add(editorial, `${intro(editorial.title, editorial.description)}
 for (const file of readdirSync(root).filter(file => /^lectura-[a-z0-9-]+\.html$/.test(file))) {
   if (generated.has(`/${file}`) || !read(file).includes('<!-- Generado por scripts/generate-public-site.mjs -->')) continue;
   assert(!check, `Lectura retirada que sigue en el directorio público: ${file}`);
-  unlinkSync(new URL(file, root));
+  removed.push(file);
 }
 
 routes.push(...toolingRoutes);
+
+const studyPrograms = guides.filter(guide => guide.slug.startsWith('programa-') && guide.area === 'universidad')
+  .map(({ slug, title, path }) => ({ slug, title, path }));
+output('assets/study-programs.json', `${JSON.stringify(studyPrograms, null, 2)}\n`);
 
 routes.sort((a, b) => a.path.localeCompare(b.path));
 const search = { path: '/buscar.html', title: 'Buscar en OdontoUdeC', description: 'Encuentra guías, herramientas y recursos públicos de OdontoUdeC.' };
@@ -183,7 +199,7 @@ for (const route of routes) {
   assert(/^\/(?:[a-z0-9][a-z0-9/-]*(?:\.html|\/))?$/.test(route.path), `Ruta pública inválida: ${route.path}`);
   assert(!paths.has(route.path), `Ruta pública repetida: ${route.path}`);
   paths.add(route.path);
-  const html = read(disk(route.path));
+  const html = planned.get(disk(route.path)) || read(disk(route.path));
   const canonical = new URL(route.path, origin).href;
   assert(html.includes(`rel="canonical" href="${canonical}"`), `Canónica incorrecta: ${route.path}`);
   assert(!/<meta\b[^>]*\bname="robots"[^>]*\bnoindex/i.test(html), `Ruta no indexable: ${route.path}`);
@@ -211,4 +227,8 @@ output('index.html', home
   .replace(/<!-- public-home-nav:start -->[\s\S]*?<!-- public-home-nav:end -->/, nav)
   .replace(/<!-- public-mobile-nav:start -->[\s\S]*?<!-- public-mobile-nav:end -->/, mobileNav));
 
+if (!check) {
+  for (const [path, content] of planned) writeFileSync(new URL(path, root), content);
+  for (const file of removed) unlinkSync(new URL(file, root));
+}
 console.log(`${routes.length} rutas públicas e indexables verificadas en ${fileURLToPath(root)}`);

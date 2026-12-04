@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- Generado por scripts/generate-public-site.mjs -->
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#32105f">
+<title>Materiales de la comunidad | OdontoUdeC</title>
+<meta name="description" content="Busca apuntes y recursos compartidos por la comunidad de OdontoUdeC por título, asignatura, semestre y tipo.">
+<link rel="canonical" href="https://odontoudec.online/biblioteca-comunidad.html">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OdontoUdeC">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Materiales de la comunidad">
+<meta property="og:description" content="Busca apuntes y recursos compartidos por la comunidad de OdontoUdeC por título, asignatura, semestre y tipo.">
+<meta property="og:url" content="https://odontoudec.online/biblioteca-comunidad.html">
+<meta property="og:image" content="https://odontoudec.online/assets/download-removebg-preview%20(2).png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/pwa-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/public-site.css">
+<link rel="stylesheet" href="/assets/community-library.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="/assets/community-library.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://odontoudec.online/"},{"@type":"ListItem","position":2,"name":"Biblioteca académica","item":"https://odontoudec.online/biblioteca.html"},{"@type":"ListItem","position":3,"name":"Materiales de la comunidad","item":"https://odontoudec.online/biblioteca-comunidad.html"}]}</script>
+</head>
+<body class="public-site">
+<a class="public-skip" href="#contenido">Saltar al contenido</a>
+<header class="public-header">
+  <div class="public-wrap public-header-row">
+    <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec.webp" width="42" height="42" alt="">OdontoUdeC</a>
+    <a class="public-search-link" href="/buscar.html">Buscar</a>
+    <nav class="public-nav" aria-label="Navegación principal"><a href="/">Inicio</a>
+<a href="/academia.html">Academia</a>
+<a href="/universidad.html">Universidad</a>
+<a href="/cartagena.html">Cartagena</a>
+<a href="/actualidad.html">Actualidad</a>
+<a href="/#comunidad">Comunidad</a>
+<a href="/oportunidades.html">Oportunidades</a>
+<a href="/mi-espacio.html">Mi espacio</a></nav>
+  </div>
+</header>
+<main id="contenido" class="public-wrap ">
+<nav class="public-crumbs" aria-label="Ruta de navegación">
+  <ol><li><a href="/">Inicio</a></li><li><a href="/biblioteca.html">Biblioteca académica</a></li><li aria-current="page">Materiales de la comunidad</li></ol>
+</nav>
+<header class="public-intro">
+<h1>Materiales de la comunidad</h1>
+<p>Consulta los enlaces académicos compartidos en OdontoUdeC. Filtra por asignatura, semestre y tipo de material.</p>
+</header>
+<div class="public-reading">
+<p>Los recursos son aportes de la comunidad. Revisa la fuente y las condiciones de uso antes de descargar o compartir un archivo. Los materiales guardados en tu cuenta también se pueden organizar en <a href="/mi-espacio.html">Mi espacio</a>.</p>
+</div>
+<form id="community-library-filters" class="public-search" role="search" aria-label="Buscar materiales de la comunidad">
+  <label>Título<input name="title" type="search" maxlength="80" placeholder="Busca por título"></label>
+  <label>Asignatura<input name="subject" type="search" maxlength="80" placeholder="Ej. Anatomía"></label>
+  <label>Semestre<select name="semester">
+    <option value="">Todos</option>
+    <option value="general">General</option>
+    <option value="1">1.º semestre</option><option value="2">2.º semestre</option><option value="3">3.º semestre</option><option value="4">4.º semestre</option><option value="5">5.º semestre</option><option value="6">6.º semestre</option><option value="7">7.º semestre</option><option value="8">8.º semestre</option><option value="9">9.º semestre</option><option value="10">10.º semestre</option>
+  </select></label>
+  <label>Tipo<select name="type">
+    <option value="">Todos</option>
+    <option>Apuntes</option><option>Guía</option><option>Video</option>
+    <option>Artículo</option><option>Libro</option><option>Otro</option>
+  </select></label>
+  <button type="submit">Buscar</button>
+  <button type="reset">Limpiar filtros</button>
+</form>
+<p id="community-library-account">Puedes consultar el catálogo sin iniciar sesión. <a href="/#acceso">Accede a tu cuenta</a> para guardar materiales.</p>
+<p id="community-library-status" role="status">Cargando materiales…</p>
+<div id="community-library-results" class="community-library-results"></div>
+<nav class="community-library-pages" aria-label="Páginas de materiales">
+  <button type="button" id="community-library-prev" disabled>Anterior</button>
+  <span id="community-library-page"></span>
+  <button type="button" id="community-library-next" disabled>Siguiente</button>
+</nav>
+<noscript><p>Activa JavaScript para consultar los materiales comunitarios. También puedes explorar los <a href="/biblioteca.html">recursos seleccionados de la biblioteca</a>.</p></noscript>
+<p><a href="/biblioteca.html">Recursos seleccionados y guías de investigación</a> · <a href="/politica-editorial.html">Reportar un recurso o solicitar una corrección</a></p>
+</main>
+<footer class="public-footer">
+<div class="public-wrap">
+  <p>OdontoUdeC · Comunidad estudiantil independiente de la Universidad de Cartagena</p>
+  <nav aria-label="Enlaces del sitio">
+    <a href="/sobre-odontoudec.html">Sobre OdontoUdeC</a>
+    <a href="/politica-editorial.html">Política editorial y contacto</a>
+    <a href="/privacidad.html">Privacidad</a>
+    <a href="/terminos.html">Términos</a>
+  </nav>
+</div>
+</footer>
+</body>
+</html>
