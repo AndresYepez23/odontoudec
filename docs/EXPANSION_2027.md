@@ -30,7 +30,7 @@ El catálogo tiene 140 URLs indexables verificadas. El sitemap es el inventario 
 | Rutas recuperadas | Se preservaron `/guias/` y sus 21 lecturas históricas para los enlaces existentes. Esas lecturas históricas quedan fuera del recuento de 140, a la espera de revisar vigencia y solapamientos. |
 | Borradores | Siete propuestas con fuentes fechadas en `content/actualidad.json`. Solo se distribuyen con el código de revisión. Una entrada con `draft: true` queda fuera de la generación pública, del buscador y del sitemap. |
 | Perfil de otros programas | Selector para las 16 fichas de pregrado y seguimiento manual de asignaturas para los 15 programas distintos de Odontología. El progreso odontológico actual sigue en `academic_progress`; los nuevos registros usan una tabla separada. La interfaz se oculta hasta que la migración correspondiente esté disponible. |
-| Cola editorial | Borradores privados, revisión, historial de versiones, conflicto de edición y exportación de contenido aprobado para generación estática. La edición de noticias exige nombre real de autoría y categoría, los incluye en la exportación y el generador los exige antes de crear una página pública. Requiere migración y la actualización coordinada de la API administrativa del Worker antes de activarse. Aprobar un borrador no lo publica automáticamente. |
+| Cola editorial | Borradores privados, revisión, historial de versiones, conflicto de edición y exportación de contenido aprobado para generación estática. La edición de noticias pide autoría y categoría, las incluye en la exportación y el generador las exige antes de crear una página pública. Un importador local incorpora el JSON exportado al catálogo sin editarlo a mano. Requiere migración y la actualización coordinada de la API administrativa del Worker antes de activarse. Aprobar un borrador no lo publica automáticamente. |
 | Mercado estudiantil | Páginas de anuncios y moderación preparadas, con políticas RLS propuestas, reportes, favoritos, límites de publicación y fotos privadas. Están sin enlaces de navegación, con `noindex`, y no deben habilitarse antes de aplicar y probar la migración con roles reales. No se procesan pagos. |
 
 Se corrigió el guardado de encuestas para devolver constancia de la fila persistida, reconocer una respuesta preexistente tras un fallo de conexión y paginar la vista administrativa con conteo exacto. La consulta heredada de MCP conserva el contrato sin parámetro de página. El banco de pacientes mantiene sus entradas y solo limpia los formularios tras recibir un identificador de registro válido. Los fallos conservan los datos ingresados.
@@ -38,6 +38,22 @@ Se corrigió el guardado de encuestas para devolver constancia de la fila persis
 PostHog se inicia en las páginas expresamente habilitadas del dominio cuando el navegador tiene consentimiento. Los eventos permitidos usan un identificador aleatorio local y excluyen parámetros de URL, textos ingresados y grabación de sesión. El cambio reduce la cobertura de las métricas históricas y los visitantes medidos pasan a representar navegadores que autorizan la medición. La suscripción a OneSignal sigue su flujo existente.
 
 ## Generación y regresión
+
+### Incorporación de contenido aprobado
+
+El panel permite descargar un JSON cuando la entrada está aprobada y ha llegado su fecha de exportación. El responsable editorial debe comprobar autoría, vigencia y fuentes antes de incorporarlo. Desde la raíz del repositorio:
+
+```sh
+node scripts/import-editorial-export.mjs ruta/al/archivo-exportado.json --check
+node scripts/import-editorial-export.mjs ruta/al/archivo-exportado.json --write
+node scripts/generate-public-site.mjs
+node scripts/generate-public-site.mjs --check
+python scripts/validate-public-links.py
+```
+
+El importador solo acepta una lectura por archivo, rechaza colisiones con páginas públicas y no reemplaza una fecha o revisión editorial más reciente. Una noticia necesita autoría y categoría; el generador las muestra junto a la lectura. La importación modifica archivos locales que aún requieren revisión en el PR. No ejecuta un despliegue ni publica desde la base de datos.
+
+### Comprobaciones
 
 Desde la raíz, con Node.js 24:
 
@@ -49,6 +65,7 @@ node scripts/validate-herramientas.mjs
 python scripts/validate-public-links.py
 node scripts/validate-survey-contract.mjs
 node --test scripts/test-survey-reliability.mjs scripts/validate-privacy-contract.mjs scripts/test-editorial-api.mjs
+node --test scripts/test-editorial-import.mjs
 ```
 
 - El generador valida canónicas, H1, unicidad de rutas, referencias de lecturas relacionadas y exclusiones de indexación. El validador local verificó 140 páginas indexables y 365 destinos internos. Un rastreo HTTP adicional comprobó 142 páginas del catálogo, 368 destinos locales y la respuesta 404, sin enlaces rotos.
@@ -63,6 +80,8 @@ node --test scripts/test-survey-reliability.mjs scripts/validate-privacy-contrac
 - La cola editorial se probó con noticias sin autor o categoría rechazadas por la API, una exportación aprobada que conserva ambos campos y una generación temporal de página y catálogo con estos metadatos. La noticia de prueba se retiró; las siete propuestas reales siguen como borrador. Chromium verificó el formulario de autoría en móvil.
 - La biblioteca comunitaria se probó con 45 recursos simulados, paginación, filtros y guardado de cuenta a 320 y 1280 px. Las páginas preparadas de mercado y perfil se abrieron sin sesión a 390 px; la primera conserva una respuesta legible cuando faltan las tablas nuevas. El perfil también se probó con sesión y base simuladas al cambiar a Medicina y registrar una asignatura. La cola editorial pasó pruebas de API simulada para autorización, borrador, revisión, conflicto, exportación e historial. Ninguna de estas pruebas sustituye la verificación de las nuevas políticas RLS con usuarios reales.
 - Las 22 fuentes citadas en las once guías de biblioteca y servicios universitarios de la tanda anterior respondieron HTTP 200 al comprobarlas. Cada una supera 290 palabras de contenido diferenciado. Chromium comprobó biblioteca, una lectura de PRISMA y sus fuentes a 320 y 1280 px. En la tanda anterior se añadieron trece guías diferenciadas: dos para pacientes, cuatro de investigación, tres de trámites universitarios y cuatro de estudio odontológico. Las fuentes se comprobaron en sus portales de origen y las páginas entraron en el rastreo HTTP. Después se añadieron cuatro guías de oportunidades con portales oficiales de Fulbright Colombia, Minciencias, DAAD y Voluntarios de Naciones Unidas; el portal informativo de esta última entidad responde a la búsqueda web, aunque bloquea el cliente HTTP automatizado.
+- Una revisión de 151 enlaces externos únicos encontró 143 respuestas HTTP 200 y un enlace al plan 662 de Biología que respondía 404 aunque seguía publicado en la ficha institucional. Se retiró el enlace directo roto y la guía indica solicitar la versión vigente al programa. Las demás respuestas no concluyentes fueron tres HTTP 203 de PubMed, errores temporales o bloqueos del cliente automatizado; no se declararon caídas definitivas sin comprobar la fuente por otra vía.
+- El importador editorial pasó pruebas de esquema, autoría y categoría de noticias, colisiones de identificadores, versiones y modo de revisión sin escritura. Una importación temporal con `--write` creó la página y sus metadatos; se restauró el catálogo y el generador retiró los artefactos de prueba.
 - Se contrastaron la política del programa AdSense y las políticas antispam de Google Search. La rama incorpora transparencias editoriales y rutas públicas. Sigue pendiente la revisión completa de cumplimiento y la eventual solicitud de monetización. [Políticas de AdSense](https://support.google.com/adsense/answer/48182?hl=es) · [Políticas de Google Search](https://developers.google.com/search/docs/essentials/spam-policies?hl=es)
 
 ## Continuidad y despliegue

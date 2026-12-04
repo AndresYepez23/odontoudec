@@ -579,6 +579,7 @@ exports.handler = async function (event) {
           slug: entry.slug, area: entry.area, title: entry.title,
           description: entry.description, sections: entry.sections, sources: entry.sources,
           ...(entry.area === "actualidad" ? { authorName: entry.author_name, category: entry.category } : {}),
+          editorialRevision: entry.revision,
           reviewedAt: entry.reviewed_at.slice(0, 10)
         }] });
       }

@@ -514,7 +514,7 @@
       {
         "title": "Qué buscar en el plan de estudios",
         "paragraphs": [
-          "Busca en la malla el recorrido desde los fundamentos de biología hasta las áreas que te interesan, como ecología o genética. Confirma con el programa la versión de malla, pues la ficha puede identificar más de un plan."
+          "Busca en la malla el recorrido desde los fundamentos de biología hasta las áreas que te interesan, como ecología o genética. Confirma con el programa la versión de malla, pues la ficha identifica más de un plan. Si el enlace de alguno no abre, solicita la versión vigente al programa."
         ]
       },
       {
@@ -534,15 +534,11 @@
         "url": "https://drive.google.com/file/d/1Aew18ijp6qWKLgZPJXCALCgCN5J6XSGz/view"
       },
       {
-        "label": "Universidad de Cartagena · Plan 662",
-        "url": "https://drive.google.com/file/d/1_tzfAL77DdPowLqQ6JrsLw9EJ8RrO__E/view"
-      },
-      {
         "label": "Universidad de Cartagena · Oferta académica de pregrado",
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-04"
   },
   {
     "slug": "programa-matematicas",

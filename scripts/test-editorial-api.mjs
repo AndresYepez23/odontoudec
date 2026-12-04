@@ -79,6 +79,7 @@ assert.equal(approved.body.entry.revision, 3);
 const exported = await call('editorial-export', 'GET', null, { id: articleId });
 assert.equal(exported.body.content[0].slug, content.slug);
 assert.equal(exported.body.content[0].reviewedAt.length, 10);
+assert.equal(exported.body.content[0].editorialRevision, 3);
 assert.equal((await call('editorial-history', 'GET', null, { id: articleId })).body.revisions.length, 3);
 const news = {
   ...content, area: 'actualidad', slug: 'aviso-universitario-verificado',
