@@ -123,3 +123,10 @@
 .tools-odontogram-teeth button[aria-pressed="true"] { background: #54218b; color: white; }
 .tools-odontogram-teeth button:focus-visible { outline: 3px solid #d7a928; outline-offset: 2px; }
 @media (max-width: 850px) { .tools-odontogram { grid-template-columns: 1fr; } }
+.tools-anatomy-diagram { width: min(100%, 19rem); margin-inline: auto; }
+.tools-anatomy-diagram svg { display: block; width: 100%; height: auto; }
+.tools-anatomy-diagram path.is-selected { stroke: #32105f; stroke-width: 5; }
+.tools-anatomy-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tools-anatomy-controls button[aria-pressed="true"] { background: #54218b; color: white; }
+.tools-convert-preview { display: block; width: 100%; min-height: 22rem; border: 1px solid #ded2e7; border-radius: .5rem; background: white; }
+.tools-convert-preview[hidden] { display: none; }

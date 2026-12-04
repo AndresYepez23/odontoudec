@@ -354,6 +354,58 @@ ${text('title', 'Actividad o entrega', true, 100)}
 <p>Referencia: <a href="https://www.fdiworlddental.org/" target="_blank" rel="noopener noreferrer">FDI World Dental Federation</a>. Verifica los criterios clínicos con tu docente.</p>`
   },
   {
+    slug: 'anatomia-dental-interactiva',
+    title: 'Anatomía dental interactiva',
+    category: 'Rendimiento académico',
+    heading: 'Explora los tejidos del diente',
+    module: 'herramientas-anatomia.mjs',
+    description: 'Selecciona esmalte, dentina, pulpa y cemento en un esquema educativo de corona y raíz.',
+    explanation: 'El esquema representa un diente de una raíz sin proporciones clínicas. Selecciona cada tejido para ubicarlo y leer su función general. Complementa la vista con láminas histológicas y los materiales de tu asignatura; la forma real varía entre dientes y personas.',
+    example: 'Selecciona cemento y comprueba que se sitúa sobre la raíz; después selecciona esmalte y compara la cubierta de la corona.',
+    fields: `<p>Esquema simplificado de un diente permanente de una raíz. No se usa para diagnóstico ni planificación clínica.</p>
+<div data-anatomy-diagram class="tools-anatomy-diagram"></div>
+<div data-anatomy-controls class="tools-anatomy-controls" aria-label="Tejidos dentales"></div>
+<div class="tools-result" data-result role="status">Selecciona un tejido para ver su ubicación.</div>
+<p>Fuente de estudio: <a href="https://www.ncbi.nlm.nih.gov/books/NBK279619/">NCBI Bookshelf · Dientes y periodonto</a>.</p>`
+  },
+  {
+    slug: 'convertir-apuntes-html',
+    title: 'Convertir apuntes TXT a HTML',
+    category: 'Organización personal',
+    heading: 'Prepara tu documento',
+    module: 'herramientas-convertir.mjs',
+    description: 'Convierte un archivo de texto o Markdown básico en una página HTML legible y descargable.',
+    explanation: 'El archivo se procesa dentro de tu navegador y no se envía a OdontoUdeC. Se admiten archivos TXT y MD UTF-8 de hasta 1 MB. Las líneas que empiezan con # se convierten en encabezados y las que empiezan con - en listas; el resto se conserva como párrafos. El HTML descargado puede abrirse sin conexión o imprimirse como PDF desde el navegador. Revisa el resultado antes de compartirlo.',
+    example: 'Un apunte con «# Histología», una explicación y tres líneas iniciadas por «-» se convierte en una página con título, párrafo y lista.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+<label class="tools-field">Archivo TXT o MD, máximo 1 MB<input name="document" type="file" accept=".txt,.md,text/plain,text/markdown" required></label>
+<button class="tools-button" type="submit">Convertir en este navegador</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<p data-convert-summary></p>
+<iframe data-convert-preview class="tools-convert-preview" title="Vista previa del apunte convertido" sandbox="" hidden></iframe>
+<a data-convert-download class="tools-button" download hidden>Descargar HTML</a>`
+  },
+  {
+    slug: 'comprimir-pdf-escaneado',
+    title: 'Comprimir PDF escaneado',
+    category: 'Organización personal',
+    heading: 'Reduce un documento escaneado',
+    module: 'herramientas-pdf.mjs',
+    description: 'Reduce el tamaño de un PDF de imágenes en el navegador y descárgalo solo si queda más pequeño.',
+    explanation: 'El PDF se procesa en tu dispositivo y no se envía al sitio. La herramienta convierte cada página escaneada en una imagen JPEG de hasta 1500 píxeles por lado y crea un PDF nuevo. Esto puede reducir documentos escaneados grandes, pero elimina capas OCR, enlaces, formularios y anotaciones. Se rechazan PDFs con texto seleccionable. Usa el original para archivo y comprueba que el resultado siga siendo legible.',
+    example: 'Un escaneo de dos páginas con imágenes sin comprimir puede reducirse al elegir calidad equilibrada. Un PDF ya optimizado puede no disminuir y, en ese caso, no se ofrece una copia mayor.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+<label class="tools-field">PDF escaneado, máximo 25 MB y 30 páginas<input name="document" type="file" accept="application/pdf,.pdf" required></label>
+<label class="tools-field">Calidad de imagen<select name="quality"><option value="0.55">Mayor reducción</option><option value="0.68" selected>Equilibrada</option><option value="0.82">Mayor nitidez</option></select></label>
+<button class="tools-button" type="submit">Comprimir en este navegador</button>
+<button class="tools-button secondary" type="button" data-pdf-cancel hidden>Cancelar</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<p data-pdf-progress></p>
+<a data-pdf-download class="tools-button" download hidden>Descargar PDF reducido</a>`
+  },
+  {
     slug: 'tarjetas',
     title: 'Tarjetas de estudio',
     category: 'Organización personal',
