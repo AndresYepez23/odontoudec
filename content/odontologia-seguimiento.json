@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "articulacion-temporomandibular-esquema-estudio",
+    "area": "odontologia",
+    "title": "Articulación temporomandibular: un esquema para estudiarla",
+    "description": "Relaciona cóndilo, disco, cápsula y movimientos mandibulares mediante un dibujo de estudio.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Ubica las piezas del sistema", "paragraphs": ["Dibuja de perfil la mandíbula y el hueso temporal. Señala el cóndilo mandibular, la superficie articular temporal, el disco y la cápsula. Después compara tu dibujo con un atlas y con la revisión anatómica citada. El propósito es reconocer relaciones espaciales: no basta memorizar una lista de nombres si no puedes indicar qué estructura se mueve respecto de cuál.", "Repite el esquema desde una vista frontal y marca ambos lados. La mandíbula funciona como una unidad y los movimientos de una articulación se relacionan con la otra. Anota qué elementos pertenecen al hueso, cuáles a tejido blando y dónde buscarías los ligamentos. Si una figura omite una estructura para simplificar, deja explícito que se trata de un modelo de estudio."]},
+      {"title": "Relaciona forma y movimiento", "paragraphs": ["Estudia por separado la rotación inicial y el desplazamiento que acompañan la apertura de la boca; después observa cómo se combinan. Usa flechas de distinto color para seguir cóndilo y disco en un esquema, sin asumir que todo movimiento real es idéntico entre personas. Incorpora protrusión y movimientos laterales como preguntas que el modelo debe explicar.", "Relaciona el movimiento articular con la acción coordinada de los músculos de la masticación. Prueba a describir qué ocurriría en tu dibujo si solo se moviera un lado, y verifica la explicación con la fuente. No conviertas una variación anatómica o un ruido articular aislado en un diagnóstico: la valoración clínica requiere historia, examen y criterios adecuados."]},
+      {"title": "Comprueba el aprendizaje", "paragraphs": ["Sin mirar la fuente, dibuja el disco entre las superficies articulares y explica por qué importa la coordinación de ambas articulaciones. Luego corrige tu esquema con una referencia. Como ejercicio final, escribe tres preguntas para una clase clínica: una sobre estructura, otra sobre movimiento y otra sobre límites del esquema. Esta lectura es material educativo y no indica maniobras de exploración o tratamiento de un paciente."]}
+    ],
+    "sources": [{"label": "NCBI Bookshelf · Anatomía de la articulación temporomandibular", "url": "https://www.ncbi.nlm.nih.gov/books/NBK538486/"}],
+    "related": ["ortodoncia-oclusion-rasgos", "periodoncia-tejidos-soporte", "anatomia-del-diente"]
+  },
+  {
+    "slug": "musculos-masticacion-mapa-funcional",
+    "area": "odontologia",
+    "title": "Músculos de la masticación: mapa funcional para estudiar",
+    "description": "Compara trayecto y función del temporal, masetero y pterigoideos sin reducirlos a una lista de origen e inserción.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Construye un mapa anatómico", "paragraphs": ["En un dibujo lateral y otro inferior del cráneo ubica temporal, masetero, pterigoideo medial y pterigoideo lateral. Para cada uno registra en una tabla su región de origen, inserción principal y dirección aproximada de las fibras. Vuelve a la fuente si una descripción de internet mezcla fibras o lados. El mapa ayuda a comprender fuerzas; no pretende representar todas las variaciones anatómicas.", "Añade la mandíbula y la articulación temporomandibular al mismo dibujo. Marca qué músculos se observan fácilmente en superficie y cuáles quedan profundos. Esta distinción orienta la lectura de imágenes y atlas. Evita memorizar una acción como si un músculo trabajara solo: los movimientos funcionales dependen de coordinación bilateral y de otros tejidos."]},
+      {"title": "Explica acciones con vectores sencillos", "paragraphs": ["Representa con flechas la elevación, retrusión, protrusión y lateralidad mandibular. Compara la dirección de las fibras con el movimiento esperado y revisa en la referencia dónde tu modelo simplifica demasiado. Temporal y masetero participan de manera importante en el cierre, mientras que los pterigoideos aportan componentes distintos a los movimientos mandibulares.", "Como ejercicio, elige un movimiento y escribe qué músculos podrían contribuir y qué lado se activa en tu esquema. Después contrasta tu respuesta con la fuente anatómica. No uses este ejercicio para atribuir un dolor a un músculo específico: síntomas parecidos pueden tener causas distintas y requieren evaluación profesional."]},
+      {"title": "Vincula estructura con aprendizaje clínico", "paragraphs": ["Observa un modelo anatómico o una imagen autorizada y verifica si puedes ubicar los cuatro músculos sin etiquetas. Explica a un compañero por qué la inserción y la dirección de fibras importan más que repetir nombres. Registra dudas sobre inervación y variaciones para resolverlas en clase. La página se limita a anatomía de estudio; no describe procedimientos de palpación, anestesia ni tratamiento."]}
+    ],
+    "sources": [{"label": "NCBI Bookshelf · Músculos de la masticación", "url": "https://www.ncbi.nlm.nih.gov/books/NBK541027/"}],
+    "related": ["articulacion-temporomandibular-esquema-estudio", "ortodoncia-oclusion-rasgos", "anatomia-del-diente"]
+  },
+  {
+    "slug": "mucosa-oral-histologia-comparada",
+    "area": "odontologia",
+    "title": "Mucosa oral: comparar regiones y capas en histología",
+    "description": "Estudia epitelio y tejido conectivo y explica por qué distintas zonas de la boca tienen aspecto y función diferentes.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Empieza por una sección general", "paragraphs": ["Dibuja la superficie de la cavidad oral y debajo dos capas amplias: epitelio y tejido conectivo. Localiza la membrana basal como límite entre ellas. Usa la fuente para comprobar qué rasgos comparte la mucosa oral con otros revestimientos y dónde presenta especializaciones. Un dibujo de dos capas es una entrada al tema, no una lámina histológica completa.", "En una microfotografía docente observa primero la orientación de la superficie. Después identifica epitelio, unión con tejido conectivo y posibles glándulas o estructuras vecinas. Anota qué rasgos puedes ver realmente y cuáles infieres por la región indicada en la etiqueta. Evita asignar un diagnóstico a una imagen sin contexto clínico y sin preparación adecuada."]},
+      {"title": "Compara regiones en vez de memorizar una sola imagen", "paragraphs": ["Construye una tabla para mucosa masticatoria, de revestimiento y especializada. Registra región, función, tipo de epitelio descrito y relación con los tejidos profundos. Busca ejemplos en encía y paladar, mejilla y piso de boca, y dorso de lengua. Contrasta cada ejemplo con la revisión histológica: una misma característica no se distribuye igual por toda la boca.", "Pregunta qué fuerzas soporta cada región y cómo la estructura puede contribuir a su función. Algunas zonas se adhieren con firmeza a planos subyacentes, mientras otras necesitan movilidad. Relaciona esa diferencia con la observación, sin asumir que la apariencia de una persona específica represente la de todas."]},
+      {"title": "Cierra con una comparación verificable", "paragraphs": ["Elige dos láminas autorizadas de regiones distintas y describe tres diferencias observables antes de leer sus rótulos. Luego revisa si tu explicación funcional coincide con la fuente. Guarda un esquema con región, capa y función, y marca las características que no pudiste comprobar. Este recurso es para estudio de histología; una lesión real debe valorarse mediante examen clínico apropiado."]}
+    ],
+    "sources": [{"label": "NCBI Bookshelf · Histología de la mucosa oral", "url": "https://www.ncbi.nlm.nih.gov/books/NBK572115/"}],
+    "related": ["histologia-esmalte-dentina-cemento", "patologia-oral-describir-lesiones", "saliva-y-funciones-orales"]
+  },
+  {
+    "slug": "encuestas-salud-bucal-interpretar-indicadores",
+    "area": "odontologia",
+    "title": "Encuestas de salud bucal: cómo interpretar indicadores",
+    "description": "Distingue población, método y definición de un indicador antes de comparar resultados de estudios orales.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Lee el método antes de la cifra", "paragraphs": ["Cuando encuentres un porcentaje de caries o una medida periodontal, busca primero a quiénes examinaron, en qué lugares y durante qué periodo. Anota edades, criterios de inclusión y forma de selección de participantes. Una muestra de una clínica universitaria no representa necesariamente a toda una ciudad. El manual de la OMS sobre encuestas de salud bucal propone métodos estandarizados para mejorar la comparación entre estudios.", "Localiza la definición exacta del indicador. Comprueba si se calculó por personas, dientes o superficies y si describe experiencia acumulada o situación observada en la visita. Revisa cómo se registraron dientes ausentes y restaurados. Dos informes pueden usar palabras similares con denominadores diferentes; copiarlos en una sola gráfica sin aclaración produce una comparación engañosa."]},
+      {"title": "Examina la calidad de la medición", "paragraphs": ["Pregunta quién realizó el examen, qué formación recibió y si el estudio comunicó calibración o control de concordancia. Busca cómo se manejaron datos faltantes y qué grupos quedaron fuera. Una estimación puede ser útil para planear servicios aun con limitaciones, pero esas limitaciones deben acompañar la cifra al presentarla.", "Si un estudio describe una tendencia, verifica que las mediciones comparadas usen criterios y grupos equivalentes. Un cambio en edad, cobertura territorial o definición puede explicar parte de la diferencia. Evita inferir que una intervención causó el cambio solo porque ocurrió entre dos mediciones."]},
+      {"title": "Comunica el resultado con contexto", "paragraphs": ["Redacta una frase que incluya indicador, población, lugar, año y fuente. Añade una oración sobre el método o límite más relevante. Para practicar, compara dos informes de contextos distintos y escribe qué información necesitarías antes de afirmar que uno tiene mejor salud oral. No publiques datos pequeños que puedan identificar a participantes; trabaja con agregados apropiados y conforme a la autorización del estudio."]}
+    ],
+    "sources": [{"label": "OMS · Oral health surveys: basic methods", "url": "https://www.who.int/publications/i/item/9789241548649"}],
+    "related": ["epidemiologia-salud-oral", "buscar-evidencia-en-pubmed", "biofilm-y-cariologia-basica"]
+  }
+]

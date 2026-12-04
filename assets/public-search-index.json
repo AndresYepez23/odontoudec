@@ -185,6 +185,16 @@
     "description": "Relaciona la cámara pulpar y los conductos con la anatomía del diente, sus variaciones y el razonamiento diagnóstico."
   },
   {
+    "path": "/lectura-articulacion-temporomandibular-esquema-estudio.html",
+    "title": "Articulación temporomandibular: un esquema para estudiarla",
+    "description": "Relaciona cóndilo, disco, cápsula y movimientos mandibulares mediante un dibujo de estudio."
+  },
+  {
+    "path": "/lectura-atribuir-imagenes-academicas-licencias-cc.html",
+    "title": "Cómo atribuir imágenes con licencias Creative Commons",
+    "description": "Comprueba licencia, autoría y cambios antes de reutilizar una figura en material académico."
+  },
+  {
     "path": "/lectura-bases-de-datos-biblioteca.html",
     "title": "Cómo buscar artículos en la biblioteca de Unicartagena",
     "description": "Formula una consulta, elige una base de datos y conserva una referencia verificable para tus trabajos."
@@ -240,9 +250,19 @@
     "description": "Identifica versión, autoría, repositorio y DOI antes de reutilizar datos en un trabajo."
   },
   {
+    "path": "/lectura-comparar-posgrados-unicartagena.html",
+    "title": "Cómo comparar programas de posgrado de Unicartagena",
+    "description": "Ordena modalidad, plan de estudios, requisitos y costos antes de solicitar información de una cohorte."
+  },
+  {
     "path": "/lectura-convocatorias-culturales-ipcc.html",
     "title": "Cómo consultar convocatorias culturales del IPCC",
     "description": "Revisa el portal oficial del IPCC y organiza documentos, presupuesto y plazos para una convocatoria cultural."
+  },
+  {
+    "path": "/lectura-crear-alerta-de-busqueda-pubmed.html",
+    "title": "Cómo guardar una búsqueda y crear alertas en PubMed",
+    "description": "Convierte una búsqueda repetible en un seguimiento de literatura sin perder el criterio de selección."
   },
   {
     "path": "/lectura-crear-perfil-investigacion-orcid.html",
@@ -295,6 +315,11 @@
     "description": "Distingue un registro bibliográfico de un texto archivado y revisa las condiciones de reutilización."
   },
   {
+    "path": "/lectura-encuestas-salud-bucal-interpretar-indicadores.html",
+    "title": "Encuestas de salud bucal: cómo interpretar indicadores",
+    "description": "Distingue población, método y definición de un indicador antes de comparar resultados de estudios orales."
+  },
+  {
     "path": "/lectura-entender-un-tratamiento-de-conductos.html",
     "title": "Tratamiento de conductos: cómo prepararte para hablarlo",
     "description": "Una guía de preguntas para comprender la valoración, las etapas posibles y el seguimiento de un tratamiento de conductos."
@@ -310,6 +335,11 @@
     "description": "Aprende a leer perfiles de salud oral y a distinguir prevalencia, factores de riesgo y cobertura de servicios."
   },
   {
+    "path": "/lectura-evaluar-revista-antes-de-enviar-articulo.html",
+    "title": "Cómo evaluar una revista antes de enviar un artículo",
+    "description": "Revisa alcance, arbitraje, costos y políticas editoriales con una lista verificable."
+  },
+  {
     "path": "/lectura-exodoncia-evaluacion-y-seguimiento.html",
     "title": "Extracción dental: valoración y seguimiento informado",
     "description": "Qué contar en la consulta y qué confirmar cuando un profesional considera la extracción de un diente."
@@ -318,6 +348,11 @@
     "path": "/lectura-explorar-formacion-virtual-simaextension.html",
     "title": "Cómo evaluar un curso virtual de SIMA Extensión",
     "description": "Compara objetivos, requisitos y reconocimiento de un curso antes de incorporarlo a tu plan de estudio."
+  },
+  {
+    "path": "/lectura-explorar-produccion-academica-openalex.html",
+    "title": "Cómo explorar publicaciones de un tema con OpenAlex",
+    "description": "Usa metadatos de obras para encontrar líneas de estudio y verifica cada publicación en su fuente."
   },
   {
     "path": "/lectura-farmacologia-antibioticos-odontologia.html",
@@ -333,6 +368,11 @@
     "path": "/lectura-leer-criticamente-un-articulo.html",
     "title": "Cómo leer críticamente un artículo científico",
     "description": "Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones."
+  },
+  {
+    "path": "/lectura-limpieza-dental-profesional-que-preguntar.html",
+    "title": "Limpieza dental profesional: qué preguntar en la consulta",
+    "description": "Distingue la limpieza habitual del tratamiento de las encías y prepara preguntas sobre el cuidado posterior."
   },
   {
     "path": "/lectura-lluvia-cartagena-camino-universidad.html",
@@ -353,6 +393,16 @@
     "path": "/lectura-microbiologia-biofilm-oral.html",
     "title": "Microbiología oral: estudiar el biofilm",
     "description": "Analiza el biofilm como comunidad microbiana y distingue colonización habitual, ambiente y enfermedad."
+  },
+  {
+    "path": "/lectura-mucosa-oral-histologia-comparada.html",
+    "title": "Mucosa oral: comparar regiones y capas en histología",
+    "description": "Estudia epitelio y tejido conectivo y explica por qué distintas zonas de la boca tienen aspecto y función diferentes."
+  },
+  {
+    "path": "/lectura-musculos-masticacion-mapa-funcional.html",
+    "title": "Músculos de la masticación: mapa funcional para estudiar",
+    "description": "Compara trayecto y función del temporal, masetero y pterigoideos sin reducirlos a una lista de origen e inserción."
   },
   {
     "path": "/lectura-odontogenesis-para-estudiar.html",
@@ -510,9 +560,19 @@
     "description": "Organiza una conversación sobre adaptación, limpieza, controles y expectativas de una prótesis dental removible."
   },
   {
+    "path": "/lectura-radiografias-dentales-preguntas-pacientes.html",
+    "title": "Radiografías dentales: preguntas antes de tomarlas",
+    "description": "Comprende por qué se solicitan imágenes y cómo conversar sobre estudios previos, necesidad y seguridad."
+  },
+  {
     "path": "/lectura-radiologia-odontologica-seguridad.html",
     "title": "Radiología odontológica: indicación y protección",
     "description": "Aprende a leer una solicitud de imagen, reconocer sus límites y localizar principios de protección radiológica."
+  },
+  {
+    "path": "/lectura-reportar-problema-acceso-sistemas-unicartagena.html",
+    "title": "Qué hacer si falla el acceso a un sistema de Unicartagena",
+    "description": "Distingue un problema de cuenta o plataforma, prepara un reporte y sigue el ticket de soporte técnico."
   },
   {
     "path": "/lectura-saliva-y-funciones-orales.html",
@@ -523,6 +583,11 @@
     "path": "/lectura-semilleros-de-investigacion-unicartagena.html",
     "title": "Cómo acercarte a un semillero de investigación en Unicartagena",
     "description": "Encuentra grupos y semilleros desde Adaggio y prepara una consulta para confirmar si reciben estudiantes."
+  },
+  {
+    "path": "/lectura-solicitar-soporte-admisiones-unicartagena.html",
+    "title": "Cómo registrar y seguir una solicitud de soporte de admisiones",
+    "description": "Prepara la evidencia de un problema de inscripción y usa el centro de soporte oficial sin exponer tus datos."
   },
   {
     "path": "/lectura-solicitudes-academicas.html",

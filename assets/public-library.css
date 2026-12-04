@@ -1,4 +1,4 @@
-#library-filters[hidden], #library-resources [hidden] { display: none; }
+#library-filters[hidden], #library-collections[hidden], #library-resources [hidden], #library-resources .library-assign[hidden] { display: none; }
 
 #library-filters .library-saved-filter {
   display: flex;
@@ -34,3 +34,20 @@
   background: #f0e4fb;
   font-weight: 700;
 }
+
+#library-collections {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid #e3d9ee;
+  border-radius: .5rem;
+  background: #faf8fc;
+}
+
+#library-collection-create { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+#library-collection-create label { flex: 1 1 16rem; }
+#library-collection-create input { width: 100%; box-sizing: border-box; }
+#library-collection-list { padding-left: 1.4rem; }
+#library-collection-list li { margin: .5rem 0; }
+#library-collection-list button { margin-left: .75rem; }
+#library-resources .library-assign { display: block; max-width: 24rem; margin-top: .5rem; }
+#library-resources .library-assign select { display: block; width: 100%; }

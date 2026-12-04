@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "evaluar-revista-antes-de-enviar-articulo",
+    "area": "biblioteca",
+    "title": "Cómo evaluar una revista antes de enviar un artículo",
+    "description": "Revisa alcance, arbitraje, costos y políticas editoriales con una lista verificable.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Comprueba que el tema encaje", "paragraphs": ["Anota en una frase el aporte de tu manuscrito y compara esa frase con el alcance declarado por la revista. Lee artículos recientes, no solo la lista de temas del sitio. Si tu trabajo trata de educación clínica, revisa si la revista publica estudios educativos o si se concentra en investigación experimental. Conserva dos artículos comparables y explica por qué su audiencia se parece a la que buscas.", "Verifica nombre, ISSN, entidad editora y sitio oficial. Un correo de invitación puede usar un nombre muy parecido al de una revista conocida; entra desde la página de la editorial o desde un directorio confiable antes de cargar un archivo. La presencia en un índice no reemplaza la lectura de las políticas actuales de la revista."]},
+      {"title": "Examina el proceso y los costos", "paragraphs": ["Busca instrucciones para autores, tipo de revisión por pares, composición editorial, tiempos comunicados y forma de corregir o retractar artículos. Comprueba quién recibe consultas y si los enlaces de políticas funcionan. La lista de Think. Check. Submit. sirve para ordenar estas preguntas, pero ninguna casilla aislada prueba la calidad de una publicación.", "Si la revista cobra por publicar, localiza el monto, el momento en que se exige y las posibles exenciones. Pregunta a tu equipo si existe un acuerdo institucional antes de comprometer un pago. En revistas de acceso abierto, revisa la licencia que se aplicará al artículo y si permite el uso que deseas para figuras o datos. No envíes simultáneamente el mismo manuscrito a varias revistas sin revisar sus reglas."]},
+      {"title": "Documenta la decisión", "paragraphs": ["Guarda una ficha con fecha, URL, alcance, política de revisión, costos, licencia y dos dudas pendientes. Contrasta la ficha con la guía para autores inmediatamente antes del envío, ya que las condiciones pueden cambiar. Consulta con la dirección del trabajo las cuestiones de autoría y permisos de material de terceros. La decisión debe basarse en el manuscrito concreto, no en promesas de aceptación o métricas aisladas."]}
+    ],
+    "sources": [
+      {"label": "Think. Check. Submit. · Lista para revistas", "url": "https://thinkchecksubmit.org/journals/"},
+      {"label": "DOAJ · Criterios de acceso abierto", "url": "https://doaj.org/apply/guide/"}
+    ],
+    "related": ["acordar-autoria-trabajo-cientifico", "crear-perfil-investigacion-orcid", "encontrar-texto-completo-pmc"]
+  },
+  {
+    "slug": "crear-alerta-de-busqueda-pubmed",
+    "area": "biblioteca",
+    "title": "Cómo guardar una búsqueda y crear alertas en PubMed",
+    "description": "Convierte una búsqueda repetible en un seguimiento de literatura sin perder el criterio de selección.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Guarda primero una estrategia que entiendas", "paragraphs": ["Define la pregunta y separa sus conceptos. Prueba palabras libres y, si corresponden, términos MeSH; abre varios resultados para comprobar que la consulta recupera estudios pertinentes. Revisa la traducción de la búsqueda y anota la cadena exacta, la fecha y cualquier filtro. Una alerta automatiza la repetición de la consulta, pero no arregla una estrategia demasiado amplia o demasiado estrecha.", "Antes de guardarla, compara una búsqueda con y sin límites de fecha, idioma o tipo de artículo. Un filtro temprano puede ocultar estudios que todavía no recibieron la clasificación esperada. Conserva una versión base y explica por qué decidiste restringirla. Así podrás revisar el cambio si la alerta deja de traer documentos útiles."]},
+      {"title": "Configura y revisa la alerta", "paragraphs": ["La ayuda oficial de PubMed explica cómo guardar búsquedas en My NCBI y activar avisos por correo. Pon a la estrategia un nombre que identifique tema y versión, y elige una frecuencia que puedas revisar. Comprueba a qué dirección llegan los mensajes y cómo volverás al historial de la búsqueda. Si trabajas en equipo, comparte la estrategia escrita; no compartas credenciales personales.", "Cuando llegue un aviso, compara título, resumen y diseño del estudio con tus criterios. Marca lo revisado y explica por qué guardaste o descartaste un artículo. La fecha de ingreso a PubMed no siempre equivale a la fecha de publicación del estudio, así que revisa ambas al registrar novedades."]},
+      {"title": "Mantén un registro útil", "paragraphs": ["Cada pocas semanas revisa si han aparecido términos nuevos y si la consulta sigue representando tu pregunta. Si cambias la estrategia, guarda la versión anterior y anota qué modificaste. Para una revisión formal, registra también los resultados de otras bases y el método de selección. Una alerta sirve para vigilancia personal; por sí sola no constituye una búsqueda exhaustiva ni una revisión sistemática."]}
+    ],
+    "sources": [{"label": "NLM · Ayuda de PubMed", "url": "https://pubmed.ncbi.nlm.nih.gov/help/"}],
+    "related": ["usar-mesh-busqueda-biomedica", "leer-criticamente-un-articulo", "usar-prisma-revision-sistematica"]
+  },
+  {
+    "slug": "explorar-produccion-academica-openalex",
+    "area": "biblioteca",
+    "title": "Cómo explorar publicaciones de un tema con OpenAlex",
+    "description": "Usa metadatos de obras para encontrar líneas de estudio y verifica cada publicación en su fuente.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Empieza por una pregunta pequeña", "paragraphs": ["OpenAlex reúne registros de artículos, libros, capítulos, conjuntos de datos, tesis y otros trabajos académicos. Elige un tema concreto y busca varias expresiones que lo describan. Compara título, año, autores y tipo de obra en los resultados antes de construir una lista de lectura. Los temas asignados por una base son ayudas para explorar; comprueba que el contenido real del trabajo responda a tu pregunta.", "Si buscas trabajos de una institución, verifica que el registro corresponda a la institución correcta y revisa las afiliaciones de cada obra. Un nombre parecido, una sede o una afiliación incompleta pueden cambiar los resultados. Mantén separadas las obras encontradas por tema de las que atribuyes a una universidad."]},
+      {"title": "Pasa del metadato al documento", "paragraphs": ["Abre el DOI o el enlace del editor y contrasta los datos bibliográficos. Identifica si llegaste a un resumen, una versión preliminar o el artículo completo. Cuando haya varias ubicaciones, verifica la licencia del archivo antes de compartirlo. Un registro en OpenAlex es una pista de descubrimiento y no una evaluación de la calidad metodológica del estudio.", "Para organizar una lectura inicial, crea una tabla con pregunta, obra, año, fuente, enlace y motivo para leerla. No ordenes únicamente por citas: ese número cambia con el tiempo, varía por disciplina y favorece trabajos más antiguos. Selecciona primero por pertinencia y después aplica una lectura crítica."]},
+      {"title": "Explica los límites de tu recorrido", "paragraphs": ["Anota fecha y términos consultados. Si usarás los resultados en un trabajo académico, repite la búsqueda en bases apropiadas para el área y revisa sus diferencias de cobertura. Evita afirmar que encontraste toda la producción de una persona o institución. Una búsqueda exploratoria sirve para formular mejores preguntas y localizar fuentes originales, no para certificar exhaustividad."]}
+    ],
+    "sources": [{"label": "OpenAlex · Tipos y atributos de obras", "url": "https://help.openalex.org/data/works/"}],
+    "related": ["verificar-doi-metadatos-crossref", "encontrar-texto-completo-academico", "leer-criticamente-un-articulo"]
+  },
+  {
+    "slug": "atribuir-imagenes-academicas-licencias-cc",
+    "area": "biblioteca",
+    "title": "Cómo atribuir imágenes con licencias Creative Commons",
+    "description": "Comprueba licencia, autoría y cambios antes de reutilizar una figura en material académico.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Comprueba el permiso de la obra concreta", "paragraphs": ["Encontrar una imagen en una página de acceso abierto no significa que puedas copiarla en cualquier contexto. Abre la ficha original de la imagen o del artículo, identifica a quien conserva los derechos y busca la licencia exacta. Una figura de terceros dentro de un artículo puede tener condiciones distintas del texto. Si la procedencia no está clara, pide permiso o utiliza una alternativa cuyo origen sí puedas documentar.", "Lee si la licencia permite adaptaciones y el uso que planeas. Una presentación compartida públicamente, una guía impresa y un material interno pueden requerir comprobaciones distintas. Verifica también si aparecen personas identificables o información clínica; una licencia de autor no sustituye el consentimiento ni las obligaciones de privacidad."]},
+      {"title": "Prepara una atribución completa", "paragraphs": ["Creative Commons recomienda reunir título, autor, fuente y licencia. Registra esos elementos junto con el enlace a la obra y al texto de la licencia. Si recortaste, tradujiste o añadiste etiquetas, indica que modificaste la imagen. Coloca el crédito cerca de la figura o en una lista accesible desde ella, según el formato del material.", "No asumas que escribir «tomado de internet» o solo mencionar la plataforma cumple las condiciones. Si la licencia exige compartir adaptaciones bajo la misma licencia, revisa cómo afectaría a tu material antes de distribuirlo. Para figuras sin licencia abierta, solicita autorización específica o crea un esquema propio basado en conocimientos que puedas citar."]},
+      {"title": "Conserva una ficha de reutilización", "paragraphs": ["Guarda la URL de origen, fecha de consulta, captura o descripción de la licencia visible y versión del archivo usado. Cuando revises una presentación antigua, esta ficha permite localizar el material y corregir créditos si cambió la página. Citar la fuente científica y cumplir la licencia son tareas relacionadas, pero diferentes: incluye la referencia académica cuando la figura represente resultados de un estudio."]}
+    ],
+    "sources": [{"label": "Creative Commons · Reutilización y atribución", "url": "https://creativecommons.org/reusing-cc-licensed-content/"}],
+    "related": ["encontrar-texto-completo-pmc", "citar-conjuntos-datos-investigacion", "organizar-referencias-con-zotero"]
+  }
+]

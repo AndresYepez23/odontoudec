@@ -163,5 +163,49 @@
     "access": "abierto",
     "language": "es",
     "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud"
+  },
+  {
+    "id": "openalex",
+    "title": "OpenAlex",
+    "description": "Explora metadatos de trabajos académicos, autores, fuentes e instituciones. Comprueba en la publicación original la versión, afiliación y acceso antes de citar.",
+    "provider": "OpenAlex",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://openalex.org/"
+  },
+  {
+    "id": "creative-commons-reutilizacion",
+    "title": "Guía de reutilización Creative Commons",
+    "description": "Consulta cómo comprobar una licencia y atribuir una obra antes de incluir imágenes o textos ajenos en material académico.",
+    "provider": "Creative Commons",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://creativecommons.org/reusing-cc-licensed-content/"
+  },
+  {
+    "id": "think-check-submit",
+    "title": "Lista para evaluar revistas Think. Check. Submit.",
+    "description": "Revisa alcance, revisión por pares, políticas y costos de una revista antes de elegir dónde enviar un manuscrito.",
+    "provider": "Think. Check. Submit.",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://thinkchecksubmit.org/journals/"
+  },
+  {
+    "id": "doaj-criterios",
+    "title": "Criterios del directorio DOAJ",
+    "description": "Conoce qué condiciones de acceso abierto, transparencia y publicación pide DOAJ a las revistas que solicitan ser incluidas.",
+    "provider": "Directory of Open Access Journals",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://doaj.org/apply/guide/"
   }
 ]

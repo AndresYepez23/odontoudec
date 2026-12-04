@@ -40,6 +40,7 @@ export function libraryMarkup(resources, guides) {
   <p data-resource-description>${escape(description)}</p>
   <p class="library-meta" data-resource-meta>${escape(provider)} · ${topics[topic]} · ${types[type]} · ${accessTypes[access]} · ${languages[language]}</p>
   <button type="button" data-library-save aria-pressed="false" aria-label="Guardar ${escape(title)}" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de ${escape(title)}<select data-library-assign aria-label="Colección de ${escape(title)}"><option value="">Sin colección</option></select></label>
 </li>`;
   }).join('\n');
 
@@ -53,8 +54,18 @@ export function libraryMarkup(resources, guides) {
   ${select('access', 'Acceso', accessTypes)}
   ${select('language', 'Idioma', languages)}
   <label class="library-saved-filter"><input type="checkbox" name="saved"> Guardados en este navegador</label>
+  <label>Colección<select name="collection"><option value="">Todas las colecciones</option></select></label>
   <button type="reset">Limpiar filtros</button>
 </form>
+<div id="library-collections" hidden>
+  <h3>Mis colecciones en este navegador</h3>
+  <p>Crea una colección para organizar recursos por asignatura o trabajo. Se guarda únicamente en este navegador.</p>
+  <form id="library-collection-create">
+    <label>Nombre de la colección<input name="name" maxlength="40" required placeholder="Por ejemplo: proyecto de grado"></label>
+    <button type="submit">Crear colección</button>
+  </form>
+  <ul id="library-collection-list" aria-label="Colecciones creadas"></ul>
+</div>
 <p id="library-status" role="status"></p>
 <p id="library-empty" hidden>No hay recursos con esos filtros. Puedes cambiar la búsqueda o limpiar los filtros.</p>
 <p id="library-storage" role="status" hidden></p>

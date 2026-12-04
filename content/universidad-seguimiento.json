@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "solicitar-soporte-admisiones-unicartagena",
+    "area": "universidad",
+    "title": "Cómo registrar y seguir una solicitud de soporte de admisiones",
+    "description": "Prepara la evidencia de un problema de inscripción y usa el centro de soporte oficial sin exponer tus datos.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Identifica el trámite y el problema", "paragraphs": ["Antes de abrir una solicitud, escribe qué proceso intentabas completar, en qué paso apareció el problema y qué mensaje viste. Distingue un error técnico de una pregunta sobre requisitos o fechas: la respuesta puede depender de un equipo distinto. Consulta primero el aviso oficial de la convocatoria vigente para verificar que el plazo y el canal correspondan a tu caso.", "Si hay una pantalla de error, guarda una captura que muestre el mensaje y la hora, pero oculta contraseñas, documentos completos, datos bancarios y cualquier información de otra persona. Anota el navegador y dispositivo utilizados. Prueba una sola vez la ruta oficial antes de repetir envíos, especialmente cuando el sistema pudo haber registrado la operación aunque no mostró la confirmación."]},
+      {"title": "Usa el centro de soporte", "paragraphs": ["El portal de soporte de admisiones de la Universidad de Cartagena permite crear una solicitud y consultar su estado mediante un número de ticket. Redacta un asunto breve y explica la secuencia de pasos en orden. Adjunta solo los documentos que el propio canal solicite. Si se trata de una inscripción, comprueba si ya recibiste un comprobante antes de iniciar otra solicitud o pagar de nuevo.", "Conserva el número de ticket y una copia del texto enviado. No compartas ese número ni capturas con información personal en redes sociales o grupos abiertos. Si el caso afecta un plazo cercano, describe la fecha exacta de la convocatoria y el momento en que ocurrió el fallo; el ticket documenta la consulta, pero no garantiza una ampliación del plazo."]},
+      {"title": "Haz seguimiento con contexto", "paragraphs": ["Consulta la respuesta en el mismo centro de soporte. Si te piden datos adicionales, responde dentro del ticket para conservar la secuencia. Cuando se resuelva, registra qué acción funcionó y verifica el estado final del trámite en el canal oficial. Si la respuesta no aborda el problema, explica qué paso sigue fallando y referencia el ticket anterior en vez de abrir varios casos idénticos."]}
+    ],
+    "sources": [{"label": "Universidad de Cartagena · Soporte de admisiones", "url": "https://tickets.unicartagena.edu.co/admisiones/upload/"}],
+    "related": ["matricula-y-admisiones", "calendario-academico-2027-1", "solicitudes-academicas"]
+  },
+  {
+    "slug": "reportar-problema-acceso-sistemas-unicartagena",
+    "area": "universidad",
+    "title": "Qué hacer si falla el acceso a un sistema de Unicartagena",
+    "description": "Distingue un problema de cuenta o plataforma, prepara un reporte y sigue el ticket de soporte técnico.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Comprueba el alcance del fallo", "paragraphs": ["Escribe el nombre del sistema, la dirección oficial que abriste y la acción que intentabas realizar. Un fallo al ingresar, una página que no carga y una actividad que no aparece requieren información distinta. Revisa si la institución publicó un aviso de mantenimiento y consulta con el responsable de la asignatura cuando el problema sea solo un contenido del curso.", "Antes de intentar cambios en tu cuenta, comprueba que el dominio sea institucional. Evita ingresar la contraseña en enlaces recibidos por mensajes no solicitados. Si el error persiste, anota fecha, hora, dispositivo, navegador y texto del mensaje. Una captura puede ayudar siempre que ocultes credenciales, códigos de recuperación y datos de terceros."]},
+      {"title": "Abre una solicitud verificable", "paragraphs": ["El centro de soporte de sistemas de la Universidad dispone de un formulario para crear tickets y una opción para revisar su estado. Explica qué esperabas ver y qué ocurrió, e incluye los pasos mínimos para reproducir el problema. Si ya hiciste una consulta, usa su número como referencia. No envíes la contraseña al personal de soporte ni la incluyas en capturas.", "Si se acerca una entrega académica, informa de inmediato al docente por el canal que haya indicado y conserva el comprobante del ticket. Abrir un caso técnico no cambia automáticamente la fecha de una evaluación. Pregunta cómo documentar la incidencia ante la asignatura mientras recibes una respuesta del área de sistemas."]},
+      {"title": "Cierra el ciclo", "paragraphs": ["Revisa el ticket, prueba la solución propuesta y responde si sigue fallando. Si recuperas el acceso desde un equipo compartido, cierra la sesión al terminar. Después registra la causa conocida y la acción que te sirvió, sin guardar claves en un documento común. La guía orienta el reporte; los procedimientos exactos de recuperación dependen del sistema y de las instrucciones oficiales vigentes."]}
+    ],
+    "sources": [{"label": "Universidad de Cartagena · Soporte de sistemas", "url": "https://tickets.unicartagena.edu.co/sistemas/"}],
+    "related": ["usar-sima-aulas-virtuales-unicartagena", "matricula-y-admisiones", "solicitudes-academicas"]
+  },
+  {
+    "slug": "comparar-posgrados-unicartagena",
+    "area": "universidad",
+    "title": "Cómo comparar programas de posgrado de Unicartagena",
+    "description": "Ordena modalidad, plan de estudios, requisitos y costos antes de solicitar información de una cohorte.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {"title": "Define el objetivo de formación", "paragraphs": ["Antes de abrir fichas de posgrado, escribe qué quieres aprender y cómo lo aplicarías. Distingue una especialización, una maestría y un doctorado por el tipo de formación que buscas, sin asumir que un nombre de programa responde por sí solo a tus metas. En el centro oficial de posgrados localiza las opciones cercanas a tu campo y abre la información de cada una.", "Arma una tabla con nombre, unidad académica, modalidad, duración comunicada, estructura curricular y enlace de origen. Si un dato no aparece, marca «por confirmar»; no copies cifras o calendarios de una cohorte anterior. Comprueba que la ficha pertenezca a la Universidad de Cartagena y que el programa esté recibiendo aspirantes en el periodo que te interesa."]},
+      {"title": "Comprueba condiciones de ingreso", "paragraphs": ["Revisa el perfil de aspirante, los documentos y las etapas de selección publicados para la convocatoria vigente. Algunos programas pueden pedir experiencia, propuesta o evaluación adicional; la exigencia concreta debe verificarse en la fuente del programa. Compara también dedicación semanal, encuentros presenciales y recursos necesarios para sostener el estudio junto con trabajo u otras obligaciones.", "Pregunta por el costo total estimado, las fechas de pago y los posibles apoyos en un canal institucional. No presupongas una tarifa o un descuento por haber cursado pregrado en la misma universidad. Si necesitas financiación, separa la decisión académica de la oferta financiera y lee sus condiciones antes de comprometerte."]},
+      {"title": "Pide información trazable", "paragraphs": ["Prepara una consulta con tres dudas concretas y menciona el programa y la cohorte. Guarda la respuesta y su fecha, especialmente si trata de requisitos, homologaciones o costo. Antes de inscribirte, vuelve a revisar el calendario oficial y el acto o ficha que fija condiciones. Esta guía ayuda a comparar opciones; no confirma aperturas, cupos ni admisión para un periodo determinado."]}
+    ],
+    "sources": [{"label": "Universidad de Cartagena · Centro de Posgrados", "url": "https://posgradocrm.unicartagena.edu.co/"}],
+    "related": ["matricula-y-admisiones", "solicitudes-academicas", "orientarse-bienestar-universitario-cartagena"]
+  }
+]
