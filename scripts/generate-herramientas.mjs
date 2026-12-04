@@ -314,6 +314,32 @@ ${text('title', 'Actividad o entrega', true, 100)}
 <button class="tools-button secondary" type="button" data-calendar-export>Exportar todas las fechas (ICS)</button>`
   },
   {
+    slug: 'simulador-examen',
+    title: 'Simulador personal de examen',
+    category: 'Rendimiento académico',
+    heading: 'Configura tu práctica',
+    module: 'herramientas-examen.mjs',
+    description: 'Practica con las preguntas de tu banco en orden aleatorio y con un tiempo límite.',
+    explanation: 'Utiliza las preguntas que creaste en el cuestionario personal. Elige cuántas responder y el límite de tiempo. Durante la práctica puedes cambiar tus respuestas, pero las soluciones aparecen solo al terminar o cuando se acaba el tiempo. Es un ejercicio personal, no una calificación oficial.',
+    example: 'Con 10 preguntas y un límite de 15 minutos, el simulador muestra una pregunta a la vez y resume aciertos y respuestas al finalizar.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+<label class="tools-field">Número de preguntas<input type="number" name="count" min="1" max="80" step="1" value="10" required></label>
+<label class="tools-field">Tiempo límite en minutos<input type="number" name="minutes" min="1" max="120" step="1" value="15" required></label>
+<button class="tools-button" type="submit">Iniciar práctica</button>
+</fieldset>
+<p>El banco de preguntas se administra en <a href="/herramientas/cuestionarios.html">Creador de cuestionarios</a>.</p>
+<div class="tools-result" data-result role="status"></div>
+<section data-exam-session hidden>
+<h3>Práctica en curso</h3><p data-exam-timer role="timer" aria-live="off"></p>
+<p data-exam-position></p><p data-exam-question></p>
+<fieldset data-exam-options><legend>Elige una respuesta</legend></fieldset>
+<div class="tools-actions"><button class="tools-button secondary" type="button" data-exam-prev>Anterior</button>
+<button class="tools-button secondary" type="button" data-exam-next>Siguiente</button>
+<button class="tools-button" type="button" data-exam-finish>Terminar y revisar</button></div>
+</section>
+<section data-exam-review hidden aria-labelledby="exam-review-title"><h3 id="exam-review-title">Revisión</h3><ol data-exam-review-list></ol></section>`
+  },
+  {
     slug: 'odontograma-educativo',
     title: 'Odontograma educativo FDI',
     category: 'Rendimiento académico',

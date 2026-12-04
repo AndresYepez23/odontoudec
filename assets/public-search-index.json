@@ -120,6 +120,11 @@
     "description": "Configura objetivos de actividades clínicas y registra tu avance personal sin datos de pacientes."
   },
   {
+    "path": "/herramientas/simulador-examen.html",
+    "title": "Simulador personal de examen",
+    "description": "Practica con las preguntas de tu banco en orden aleatorio y con un tiempo límite."
+  },
+  {
     "path": "/herramientas/simulador-semestre.html",
     "title": "Simulador de promedio semestral",
     "description": "Compara dos escenarios de notas y observa cuánto cambiaría tu promedio del semestre."
