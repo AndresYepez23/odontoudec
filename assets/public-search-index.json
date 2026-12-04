@@ -45,6 +45,11 @@
     "description": "Combina las notas y porcentajes de una asignatura para obtener tu nota final."
   },
   {
+    "path": "/herramientas/calendario-personal.html",
+    "title": "Calendario personal de entregas",
+    "description": "Anota entregas y actividades por fecha, consulta cada mes y exporta tus eventos al calendario."
+  },
+  {
     "path": "/herramientas/cuestionarios.html",
     "title": "Creador de cuestionarios",
     "description": "Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado."
@@ -68,6 +73,11 @@
     "path": "/herramientas/nota-necesaria.html",
     "title": "Calculadora de nota necesaria",
     "description": "Averigua qué promedio necesitas en las evaluaciones pendientes para llegar a tu meta."
+  },
+  {
+    "path": "/herramientas/odontograma-educativo.html",
+    "title": "Odontograma educativo FDI",
+    "description": "Explora los 32 dientes permanentes mediante la nomenclatura FDI de dos dígitos."
   },
   {
     "path": "/herramientas/organizador-instrumental.html",

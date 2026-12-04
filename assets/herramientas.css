@@ -115,3 +115,11 @@
 .tools-inventory-details { display: grid; gap: .25rem; min-width: 0; overflow-wrap: anywhere; }
 .tools-inventory-details .tools-field { max-width: 11rem; }
 .tools-inventory-check { display: flex; gap: .4rem; align-items: center; }
+.tools-odontogram { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.tools-odontogram-quadrant { min-width: 0; padding: .55rem; border: 1px solid #ded2e7; border-radius: .5rem; }
+.tools-odontogram-quadrant h3 { margin: 0 0 .5rem; font-size: .85rem; color: #32105f; }
+.tools-odontogram-teeth { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: .15rem; }
+.tools-odontogram-teeth button { min-width: 0; padding: .35rem 0; border: 1px solid #8f7d9e; border-radius: .3rem; background: white; color: #32105f; font: inherit; font-size: .75rem; font-weight: 700; cursor: pointer; }
+.tools-odontogram-teeth button[aria-pressed="true"] { background: #54218b; color: white; }
+.tools-odontogram-teeth button:focus-visible { outline: 3px solid #d7a928; outline-offset: 2px; }
+@media (max-width: 850px) { .tools-odontogram { grid-template-columns: 1fr; } }

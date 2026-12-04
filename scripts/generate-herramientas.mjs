@@ -293,6 +293,41 @@ ${numeric('completed', 'Completadas', { max: 10000, step: '1', value: 0 })}
 <p data-requirement-empty>No hay objetivos registrados.</p><ul class="tools-tasks tools-records" data-requirement-list></ul>`
   },
   {
+    slug: 'calendario-personal',
+    title: 'Calendario personal de entregas',
+    category: 'Organización personal',
+    heading: 'Organiza tus fechas',
+    module: 'herramientas-calendario.mjs',
+    description: 'Anota entregas y actividades por fecha, consulta cada mes y exporta tus eventos al calendario.',
+    explanation: 'Registra una fecha y un título sin datos sensibles. Elige un mes para revisar tus eventos. Se guardan solo en este navegador; puedes exportarlos como archivo ICS e importarlos en tu calendario. Verifica siempre las fechas oficiales con la institución.',
+    example: 'Anota «Entrega de trabajo de histología» para el 12 de marzo. Al consultar marzo verás la actividad ordenada por fecha.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+${text('title', 'Actividad o entrega', true, 100)}
+<label class="tools-field">Fecha<input type="date" name="date" required></label>
+<label class="tools-field">Tipo<select name="category"><option>Entrega</option><option>Examen</option><option>Actividad</option><option>Otro</option></select></label>
+<button class="tools-button" type="submit">Agregar fecha</button>
+<label class="tools-field">Ver mes<input type="month" name="period"></label>
+</fieldset>
+<div class="tools-result" data-result role="status"></div><p data-calendar-summary></p>
+<p data-calendar-empty>No hay fechas registradas para este mes.</p>
+<ul class="tools-tasks tools-records" data-calendar-list></ul>
+<button class="tools-button secondary" type="button" data-calendar-export>Exportar todas las fechas (ICS)</button>`
+  },
+  {
+    slug: 'odontograma-educativo',
+    title: 'Odontograma educativo FDI',
+    category: 'Rendimiento académico',
+    heading: 'Identifica la dentición permanente',
+    module: 'herramientas-odontograma.mjs',
+    description: 'Explora los 32 dientes permanentes mediante la nomenclatura FDI de dos dígitos.',
+    explanation: 'El primer dígito identifica el cuadrante desde la perspectiva de la persona: 1 superior derecho, 2 superior izquierdo, 3 inferior izquierdo y 4 inferior derecho. El segundo indica la posición desde la línea media, del 1 al 8. Selecciona un número para ver el nombre y la ubicación. Es un esquema de estudio, no un registro clínico ni un diagnóstico.',
+    example: 'El 26 corresponde al primer molar permanente superior izquierdo: cuadrante 2 y posición 6 desde la línea media.',
+    fields: `<p>Vista frontal de la dentición permanente; derecha e izquierda corresponden a la persona representada.</p>
+<div class="tools-odontogram" data-odontogram></div>
+<div class="tools-result" data-result role="status">Selecciona un número dental para ver su identificación.</div>
+<p>Referencia: <a href="https://www.fdiworlddental.org/" target="_blank" rel="noopener noreferrer">FDI World Dental Federation</a>. Verifica los criterios clínicos con tu docente.</p>`
+  },
+  {
     slug: 'tarjetas',
     title: 'Tarjetas de estudio',
     category: 'Organización personal',
