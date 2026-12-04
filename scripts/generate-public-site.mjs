@@ -117,7 +117,16 @@ for (const [area, [title, description]] of Object.entries(areas)) {
 
 for (const guide of guides) {
   const { title, path, description, area, sections, sources, reviewedAt } = guide;
-  const related = guides.filter(item => item !== guide && item.area === area).slice(0, 3);
+  const sameKind = item => area !== 'universidad' ||
+    item.slug.startsWith('programa-') === guide.slug.startsWith('programa-');
+  const candidates = guides.filter(item => item !== guide && item.area === area && sameKind(item));
+  const related = guide.related?.map(slug => {
+    const item = candidates.find(candidate => candidate.slug === slug);
+    assert(item, `Lectura relacionada inválida en ${guide.slug}: ${slug}`);
+    return item;
+  }) || candidates.slice(0, 3);
+  assert(related.length <= 3 && new Set(related.map(item => item.slug)).size === related.length,
+    `Lecturas relacionadas repetidas o excesivas: ${guide.slug}`);
   const article = sections.map(section => `<section><h2>${escape(section.title)}</h2>
 ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}</section>`).join('\n');
   const share = new URL('https://wa.me/');

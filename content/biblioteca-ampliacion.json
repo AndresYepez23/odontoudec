@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "verificar-doi-metadatos-crossref",
+    "area": "biblioteca",
+    "title": "Cómo verificar un DOI y corregir una referencia con Crossref",
+    "description": "Comprueba título, autoría, revista y año antes de incorporar un DOI a tu trabajo académico.",
+    "sections": [
+      {
+        "title": "Comienza por la ficha bibliográfica",
+        "paragraphs": [
+          "Copia el DOI de la página del artículo, no de una captura o una lista informal. Si solo tienes una referencia incompleta, busca el título en Crossref Metadata Search. Compara los resultados por título, autores, revista y año antes de elegir un identificador. Un título parecido no basta para afirmar que dos registros representan el mismo trabajo.",
+          "Abre la página a la que dirige el DOI y revisa si corresponde al artículo, capítulo o conjunto de datos que necesitas. El identificador sirve para encontrar un objeto registrado, pero no demuestra por sí mismo que el contenido sea correcto, actual o adecuado para tu pregunta. Conserva el enlace de la página de destino y la fecha en que lo consultaste."
+        ]
+      },
+      {
+        "title": "Contrasta los campos que usarás al citar",
+        "paragraphs": [
+          "Haz una tabla breve con autoría, título, año, nombre de la publicación, volumen y DOI. Llena una columna con lo que dice el documento y otra con los metadatos que devuelve Crossref. Si hay diferencias, examina la página editorial y las posibles correcciones o actualizaciones antes de escoger una versión para tu gestor de referencias.",
+          "No agregues un DOI a una cita solo porque aparece en el primer resultado. Verifica si la obra es una versión previa, una corrección, un protocolo o el artículo definitivo. Si no encuentras coincidencia suficiente, deja el campo sin completar y vuelve a la fuente original. Una referencia incompleta y honesta es preferible a un identificador equivocado."
+        ]
+      },
+      {
+        "title": "Guarda una comprobación reproducible",
+        "paragraphs": [
+          "Anota qué buscaste, qué registro seleccionaste y qué campo resolvió la duda. Al compartir la referencia con tu equipo, incluye el DOI como enlace y el título completo. Otra persona debe poder repetir el paso y llegar a la misma obra, incluso si cambia el formato de la cita.",
+          "Como ejercicio, elige dos referencias de un borrador: una con DOI y otra sin él. Comprueba la primera en Crossref y busca la segunda por título. Registra qué datos coinciden y qué datos faltan. Después revisa si tu programa de referencias importó correctamente los acentos, el orden de autores y el nombre de la revista."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Crossref · Metadata Search",
+        "url": "https://search.crossref.org/"
+      },
+      {
+        "label": "Crossref · Recuperación de metadatos",
+        "url": "https://www.crossref.org/services/metadata-retrieval/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "organizar-referencias-con-zotero",
+      "citar-conjuntos-datos-investigacion",
+      "crear-perfil-investigacion-orcid"
+    ]
+  },
+  {
+    "slug": "encontrar-texto-completo-pmc",
+    "area": "biblioteca",
+    "title": "Cómo consultar artículos de texto completo en PubMed Central",
+    "description": "Distingue un registro bibliográfico de un texto archivado y revisa las condiciones de reutilización.",
+    "sections": [
+      {
+        "title": "Comprueba qué versión estás leyendo",
+        "paragraphs": [
+          "PubMed Central, o PMC, es un archivo de textos completos de ciencias biomédicas y de la vida. Busca por título, autor o identificador, y abre la ficha del artículo. Compara la información del encabezado con tu referencia: revista, fecha, DOI y, cuando exista, enlace a la versión de la editorial. Algunas fichas corresponden a manuscritos de autor y pueden tener detalles editoriales distintos de la versión final.",
+          "No confundas encontrar una cita en PubMed con disponer de su texto en PMC. Si partes de PubMed, sigue el enlace al texto completo y verifica dónde se abre. Si el artículo no está en el archivo, revisa los enlaces de la biblioteca universitaria o del editor antes de concluir que no existe acceso legítimo."
+        ]
+      },
+      {
+        "title": "Lee el artículo con una pregunta concreta",
+        "paragraphs": [
+          "Antes de descargar, escribe qué necesitas: método, población, resultado o definición. Usa los encabezados del artículo para ir a esa sección y conserva el contexto de la tabla o figura que cites. Un fragmento aislado del resumen puede omitir una limitación que aparece en los métodos o la discusión.",
+          "Abre la información suplementaria solo si ayuda a responder tu pregunta. Registra el número de tabla, la página o la sección y la fecha de consulta en tus notas. Esto te permitirá volver al pasaje exacto y comprobar que tu paráfrasis no altera el sentido del resultado."
+        ]
+      },
+      {
+        "title": "Separa lectura, descarga y reutilización",
+        "paragraphs": [
+          "Que un texto pueda leerse sin costo no implica que sus imágenes, tablas o datos puedan republicarse sin condiciones. Consulta la licencia indicada en la ficha y, si vas a incorporar una figura en una presentación abierta, revisa los permisos de ese material concreto. Cita siempre a los autores y el artículo, aunque la licencia permita reutilizarlo.",
+          "Para practicar, elige un artículo disponible en PMC y prepara una ficha con versión, pregunta de lectura, sección útil y licencia. Comparte la ficha con un compañero, no una copia sin atribución. Si la licencia o la versión no quedan claras, registra la incertidumbre y consulta el enlace editorial antes de distribuir el material."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "PMC · Introducción al archivo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/about/intro/"
+      },
+      {
+        "label": "PMC · Guía de uso",
+        "url": "https://pmc.ncbi.nlm.nih.gov/about/userguide/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "encontrar-texto-completo-academico",
+      "leer-criticamente-un-articulo",
+      "usar-mesh-busqueda-biomedica"
+    ]
+  },
+  {
+    "slug": "usar-mesh-busqueda-biomedica",
+    "area": "biblioteca",
+    "title": "Cómo usar términos MeSH en una búsqueda biomédica",
+    "description": "Relaciona lenguaje cotidiano y vocabulario controlado para ampliar o precisar una búsqueda en PubMed.",
+    "sections": [
+      {
+        "title": "Traduce la pregunta a conceptos",
+        "paragraphs": [
+          "Escribe primero tu pregunta de investigación en una frase. Subraya población, fenómeno y resultado, sin convertir cada palabra en un filtro obligatorio. Para un tema de salud oral, anota al lado sinónimos en español e inglés. Luego abre el navegador MeSH de la Biblioteca Nacional de Medicina de Estados Unidos y busca cada concepto principal, no la frase completa.",
+          "Lee la definición del encabezamiento que encuentres y observa sus términos relacionados y ubicación en la jerarquía. Un término parecido puede referirse a un concepto más amplio o más estrecho que tu pregunta. Si no hay un descriptor adecuado, conserva la palabra libre en la estrategia de búsqueda."
+        ]
+      },
+      {
+        "title": "Combina vocabulario controlado y palabras libres",
+        "paragraphs": [
+          "Prueba una consulta con el descriptor MeSH y otra con palabras que podrían aparecer en título o resumen. Compara los resultados, especialmente los artículos recientes. La indexación y los términos usados por los autores no siempre coinciden; por eso una sola forma de búsqueda puede dejar documentos relevantes fuera.",
+          "En la ayuda de PubMed revisa cómo se interpretó la consulta y qué campos se usaron. Si agregas varios conceptos, escribe entre paréntesis los sinónimos unidos por OR y después combina bloques con AND. Evita colocar filtros de fecha o idioma antes de observar el conjunto inicial; podrían ocultar evidencia útil."
+        ]
+      },
+      {
+        "title": "Registra el camino y revisa el resultado",
+        "paragraphs": [
+          "Copia la estrategia exacta, la fecha de búsqueda, la base consultada y el número de resultados. Abre varios títulos y resúmenes para comprobar si la consulta recupera el tema que buscabas. Si aparecen muchos resultados ajenos, revisa qué término es demasiado amplio antes de aplicar restricciones adicionales.",
+          "Como ejercicio, elige un concepto de una asignatura y documenta tres pruebas: solo palabra libre, solo MeSH y combinación de ambas. Explica qué artículos aparecieron en una y no en otra. No interpretes el número de resultados como medida de calidad; sirve para ajustar la estrategia, que después requiere lectura crítica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NLM · Medical Subject Headings",
+        "url": "https://www.nlm.nih.gov/mesh/index.html"
+      },
+      {
+        "label": "NLM · Ayuda de PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "encontrar-texto-completo-pmc",
+      "buscar-literatura-latinoamericana-scielo",
+      "leer-criticamente-un-articulo"
+    ]
+  },
+  {
+    "slug": "buscar-literatura-latinoamericana-scielo",
+    "area": "biblioteca",
+    "title": "Cómo buscar literatura latinoamericana en SciELO",
+    "description": "Usa colecciones, idiomas y tipos de documento para estudiar un tema desde publicaciones de la región.",
+    "sections": [
+      {
+        "title": "Empieza con una pregunta y dos idiomas",
+        "paragraphs": [
+          "SciELO reúne colecciones de revistas científicas de varios países. Escribe una pregunta concreta y prepara términos en español y portugués cuando el tema pueda aparecer en ambas lenguas. En la búsqueda de artículos comienza con dos conceptos centrales; si no aparecen resultados pertinentes, prueba un sinónimo antes de asumir que el tema no fue investigado.",
+          "Observa si estás buscando en toda la red o en una colección determinada. Una selección por país puede servir para estudiar un contexto local, pero también excluir trabajos comparables de otros lugares. Anota la colección utilizada para que tu equipo pueda repetir la consulta."
+        ]
+      },
+      {
+        "title": "Filtra sin perder el contexto",
+        "paragraphs": [
+          "Revisa título, resumen, idioma, revista y año antes de abrir el texto. Si tu trabajo requiere estudios originales, distingue un artículo de investigación de una revisión o una reseña. Los filtros ayudan a ordenar resultados, pero no sustituyen la lectura de métodos y objetivos para decidir si una publicación responde a tu pregunta.",
+          "Guarda la referencia, el DOI si existe y el enlace estable a la ficha. Al leer una investigación de otro país, señala qué población y servicio de salud se estudiaron. Un resultado útil para entender un problema regional no siempre se traslada sin cambios a la situación de una clínica o comunidad en Cartagena."
+        ]
+      },
+      {
+        "title": "Compara con otras fuentes",
+        "paragraphs": [
+          "Haz una tabla con dos artículos de SciELO y dos de otra base que uses en clase. Compara idioma, población, método y fecha, no solo el número de citas. Indica qué aporta la literatura regional a tu pregunta y qué aspecto sigue sin respuesta.",
+          "Si descargarás una figura o tabla para una exposición, revisa la licencia de la revista y cita el artículo completo. Conserva la fecha de consulta porque las interfaces y las colecciones pueden cambiar. Esta búsqueda complementa, pero no reemplaza, otras fuentes pertinentes para una revisión amplia."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "SciELO · Búsqueda de artículos",
+        "url": "https://www.scielo.org/es/search/"
+      },
+      {
+        "label": "SciELO · Portal de colecciones",
+        "url": "https://www.scielo.org/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "usar-mesh-busqueda-biomedica",
+      "leer-criticamente-un-articulo",
+      "encontrar-texto-completo-pmc"
+    ]
+  },
+  {
+    "slug": "crear-perfil-investigacion-orcid",
+    "area": "biblioteca",
+    "title": "Cómo organizar tus aportes académicos con ORCID",
+    "description": "Usa un identificador persistente para distinguir tu autoría y ordenar trabajos verificables.",
+    "sections": [
+      {
+        "title": "Distingue identidad de lista de publicaciones",
+        "paragraphs": [
+          "ORCID ofrece un identificador persistente para personas que participan en investigación y creación académica. Puede ayudar a distinguir nombres iguales o variantes de un apellido. Antes de abrir un registro, decide qué información profesional necesitas mostrar y qué datos prefieres mantener privados. El identificador no certifica por sí solo la calidad ni la autoría de cada obra agregada.",
+          "Revisa los controles de visibilidad de tu cuenta y utiliza un correo al que podrás acceder después de cambiar de institución. No coloques datos de pacientes, calificaciones ni documentos personales en campos públicos. Si tu nombre aparece de maneras distintas en trabajos anteriores, anota esas variantes para comprobar las coincidencias al importar obras."
+        ]
+      },
+      {
+        "title": "Agrega trabajos con respaldo",
+        "paragraphs": [
+          "La ayuda de ORCID describe opciones para incorporar publicaciones y otros resultados: importación desde servicios, identificadores como DOI y entrada manual. Empieza por una obra propia cuya ficha editorial puedas verificar. Compara título, autoría y fecha antes de asociarla al registro; una coincidencia automática incorrecta puede atribuirte el trabajo de otra persona.",
+          "Para proyectos de aula, diferencia un informe interno de una publicación formal. Si todavía no tienes resultados públicos, el identificador puede permanecer con pocos campos. Evita crear entradas ficticias para que el perfil parezca completo. Cuando una organización confiable solicite acceso para actualizar tu registro, lee qué permisos pide antes de aceptarlos."
+        ]
+      },
+      {
+        "title": "Mantén un registro útil y revisable",
+        "paragraphs": [
+          "Cada cierto tiempo compara tus obras con sus páginas de origen. Corrige duplicados y examina la fuente que añadió cada elemento. Si participaste en un equipo, revisa que la información de contribución y la forma de citación coincidan con el producto publicado. Comparte tu ORCID iD junto a una referencia específica cuando presentes un trabajo.",
+          "Como ejercicio, prepara una tabla con tres productos académicos, su enlace verificable, tu forma de autoría y su estado: publicado, aceptado o en preparación. Sube al registro solo lo que puedas respaldar y corresponda a las categorías disponibles. Así el perfil sigue siendo útil para futuras postulaciones y colaboraciones."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ORCID · Información para investigadores",
+        "url": "https://info.orcid.org/researchers/"
+      },
+      {
+        "label": "ORCID · Cómo agregar obras al registro",
+        "url": "https://support.orcid.org/hc/en-us/articles/360006973133-Add-works-to-your-ORCID-record"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "acordar-autoria-trabajo-cientifico",
+      "verificar-doi-metadatos-crossref",
+      "citar-conjuntos-datos-investigacion"
+    ]
+  },
+  {
+    "slug": "usar-prisma-revision-sistematica",
+    "area": "biblioteca",
+    "title": "Cómo usar PRISMA 2020 para informar una revisión sistemática",
+    "description": "Reconoce la lista de comprobación y el diagrama de flujo al documentar una revisión.",
+    "sections": [
+      {
+        "title": "Ubica el propósito de PRISMA",
+        "paragraphs": [
+          "PRISMA 2020 es una guía de reporte para revisiones sistemáticas. Incluye una lista de elementos y plantillas de diagrama de flujo que ayudan a explicar qué se buscó, seleccionó y excluyó. No sustituye la pregunta de investigación, el protocolo, la evaluación de sesgos ni la orientación metodológica de tu docente o equipo.",
+          "Antes de comenzar, comprueba qué tipo de trabajo te solicitaron. Una revisión narrativa de clase no se convierte en sistemática por añadir un diagrama. Si vas a presentar una revisión sistemática, define desde el inicio cómo registrarás bases, fechas, estrategias y motivos de exclusión; reconstruirlos al final suele producir inconsistencias."
+        ]
+      },
+      {
+        "title": "Registra cada etapa de selección",
+        "paragraphs": [
+          "Guarda el número de registros obtenido en cada base y la fecha exacta de cada búsqueda. Tras quitar duplicados, anota cuántos títulos y resúmenes revisaste, cuántos textos completos evaluaste y por qué excluiste los que no cumplían criterios. Usa las categorías reales de tu protocolo, no razones inventadas para llenar una plantilla.",
+          "El diagrama de PRISMA debe reflejar esos registros, y los totales deben reconciliarse. Si dos integrantes revisan por separado, acuerden cómo documentarán desacuerdos y decisiones finales. Una hoja de cálculo con identificador, fuente, etapa y decisión puede ayudar a conservar la trazabilidad sin publicar datos personales innecesarios."
+        ]
+      },
+      {
+        "title": "Revisa el manuscrito con la lista oficial",
+        "paragraphs": [
+          "Abre la lista de comprobación de PRISMA 2020 y marca dónde aparece cada elemento en tu informe. Si algo no aplica, explica por qué en lugar de dejarlo ambiguo. Verifica que el resumen, los métodos, las tablas de estudios incluidos y el diagrama describan el mismo conjunto de trabajos.",
+          "Como práctica, toma una revisión publicada y localiza su estrategia de búsqueda, criterios de inclusión y diagrama. Comprueba si podrías repetir la selección con lo que informa el artículo. Las dudas que encuentres sirven para mejorar el registro de tu propio proyecto, no para afirmar automáticamente que el estudio carece de valor."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "PRISMA · Declaración 2020",
+        "url": "https://www.prisma-statement.org/prisma-2020"
+      },
+      {
+        "label": "PRISMA · Lista de comprobación 2020",
+        "url": "https://www.prisma-statement.org/prisma-2020-checklist"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "usar-mesh-busqueda-biomedica",
+      "buscar-literatura-latinoamericana-scielo",
+      "leer-criticamente-un-articulo"
+    ]
+  },
+  {
+    "slug": "citar-conjuntos-datos-investigacion",
+    "area": "biblioteca",
+    "title": "Cómo citar un conjunto de datos de investigación",
+    "description": "Identifica versión, autoría, repositorio y DOI antes de reutilizar datos en un trabajo.",
+    "sections": [
+      {
+        "title": "Separa el artículo del conjunto de datos",
+        "paragraphs": [
+          "Un artículo puede describir resultados mientras un repositorio conserva los datos que los sustentan. Si usas directamente un conjunto de datos, abre su ficha propia y anota título, creadores, año, repositorio, versión y DOI cuando estén disponibles. No cites solo el artículo asociado si tu análisis depende del archivo de datos que descargaste.",
+          "Comprueba si hay varias versiones o archivos suplementarios. Guarda la fecha de acceso y el identificador de la versión exacta. Cuando una ficha remite a un artículo, revisa qué relación declara: datos complementarios, nueva edición o material diferente. Esta distinción ayuda a que otra persona localice el mismo objeto y evalúe tu procedimiento."
+        ]
+      },
+      {
+        "title": "Revisa condiciones antes de reutilizar",
+        "paragraphs": [
+          "Lee la licencia, las restricciones y la documentación del conjunto. Una descarga abierta no implica que cualquier dato pueda redistribuirse o que las variables estén listas para combinarse. En temas de salud, evita archivos con información identificable y consulta la autorización ética y las reglas del repositorio antes de procesarlos.",
+          "Prepara un pequeño registro de procedencia: enlace, versión, licencia, fecha, variables utilizadas y transformaciones aplicadas. Si limpias o combinas datos, conserva una copia del procedimiento y describe los cambios en tu informe. La cita reconoce a quienes produjeron los datos; la descripción metodológica permite entender qué hiciste con ellos."
+        ]
+      },
+      {
+        "title": "Construye una referencia comprobable",
+        "paragraphs": [
+          "La guía de DataCite explica la importancia de enlazar datos con las publicaciones que los utilizan. Usa el estilo de cita pedido por tu asignatura, pero conserva todos los elementos que permiten identificar el objeto. Si la ficha ofrece una cita automática, compárala con los metadatos antes de copiarla: una importación puede omitir la versión o abreviar incorrectamente a los creadores.",
+          "Como ejercicio, selecciona un conjunto de datos con DOI y una publicación asociada. Escribe dos referencias separadas y explica cuándo usarías cada una. Pide a un compañero que encuentre la versión exacta a partir de tu referencia. Si no puede hacerlo, revisa el enlace, la versión y el nombre del repositorio."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "DataCite · Data Citation",
+        "url": "https://support.datacite.org/docs/data-citation"
+      },
+      {
+        "label": "DataCite · DOI Basics",
+        "url": "https://support.datacite.org/docs/doi-basics"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "verificar-doi-metadatos-crossref",
+      "crear-perfil-investigacion-orcid",
+      "organizar-referencias-con-zotero"
+    ]
+  },
+  {
+    "slug": "acordar-autoria-trabajo-cientifico",
+    "area": "biblioteca",
+    "title": "Cómo conversar sobre autoría en un trabajo científico",
+    "description": "Prepara un acuerdo de contribuciones y revisa los criterios de autoría antes de enviar un manuscrito.",
+    "sections": [
+      {
+        "title": "Habla de contribuciones desde el inicio",
+        "paragraphs": [
+          "Un equipo puede dividir búsqueda, recolección, análisis y escritura de maneras distintas. Antes de comenzar un manuscrito, registra quién hará cada tarea y cuándo revisarán el acuerdo. Las recomendaciones del ICMJE describen criterios para atribuir autoría y distinguen a las personas autoras de otras colaboraciones que deben reconocerse de otro modo.",
+          "Evita prometer un orden de autores permanente antes de conocer las contribuciones finales. Si participas como estudiante en un proyecto, conversa con la dirección sobre tu papel, acceso a los datos y oportunidad de revisar el texto. No publiques información de pacientes ni compartas bases restringidas para demostrar una contribución."
+        ]
+      },
+      {
+        "title": "Revisa el manuscrito y la responsabilidad",
+        "paragraphs": [
+          "Antes del envío, compara la lista de autores con los criterios vigentes del ICMJE y con la política específica de la revista. Cada persona propuesta debe conocer la versión que se enviará y poder responder por su contribución. Si alguien aportó apoyo técnico, financiación o revisión de estilo, examina la forma apropiada de reconocimiento sin convertir automáticamente esa ayuda en autoría.",
+          "Documenta por escrito los cambios acordados, especialmente si una persona se integra o sale del equipo. Si surge una disputa, pide orientación a la coordinación académica o al órgano institucional responsable antes de enviar. Una herramienta de referencias puede ordenar nombres, pero no puede resolver quién cumple criterios de autoría."
+        ]
+      },
+      {
+        "title": "Haz una revisión final transparente",
+        "paragraphs": [
+          "El ICMJE también aborda la declaración de relaciones y actividades que podrían influir en la interpretación del trabajo. Revisa con el equipo las solicitudes de la revista, la financiación, los permisos y el acceso a datos. Declarar una relación no equivale automáticamente a invalidar un estudio; permite que lectores y editores conozcan el contexto.",
+          "Como ejercicio de clase, toma un proyecto hipotético con cuatro colaboradores y escribe sus aportes concretos. Después aplica los criterios publicados y redacta qué dudas necesitarías discutir antes de decidir la lista de autores. El objetivo es practicar una conversación verificable y respetuosa, no emitir un dictamen sobre un equipo real sin conocer su trabajo."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ICMJE · Definición de autores y colaboradores",
+        "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html"
+      },
+      {
+        "label": "ICMJE · Declaración de relaciones y conflictos",
+        "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "crear-perfil-investigacion-orcid",
+      "citar-conjuntos-datos-investigacion",
+      "usar-prisma-revision-sistematica"
+    ]
+  }
+]

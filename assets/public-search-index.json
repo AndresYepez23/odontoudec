@@ -150,6 +150,11 @@
     "description": "Explora el asistente y las herramientas de inteligencia artificial de la comunidad."
   },
   {
+    "path": "/lectura-acordar-autoria-trabajo-cientifico.html",
+    "title": "Cómo conversar sobre autoría en un trabajo científico",
+    "description": "Prepara un acuerdo de contribuciones y revisa los criterios de autoría antes de enviar un manuscrito."
+  },
+  {
     "path": "/lectura-agenda-cultural-cartagena-estudiantes.html",
     "title": "Cómo aprovechar la agenda cultural de Cartagena como estudiante",
     "description": "Identifica actividades de la ciudad, confirma el acceso y planea una visita sin depender de listados vencidos."
@@ -200,6 +205,11 @@
     "description": "Aprende a combinar sinónimos, operadores y filtros y a registrar una búsqueda que puedas repetir."
   },
   {
+    "path": "/lectura-buscar-literatura-latinoamericana-scielo.html",
+    "title": "Cómo buscar literatura latinoamericana en SciELO",
+    "description": "Usa colecciones, idiomas y tipos de documento para estudiar un tema desde publicaciones de la región."
+  },
+  {
     "path": "/lectura-calendario-academico-2027-1.html",
     "title": "Calendario académico 2027-1 de la Universidad de Cartagena",
     "description": "Localiza tu cronograma en el Acuerdo 81 y organiza matrícula, clases y solicitudes con el calendario de tu programa."
@@ -210,9 +220,19 @@
     "description": "Ubica el módulo institucional de carné, comprueba tus datos académicos y documenta una inconsistencia del portal."
   },
   {
+    "path": "/lectura-citar-conjuntos-datos-investigacion.html",
+    "title": "Cómo citar un conjunto de datos de investigación",
+    "description": "Identifica versión, autoría, repositorio y DOI antes de reutilizar datos en un trabajo."
+  },
+  {
     "path": "/lectura-convocatorias-culturales-ipcc.html",
     "title": "Cómo consultar convocatorias culturales del IPCC",
     "description": "Revisa el portal oficial del IPCC y organiza documentos, presupuesto y plazos para una convocatoria cultural."
+  },
+  {
+    "path": "/lectura-crear-perfil-investigacion-orcid.html",
+    "title": "Cómo organizar tus aportes académicos con ORCID",
+    "description": "Usa un identificador persistente para distinguir tu autoría y ordenar trabajos verificables."
   },
   {
     "path": "/lectura-cursos-cortos-sena.html",
@@ -255,6 +275,11 @@
     "description": "Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar."
   },
   {
+    "path": "/lectura-encontrar-texto-completo-pmc.html",
+    "title": "Cómo consultar artículos de texto completo en PubMed Central",
+    "description": "Distingue un registro bibliográfico de un texto archivado y revisa las condiciones de reutilización."
+  },
+  {
     "path": "/lectura-entender-un-tratamiento-de-conductos.html",
     "title": "Tratamiento de conductos: cómo prepararte para hablarlo",
     "description": "Una guía de preguntas para comprender la valoración, las etapas posibles y el seguimiento de un tratamiento de conductos."
@@ -273,6 +298,11 @@
     "path": "/lectura-exodoncia-evaluacion-y-seguimiento.html",
     "title": "Extracción dental: valoración y seguimiento informado",
     "description": "Qué contar en la consulta y qué confirmar cuando un profesional considera la extracción de un diente."
+  },
+  {
+    "path": "/lectura-explorar-formacion-virtual-simaextension.html",
+    "title": "Cómo evaluar un curso virtual de SIMA Extensión",
+    "description": "Compara objetivos, requisitos y reconocimiento de un curso antes de incorporarlo a tu plan de estudio."
   },
   {
     "path": "/lectura-farmacologia-antibioticos-odontologia.html",
@@ -328,6 +358,11 @@
     "path": "/lectura-organizar-referencias-con-zotero.html",
     "title": "Organiza tus referencias académicas con Zotero",
     "description": "Crea una colección por trabajo, revisa los metadatos importados y comparte una bibliografía verificable."
+  },
+  {
+    "path": "/lectura-orientarse-bienestar-universitario-cartagena.html",
+    "title": "Cómo orientarte en Bienestar Universitario de Unicartagena",
+    "description": "Identifica el tipo de apoyo que buscas y prepara una consulta breve a la dependencia adecuada."
   },
   {
     "path": "/lectura-ortodoncia-oclusion-rasgos.html",
@@ -493,6 +528,26 @@
     "path": "/lectura-ubicar-barrio-cartagena-tramites.html",
     "title": "Cómo verificar barrio y localidad para un trámite en Cartagena",
     "description": "Consulta los datos abiertos y el visor distrital antes de registrar una dirección en un formulario."
+  },
+  {
+    "path": "/lectura-usar-mesh-busqueda-biomedica.html",
+    "title": "Cómo usar términos MeSH en una búsqueda biomédica",
+    "description": "Relaciona lenguaje cotidiano y vocabulario controlado para ampliar o precisar una búsqueda en PubMed."
+  },
+  {
+    "path": "/lectura-usar-prisma-revision-sistematica.html",
+    "title": "Cómo usar PRISMA 2020 para informar una revisión sistemática",
+    "description": "Reconoce la lista de comprobación y el diagrama de flujo al documentar una revisión."
+  },
+  {
+    "path": "/lectura-usar-sima-aulas-virtuales-unicartagena.html",
+    "title": "Cómo organizar tus cursos en SIMA de Unicartagena",
+    "description": "Ubica asignaturas, actividades y materiales en el aula virtual y prepara un reporte claro si algo falla."
+  },
+  {
+    "path": "/lectura-verificar-doi-metadatos-crossref.html",
+    "title": "Cómo verificar un DOI y corregir una referencia con Crossref",
+    "description": "Comprueba título, autoría, revista y año antes de incorporar un DOI a tu trabajo académico."
   },
   {
     "path": "/lectura-wifi-publico-cartagena-estudiar.html",
