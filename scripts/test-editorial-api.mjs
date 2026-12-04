@@ -80,4 +80,18 @@ const exported = await call('editorial-export', 'GET', null, { id: articleId });
 assert.equal(exported.body.content[0].slug, content.slug);
 assert.equal(exported.body.content[0].reviewedAt.length, 10);
 assert.equal((await call('editorial-history', 'GET', null, { id: articleId })).body.revisions.length, 3);
-console.log('Editorial: autorización, borrador, revisión, conflicto, exportación e historial verificados.');
+const news = {
+  ...content, area: 'actualidad', slug: 'aviso-universitario-verificado',
+  authorName: 'María Pérez', category: 'universidad'
+};
+assert.equal((await call('editorial-save', 'POST', { ...news, authorName: '' })).status, 400);
+assert.equal((await call('editorial-save', 'POST', { ...news, category: 'sin-categoria' })).status, 400);
+const createdNews = await call('editorial-save', 'POST', news);
+assert.equal(createdNews.status, 200);
+assert.equal(createdNews.body.entry.author_name, news.authorName);
+await call('editorial-status', 'POST', { id: articleId, revision: 1, status: 'review' });
+await call('editorial-status', 'POST', { id: articleId, revision: 2, status: 'approved' });
+const exportedNews = await call('editorial-export', 'GET', null, { id: articleId });
+assert.equal(exportedNews.body.content[0].authorName, news.authorName);
+assert.equal(exportedNews.body.content[0].category, news.category);
+console.log('Editorial: autorización, revisión, exportación, historial y autoría de noticias verificados.');

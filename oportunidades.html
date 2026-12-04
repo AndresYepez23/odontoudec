@@ -51,11 +51,13 @@
 <p>Los canales oficiales reúnen oportunidades con fechas propias. Consulta la fuente para confirmar cupos y cambios de cronograma.</p>
 <form id="opportunity-filters" class="public-search" role="search" aria-label="Filtrar oportunidades" hidden>
 <label>Buscar oportunidades<input type="search" name="q" maxlength="120" placeholder="Nombre, organizador o tema"></label>
-<label>Tipo <select name="type"><option value="">Todos</option><option value="becas">Becas</option><option value="financiacion">Financiación educativa</option><option value="practicas">Prácticas</option><option value="formacion">Formación</option><option value="investigacion">Investigación</option><option value="cultura">Cultura</option></select></label>
+<label>Tipo <select name="type"><option value="">Todos</option><option value="becas">Becas</option><option value="financiacion">Financiación educativa</option><option value="practicas">Prácticas</option><option value="formacion">Formación</option><option value="investigacion">Investigación</option><option value="cultura">Cultura</option><option value="voluntariado">Voluntariado</option></select></label>
 <label>Estado <select name="state"><option value="">Todos</option><option value="vigente">Vigente según cronograma</option><option value="proxima">Próxima</option><option value="confirmar">Disponibilidad por confirmar</option><option value="cerrada">Cerrada</option><option value="canal">Canal oficial</option></select></label>
+<label class="opportunity-saved-filter"><input type="checkbox" name="saved"> Guardadas en este navegador</label>
 <button type="reset">Limpiar filtros</button>
 </form>
 <p id="opportunity-count" role="status"></p>
+<p id="opportunity-save-status" role="status" hidden></p>
 <p id="opportunity-reminder-status" role="status" hidden></p>
 <p id="opportunity-empty" hidden>Prueba otra búsqueda o limpia los filtros.</p>
 <noscript><p>Los estados corresponden al día de verificación indicado en cada ficha.</p></noscript>
@@ -74,6 +76,7 @@
 <p class="opportunity-source"><a href="https://www.cartagena.gov.co/sites/default/files/2026-12/T%C3%89RMINOS%20DE%20REFERENCIA%20CONVOCATORIA%20P%C3%9ABLICA%20ICC%20CARTAGENEIDAD%20EN%20ACCI%C3%93N%20INICIATIVAS%20QUE%20TRANSFORMAN.pdf#page=14">Fuente oficial<span class="opportunity-sr"> de Cartageneidad en acción 2026</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 <button type="button" data-opportunity-reminder hidden>Descargar recordatorio (.ics)</button>
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Cartageneidad en acción 2026" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="financiacion" data-state="confirmar" data-opening="2026-11-03T00:00:00-05:00" data-closing="2026-12-04T23:59:00-05:00" data-id="icetex-tu-eliges-2027-1" data-deadline="2026-12-04T23:59:00-05:00" data-confirm="true">
@@ -91,6 +94,7 @@
 <p class="opportunity-source"><a href="https://politecnicojic.edu.co/images/downloads/docs/2026/comunicado-apertura-convocatoria-2027-1.pdf#page=2">Fuente oficial<span class="opportunity-sr"> de Crédito de pregrado ICETEX 2027-1 · Tú Eliges 30 %</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 <button type="button" data-opportunity-reminder hidden>Descargar recordatorio (.ics)</button>
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Crédito de pregrado ICETEX 2027-1 · Tú Eliges 30 %" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="practicas" data-state="cerrada" data-opening="2026-10-13T00:00:00-05:00" data-closing="2026-11-20T23:59:59-05:00" data-id="mi-primera-chamba-2027-1" data-deadline="2026-11-20" data-confirm="false">
@@ -108,6 +112,7 @@
 <p class="opportunity-source"><a href="https://cartagena.gov.co/convocatorias/convocatoria-mi-primera-chamba-primer-semestre-2027-para-vinculacion-practicantes-laborales-reconocimiento-subsidio-transporte-alimentacion-alcaldia-mayor-artagena-indias-dt-c-15668">Fuente oficial<span class="opportunity-sr"> de Mi Primera Chamba · Primer semestre de 2027</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 <button type="button" data-opportunity-reminder hidden>Descargar recordatorio (.ics)</button>
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Mi Primera Chamba · Primer semestre de 2027" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="financiacion" data-state="cerrada" data-opening="2026-10-19T00:00:00-05:00" data-closing="2026-11-05T23:59:59-05:00" data-id="la-u-a-tu-localidad-2027-1" data-deadline="2026-11-05" data-confirm="false">
@@ -125,6 +130,7 @@
 <p class="opportunity-source"><a href="https://cartagena.gov.co/noticias/como-iniciativa-gobierno-alcalde-dumek-turbay-mas-350-cupos-educacion-superior-llegan-pasacaballos-baru-el-programa-u-tu-localidad">Fuente oficial<span class="opportunity-sr"> de La U a tu Localidad · Becas Cartagena 500 Años 2027-1</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 <button type="button" data-opportunity-reminder hidden>Descargar recordatorio (.ics)</button>
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar La U a tu Localidad · Becas Cartagena 500 Años 2027-1" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="becas" data-state="canal" data-opening="" data-closing="" data-id="becas-exterior-icetex" data-deadline="" data-confirm="false">
@@ -142,6 +148,7 @@
 <p class="opportunity-source"><a href="https://snibce.icetex.gov.co/">Fuente oficial<span class="opportunity-sr"> de Becas para estudios en el exterior</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Becas para estudios en el exterior" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="formacion" data-state="canal" data-opening="" data-closing="" data-id="formacion-betowa-sena" data-deadline="" data-confirm="false">
@@ -159,6 +166,7 @@
 <p class="opportunity-source"><a href="https://betowa.sena.edu.co/oferta">Fuente oficial<span class="opportunity-sr"> de Oferta de formación del SENA</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Oferta de formación del SENA" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="investigacion" data-state="canal" data-opening="" data-closing="" data-id="investigacion-adaggio" data-deadline="" data-confirm="false">
@@ -176,6 +184,7 @@
 <p class="opportunity-source"><a href="https://adaggio.unicartagena.edu.co/">Fuente oficial<span class="opportunity-sr"> de Convocatorias de investigación y semilleros</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Convocatorias de investigación y semilleros" hidden>Guardar</button>
 </article>
 </li>
 <li data-opportunity data-type="cultura" data-state="canal" data-opening="" data-closing="" data-id="convocatorias-cultura-ipcc" data-deadline="" data-confirm="false">
@@ -193,12 +202,89 @@
 <p class="opportunity-source"><a href="https://convocatorias.ipcc.gov.co/">Fuente oficial<span class="opportunity-sr"> de Convocatorias culturales del IPCC</span></a>
 <span>Verificada el <time datetime="2026-12-03">3 de diciembre de 2026</time></span></p>
 
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Convocatorias culturales del IPCC" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="becas" data-state="canal" data-opening="" data-closing="" data-id="becas-fulbright-colombia" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Becas</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Programas Fulbright para personas colombianas</h3>
+<p>Directorio de programas de intercambio y formación. Cada ficha indica si su convocatoria está abierta o cerrada.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Comisión Fulbright Colombia</dd></div>
+<div><dt>Requisitos</dt><dd>Revisa nacionalidad, nivel de estudios, experiencia, idioma y documentos en los términos del programa específico.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Colombia y Estados Unidos, según programa</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://fulbright.edu.co/programas/para-colombianos/">Fuente oficial<span class="opportunity-sr"> de Programas Fulbright para personas colombianas</span></a>
+<span>Verificada el <time datetime="2026-12-04">4 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Programas Fulbright para personas colombianas" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="investigacion" data-state="canal" data-opening="" data-closing="" data-id="convocatorias-minciencias" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Investigación</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Convocatorias de Minciencias</h3>
+<p>Listado oficial de convocatorias de ciencia, tecnología e innovación con objetivos y documentos propios.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Ministerio de Ciencia, Tecnología e Innovación de Colombia</dd></div>
+<div><dt>Requisitos</dt><dd>Comprueba si postula una persona, grupo o entidad y revisa los términos, cronograma y anexos vigentes de cada llamado.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Colombia</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://minciencias.gov.co/convocatorias/TODAS">Fuente oficial<span class="opportunity-sr"> de Convocatorias de Minciencias</span></a>
+<span>Verificada el <time datetime="2026-12-04">4 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Convocatorias de Minciencias" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="voluntariado" data-state="canal" data-opening="" data-closing="" data-id="voluntariado-onu" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Voluntariado</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Oportunidades de Voluntarios de Naciones Unidas</h3>
+<p>Plataforma para explorar asignaciones de voluntariado presenciales y en línea, según el perfil y la disponibilidad.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Programa de Voluntarios de las Naciones Unidas</dd></div>
+<div><dt>Requisitos</dt><dd>Consulta idioma, experiencia, dedicación, país y condiciones de cada asignación antes de crear o usar tu perfil.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+<div><dt>Modalidad</dt><dd>En línea o presencial, según asignación</dd></div>
+
+</dl>
+<p class="opportunity-source"><a href="https://app.unv.org/">Fuente oficial<span class="opportunity-sr"> de Oportunidades de Voluntarios de Naciones Unidas</span></a>
+<span>Verificada el <time datetime="2026-12-04">4 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Oportunidades de Voluntarios de Naciones Unidas" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="becas" data-state="canal" data-opening="" data-closing="" data-id="becas-daad-colombia" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Becas</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Buscador de becas DAAD Colombia</h3>
+<p>Buscador de programas de apoyo a estudios e investigación. La elegibilidad y las fechas se consultan en cada ficha.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Servicio Alemán de Intercambio Académico (DAAD)</dd></div>
+<div><dt>Requisitos</dt><dd>Filtra por perfil y propósito; verifica nivel académico, idioma, país, documentos y cierre en la convocatoria original.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Alemania u otros destinos, según programa</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://www.daad.co/es/becas/buscador-de-becas/">Fuente oficial<span class="opportunity-sr"> de Buscador de becas DAAD Colombia</span></a>
+<span>Verificada el <time datetime="2026-12-04">4 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Buscador de becas DAAD Colombia" hidden>Guardar</button>
 </article>
 </li></ul>
 </section><h2>Guías para postularte</h2><ul class="public-list"><li><h3><a href="/lectura-becas-icetex-en-el-exterior.html">Cómo comparar becas para estudiar en el exterior en ICETEX</a></h3><p>Revisa las bases, calcula los gastos por cubrir y prepara la postulación en el canal oficial.</p></li>
 <li><h3><a href="/lectura-cursos-cortos-sena.html">Cómo encontrar cursos cortos del SENA en Betowa</a></h3><p>Consulta la oferta oficial del SENA y evalúa modalidad, duración y requisitos antes de inscribirte.</p></li>
 <li><h3><a href="/lectura-semilleros-de-investigacion-unicartagena.html">Cómo acercarte a un semillero de investigación en Unicartagena</a></h3><p>Encuentra grupos y semilleros desde Adaggio y prepara una consulta para confirmar si reciben estudiantes.</p></li>
-<li><h3><a href="/lectura-convocatorias-culturales-ipcc.html">Cómo consultar convocatorias culturales del IPCC</a></h3><p>Revisa el portal oficial del IPCC y organiza documentos, presupuesto y plazos para una convocatoria cultural.</p></li></ul>
+<li><h3><a href="/lectura-convocatorias-culturales-ipcc.html">Cómo consultar convocatorias culturales del IPCC</a></h3><p>Revisa el portal oficial del IPCC y organiza documentos, presupuesto y plazos para una convocatoria cultural.</p></li>
+<li><h3><a href="/lectura-explorar-programas-fulbright-colombia.html">Cómo explorar programas Fulbright para colombianos</a></h3><p>Distingue programas, estado de convocatoria y condiciones de postulación antes de preparar documentos.</p></li>
+<li><h3><a href="/lectura-preparar-convocatoria-minciencias.html">Cómo preparar una convocatoria de Minciencias</a></h3><p>Localiza los términos y verifica quién puede postular antes de construir una propuesta de investigación.</p></li>
+<li><h3><a href="/lectura-buscar-voluntariado-naciones-unidas.html">Cómo buscar voluntariado en Naciones Unidas</a></h3><p>Compara asignaciones en línea y presenciales por requisitos, dedicación, idioma y condiciones.</p></li>
+<li><h3><a href="/lectura-consultar-becas-daad-colombia.html">Cómo consultar becas DAAD desde Colombia</a></h3><p>Usa el buscador oficial para comparar destino, nivel de estudios, idioma, cobertura y plazos.</p></li></ul>
 </main>
 <footer class="public-footer">
 <div class="public-wrap">

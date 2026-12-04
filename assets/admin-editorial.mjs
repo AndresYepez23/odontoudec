@@ -6,6 +6,11 @@ const areas = {
 const statuses = {
   draft: 'Borrador', review: 'En revisión', approved: 'Aprobado para exportar', archived: 'Archivado'
 };
+const newsCategories = {
+  universidad: 'Universidad de Cartagena', cartagena: 'Cartagena', educacion: 'Educación',
+  odontologia: 'Odontología', salud: 'Salud', investigacion: 'Investigación',
+  tecnologia: 'Tecnología', movilidad: 'Movilidad', eventos: 'Eventos', oportunidades: 'Oportunidades'
+};
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -34,6 +39,11 @@ export function mountEditorial({ api, toast, formatDate }) {
 <label>Dirección corta<input name="slug" pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="90" required placeholder="ejemplo-de-lectura"></label>
 <label>Título<input name="title" minlength="8" maxlength="150" required></label>
 <label>Descripción para catálogo y buscadores<textarea name="description" minlength="30" maxlength="300" required></textarea></label>
+<div id="ouEditorialNewsFields" hidden>
+<label>Autoría real de la noticia<input name="authorName" minlength="4" maxlength="100" placeholder="Nombre de quien redactó la noticia"></label>
+<label>Categoría<select name="category"><option value="">Selecciona una categoría</option>${Object.entries(newsCategories).map(([id, label]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
+<p>Comprueba la autoría con la persona que redactó el artículo antes de aprobarlo.</p>
+</div>
 <div><h5>Secciones</h5><p>Separa los párrafos con una línea en blanco.</p><div id="ouEditorialSections"></div>
 <button type="button" class="ou-admin-btn ou-admin-btn-light" id="ouAddEditorialSection">Agregar sección</button></div>
 <div><h5>Fuentes</h5><div id="ouEditorialSources"></div>
@@ -59,9 +69,17 @@ export function mountEditorial({ api, toast, formatDate }) {
   const sections = slot.querySelector('#ouEditorialSections');
   const sources = slot.querySelector('#ouEditorialSources');
   const preview = slot.querySelector('#ouEditorialPreview');
+  const newsFields = slot.querySelector('#ouEditorialNewsFields');
   let currentPage = 1;
   let lastTotal = 0;
   let busy = false;
+
+  function updateNewsFields() {
+    const isNews = form.elements.area.value === 'actualidad';
+    newsFields.hidden = !isNews;
+    form.elements.authorName.required = isNews;
+    form.elements.category.required = isNews;
+  }
 
   function sectionField(section = {}) {
     const row = element('div', undefined, 'ou-editorial-fieldset');
@@ -91,6 +109,7 @@ export function mountEditorial({ api, toast, formatDate }) {
 
   function resetForm() {
     form.reset();
+    updateNewsFields();
     delete form.dataset.id;
     delete form.dataset.revision;
     sections.replaceChildren();
@@ -107,6 +126,9 @@ export function mountEditorial({ api, toast, formatDate }) {
       ...(form.dataset.id ? { id: form.dataset.id, revision: Number(form.dataset.revision) } : {}),
       area: form.elements.area.value, slug: form.elements.slug.value.trim(),
       title: form.elements.title.value.trim(), description: form.elements.description.value.trim(),
+      ...(form.elements.area.value === 'actualidad' ? {
+        authorName: form.elements.authorName.value.trim(), category: form.elements.category.value
+      } : {}),
       sections: [...sections.children].map(row => ({
         title: row.querySelector('[name="section-title"]').value.trim(),
         paragraphs: paragraphs(row.querySelector('[name="section-text"]').value)
@@ -124,6 +146,7 @@ export function mountEditorial({ api, toast, formatDate }) {
     body.append(element('small', `${areas[entry.area] || entry.area} · ${statuses[entry.status] || 'Vista previa'}`));
     body.append(element('h3', entry.title));
     body.append(element('p', entry.description));
+    if (entry.area === 'actualidad') body.append(element('p', `${newsCategories[entry.category] || 'Sin categoría'} · Autoría: ${entry.authorName || entry.author_name || 'Sin autoría'}`));
     for (const section of entry.sections || []) {
       body.append(element('h4', section.title));
       for (const paragraph of section.paragraphs || []) body.append(element('p', paragraph));
@@ -150,9 +173,12 @@ export function mountEditorial({ api, toast, formatDate }) {
     form.dataset.id = entry.id;
     form.dataset.revision = entry.revision;
     form.elements.area.value = entry.area;
+    updateNewsFields();
     form.elements.slug.value = entry.slug;
     form.elements.title.value = entry.title;
     form.elements.description.value = entry.description;
+    form.elements.authorName.value = entry.author_name || '';
+    form.elements.category.value = entry.category || '';
     sections.replaceChildren();
     sources.replaceChildren();
     entry.sections.forEach(sectionField);
@@ -228,6 +254,7 @@ export function mountEditorial({ api, toast, formatDate }) {
         const card = element('article', undefined, 'ou-admin-item');
         card.append(element('span', `${areas[entry.area]} · ${statuses[entry.status]} · Revisión ${entry.revision}`, 'ou-admin-tag'));
         card.append(element('h5', entry.title));
+        if (entry.area === 'actualidad') card.append(element('small', `${newsCategories[entry.category] || 'Sin categoría'} · ${entry.author_name || 'Sin autoría'}`, 'ou-admin-muted'));
         card.append(element('p', entry.description, 'ou-admin-item-copy'));
         card.append(element('small', `Actualizado ${formatDate(entry.updated_at, true)}${entry.scheduled_at ? ` · Exportable desde ${formatDate(entry.scheduled_at, true)}` : ''}`, 'ou-admin-muted'));
         const actions = element('div', undefined, 'ou-admin-item-actions');
@@ -270,6 +297,7 @@ export function mountEditorial({ api, toast, formatDate }) {
     } catch (error) { formStatus.textContent = error.message || 'No se pudo guardar el borrador.'; }
     finally { submit.disabled = false; }
   });
+  form.elements.area.addEventListener('change', updateNewsFields);
   slot.querySelector('#ouEditorialPreviewButton').addEventListener('click', () => {
     if (form.reportValidity()) showPreview(readForm());
   });

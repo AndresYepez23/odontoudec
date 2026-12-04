@@ -3,14 +3,25 @@
   const count = document.querySelector('#opportunity-count');
   const empty = document.querySelector('#opportunity-empty');
   const reminderStatus = document.querySelector('#opportunity-reminder-status');
+  const saveStatus = document.querySelector('#opportunity-save-status');
+  const storageKey = 'ou-oportunidades-guardadas-v1';
   const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
   const states = Object.fromEntries(Array.from(form.elements.state.options, option => [option.value, option.textContent]));
   const opportunities = Array.from(document.querySelectorAll('[data-opportunity]'), row => ({
     row,
     searchText: normalize(row.textContent),
     stateLabel: row.querySelector('[data-opportunity-state]'),
-    reminder: row.querySelector('[data-opportunity-reminder]')
+    reminder: row.querySelector('[data-opportunity-reminder]'),
+    saveButton: row.querySelector('[data-opportunity-save]')
   }));
+  const knownIds = new Set(opportunities.map(({ row }) => row.dataset.id));
+  const saved = new Set();
+  try {
+    const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+    if (Array.isArray(stored)) stored.filter(id => knownIds.has(id)).forEach(id => saved.add(id));
+  } catch (_) {
+    // La consulta pública continúa si el almacenamiento está bloqueado o dañado.
+  }
 
   function currentState(row, now) {
     if (!row.dataset.opening) return 'canal';
@@ -80,15 +91,18 @@
     const selectedState = values.get('state');
     const now = Date.now();
     let matches = 0;
-    for (const { row, searchText, stateLabel, reminder } of opportunities) {
+    for (const { row, searchText, stateLabel, reminder, saveButton } of opportunities) {
       const state = currentState(row, now);
       if (row.dataset.state !== state) {
         stateLabel.textContent = states[state];
         row.dataset.state = state;
       }
       if (reminder) reminder.hidden = state === 'cerrada';
+      const isSaved = saved.has(row.dataset.id);
+      saveButton.setAttribute('aria-pressed', String(isSaved));
+      saveButton.textContent = isSaved ? 'Guardada' : 'Guardar';
       const visible = (!type || type === row.dataset.type) && (!selectedState || selectedState === state) &&
-        query.every(word => searchText.includes(word));
+        query.every(word => searchText.includes(word)) && (!values.has('saved') || isSaved);
       row.hidden = !visible;
       if (visible) matches += 1;
     }
@@ -96,8 +110,23 @@
     empty.hidden = matches !== 0;
   }
 
-  for (const { row, reminder } of opportunities) {
+  for (const { row, reminder, saveButton } of opportunities) {
     reminder?.addEventListener('click', () => downloadReminder(row));
+    saveButton.hidden = false;
+    saveButton.addEventListener('click', () => {
+      const id = row.dataset.id;
+      const removing = saved.delete(id);
+      if (!removing) saved.add(id);
+      saveStatus.hidden = false;
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...saved]));
+        saveStatus.textContent = removing ? 'Oportunidad retirada de tus guardadas.' : 'Oportunidad guardada en este navegador.';
+      } catch (_) {
+        saveStatus.textContent = 'El navegador no permitió conservar el cambio para la próxima visita.';
+      }
+      render();
+      if (row.hidden) form.elements.saved.focus();
+    });
   }
   form.addEventListener('input', render);
   form.addEventListener('reset', () => requestAnimationFrame(render));

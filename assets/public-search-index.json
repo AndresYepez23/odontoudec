@@ -235,6 +235,11 @@
     "description": "Usa colecciones, idiomas y tipos de documento para estudiar un tema desde publicaciones de la región."
   },
   {
+    "path": "/lectura-buscar-voluntariado-naciones-unidas.html",
+    "title": "Cómo buscar voluntariado en Naciones Unidas",
+    "description": "Compara asignaciones en línea y presenciales por requisitos, dedicación, idioma y condiciones."
+  },
+  {
     "path": "/lectura-calendario-academico-2027-1.html",
     "title": "Calendario académico 2027-1 de la Universidad de Cartagena",
     "description": "Localiza tu cronograma en el Acuerdo 81 y organiza matrícula, clases y solicitudes con el calendario de tu programa."
@@ -253,6 +258,11 @@
     "path": "/lectura-comparar-posgrados-unicartagena.html",
     "title": "Cómo comparar programas de posgrado de Unicartagena",
     "description": "Ordena modalidad, plan de estudios, requisitos y costos antes de solicitar información de una cohorte."
+  },
+  {
+    "path": "/lectura-consultar-becas-daad-colombia.html",
+    "title": "Cómo consultar becas DAAD desde Colombia",
+    "description": "Usa el buscador oficial para comparar destino, nivel de estudios, idioma, cobertura y plazos."
   },
   {
     "path": "/lectura-convocatorias-culturales-ipcc.html",
@@ -355,6 +365,11 @@
     "description": "Usa metadatos de obras para encontrar líneas de estudio y verifica cada publicación en su fuente."
   },
   {
+    "path": "/lectura-explorar-programas-fulbright-colombia.html",
+    "title": "Cómo explorar programas Fulbright para colombianos",
+    "description": "Distingue programas, estado de convocatoria y condiciones de postulación antes de preparar documentos."
+  },
+  {
     "path": "/lectura-farmacologia-antibioticos-odontologia.html",
     "title": "Farmacología odontológica: uso responsable de antibióticos",
     "description": "Estudia indicaciones y límites de la evidencia sin convertir una guía académica en una receta."
@@ -453,6 +468,11 @@
     "path": "/lectura-peticion-servicio-distrital-cartagena.html",
     "title": "Cómo radicar y seguir una solicitud ante la Alcaldía de Cartagena",
     "description": "Prepara una petición sobre un servicio distrital, identifica el canal oficial y conserva la constancia de radicación."
+  },
+  {
+    "path": "/lectura-preparar-convocatoria-minciencias.html",
+    "title": "Cómo preparar una convocatoria de Minciencias",
+    "description": "Localiza los términos y verifica quién puede postular antes de construir una propuesta de investigación."
   },
   {
     "path": "/lectura-preparar-una-consulta-dental.html",

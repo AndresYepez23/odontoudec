@@ -39,6 +39,38 @@
   cursor: pointer;
 }
 
+[data-opportunity-save] {
+  min-height: 2.75rem;
+  margin: .4rem 0 0 .4rem;
+  padding: .35rem .7rem;
+  border: 1px solid #54218b;
+  border-radius: .35rem;
+  background: #fff;
+  color: #54218b;
+  font: inherit;
+  cursor: pointer;
+}
+
+[data-opportunity-save][aria-pressed="true"] {
+  color: #32105f;
+  background: #f0e4fb;
+  font-weight: 700;
+}
+
+#opportunity-filters .opportunity-saved-filter {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  flex: 0 1 auto;
+}
+
+#opportunity-filters input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  min-height: auto;
+  accent-color: #54218b;
+}
+
 .opportunity-sr {
   position: absolute;
   width: 1px;

@@ -30,6 +30,11 @@ const areas = {
   biblioteca: [libraryRoute.title, libraryRoute.description],
   actualidad: ['Actualidad universitaria', 'Canales para consultar avisos de la Universidad de Cartagena y novedades que afectan la vida estudiantil.']
 };
+const newsCategories = {
+  universidad: 'Universidad de Cartagena', cartagena: 'Cartagena', educacion: 'Educación',
+  odontologia: 'Odontología', salud: 'Salud', investigacion: 'Investigación',
+  tecnologia: 'Tecnología', movilidad: 'Movilidad', eventos: 'Eventos', oportunidades: 'Oportunidades'
+};
 const areaPath = area => `/${area}.html`;
 const routes = [];
 const generated = new Set();
@@ -62,6 +67,11 @@ for (const file of readdirSync(new URL('content/', root)).filter(file => file.en
     assert(sections.every(section => section.title?.trim() && section.paragraphs?.length && section.paragraphs.every(p => p.trim())),
       `Sección vacía: ${slug}`);
     assert(sources.every(source => source.label?.trim() && new URL(source.url).protocol === 'https:'), `Fuente inválida: ${slug}`);
+    if (area === 'actualidad') {
+      assert(typeof item.authorName === 'string' && item.authorName.trim().length >= 4 && item.authorName.length <= 100,
+        `La noticia necesita autoría real: ${slug}`);
+      assert(Object.hasOwn(newsCategories, item.category), `Categoría de noticia inválida: ${slug}`);
+    }
     const path = `/lectura-${slug}.html`;
     guides.push({ ...item, path });
   }
@@ -107,6 +117,17 @@ for (const [area, [title, description]] of Object.entries(areas)) {
       { head: opportunityHead });
     continue;
   }
+  if (area === 'actualidad') {
+    const published = guides.filter(guide => guide.area === area);
+    const byCategory = Object.entries(newsCategories).map(([key, label]) => {
+      const entries = published.filter(guide => guide.category === key);
+      return entries.length ? `<section><h3>${escape(label)}</h3>${list(entries, 'h4')}</section>` : '';
+    }).join('');
+    add({ path: areaPath(area), title, description }, intro(title, description) +
+      (published.length ? `<h2>Noticias publicadas</h2>${byCategory}` : '<p>Las noticias están en revisión editorial. Consulta los canales oficiales para información reciente.</p>') +
+      '<h2>Canales para verificar avisos</h2>' + list(supplemental.actualidad));
+    continue;
+  }
   const programs = items.filter(item => item.slug?.startsWith('programa-'));
   const topics = items.filter(item => !item.slug?.startsWith('programa-'));
   const titleMarkup = area === 'universidad' ? '<h2>Trámites y servicios</h2>' : '';
@@ -136,7 +157,8 @@ ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}
 <article class="public-reading">
 <p>Actualizado el <time datetime="${reviewedAt}">${new Intl.DateTimeFormat('es-CO', {
   dateStyle: 'long', timeZone: 'UTC'
-}).format(new Date(reviewedAt))}</time>.</p>
+}).format(new Date(reviewedAt))}</time>.</p>${area === 'actualidad' ? `
+<p>${escape(newsCategories[guide.category])} · Autoría: ${escape(guide.authorName)}</p>` : ''}
 ${article}
 <section><h2>Fuentes</h2><ul>${sources.map(source =>
   `<li><a href="${escape(source.url)}">${escape(source.label)}</a></li>`).join('')}</ul></section>

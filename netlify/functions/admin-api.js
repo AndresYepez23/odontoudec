@@ -141,6 +141,10 @@ function semesterValue(value) {
 const EDITORIAL_AREAS = new Set([
   "universidad", "cartagena", "odontologia", "oportunidades", "pacientes", "actualidad", "biblioteca"
 ]);
+const NEWS_CATEGORIES = new Set([
+  "universidad", "cartagena", "educacion", "odontologia", "salud", "investigacion",
+  "tecnologia", "movilidad", "eventos", "oportunidades"
+]);
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 function editorialId(value) {
@@ -161,6 +165,9 @@ function validateEditorial(body) {
   if (!EDITORIAL_AREAS.has(area)) throw new Error("invalid_area");
   const title = requireText(body.title, 8, 150, "title");
   const description = requireText(body.description, 30, 300, "description");
+  const authorName = area === "actualidad" ? requireText(body.authorName, 4, 100, "author_name") : null;
+  const category = area === "actualidad" ? String(body.category || "") : null;
+  if (area === "actualidad" && !NEWS_CATEGORIES.has(category)) throw new Error("invalid_category");
   if (!Array.isArray(body.sections) || body.sections.length < 2 || body.sections.length > 12) {
     throw new Error("invalid_sections");
   }
@@ -186,13 +193,13 @@ function validateEditorial(body) {
     if (url.protocol !== "https:" || url.username || url.password) throw new Error("invalid_sources");
     return { label, url: url.href };
   });
-  return { slug, area, title, description, sections, sources };
+  return { slug, area, title, description, author_name: authorName, category, sections, sources };
 }
 
 async function editorialList(page) {
   const limit = 25;
   const result = await dbRequest("editorial_entries?" + queryString({
-    select: "id,slug,area,title,description,status,revision,scheduled_at,reviewed_at,updated_at",
+    select: "id,slug,area,title,description,author_name,category,status,revision,scheduled_at,reviewed_at,updated_at",
     order: "updated_at.desc", limit, offset: (page - 1) * limit
   }), { prefer: "count=exact" });
   const range = result.headers.get("content-range") || "";
@@ -571,6 +578,7 @@ exports.handler = async function (event) {
         return json(200, { content: [{
           slug: entry.slug, area: entry.area, title: entry.title,
           description: entry.description, sections: entry.sections, sources: entry.sources,
+          ...(entry.area === "actualidad" ? { authorName: entry.author_name, category: entry.category } : {}),
           reviewedAt: entry.reviewed_at.slice(0, 10)
         }] });
       }
@@ -600,7 +608,7 @@ exports.handler = async function (event) {
       "invalid_id", "invalid_report", "invalid_report_target", "invalid_date",
       "invalid_url", "invalid_status", "unknown_action", "invalid_page",
       "invalid_slug", "invalid_area", "invalid_description", "invalid_sections",
-      "invalid_sources", "invalid_revision"
+      "invalid_sources", "invalid_revision", "invalid_author_name", "invalid_category"
     ]);
     if (code === "editorial_not_found") return json(404, { code, message: "La lectura ya no está disponible." });
     if (code === "editorial_conflict") return json(409, { code, message: "La lectura cambió desde que la abriste. Actualiza y revisa los cambios antes de guardar." });

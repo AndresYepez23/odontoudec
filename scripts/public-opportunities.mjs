@@ -6,7 +6,8 @@ const sourcesFile = new URL('../content/oportunidades/convocatorias.json', impor
 
 const types = {
   becas: 'Becas', financiacion: 'Financiación educativa', practicas: 'Prácticas',
-  formacion: 'Formación', investigacion: 'Investigación', cultura: 'Cultura'
+  formacion: 'Formación', investigacion: 'Investigación', cultura: 'Cultura',
+  voluntariado: 'Voluntariado'
 };
 
 const states = {
@@ -84,6 +85,7 @@ ${location ? `<div><dt>Ubicación</dt><dd>${escape(location)}</dd></div>` : ''}
 <p class="opportunity-source"><a href="${escape(source.href)}">Fuente oficial<span class="opportunity-sr"> de ${escape(title)}</span></a>
 <span>Verificada el ${timeElement(verified)}</span></p>
 ${dated ? '<button type="button" data-opportunity-reminder hidden>Descargar recordatorio (.ics)</button>' : ''}
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar ${escape(title)}" hidden>Guardar</button>
 </article>
 </li>`;
   }).join('\n');
@@ -95,9 +97,11 @@ ${dated ? '<button type="button" data-opportunity-reminder hidden>Descargar reco
 <label>Buscar oportunidades<input type="search" name="q" maxlength="120" placeholder="Nombre, organizador o tema"></label>
 ${select('Tipo', 'type', types)}
 ${select('Estado', 'state', states)}
+<label class="opportunity-saved-filter"><input type="checkbox" name="saved"> Guardadas en este navegador</label>
 <button type="reset">Limpiar filtros</button>
 </form>
 <p id="opportunity-count" role="status"></p>
+<p id="opportunity-save-status" role="status" hidden></p>
 <p id="opportunity-reminder-status" role="status" hidden></p>
 <p id="opportunity-empty" hidden>Prueba otra búsqueda o limpia los filtros.</p>
 <noscript><p>Los estados corresponden al día de verificación indicado en cada ficha.</p></noscript>

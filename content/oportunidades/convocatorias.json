@@ -97,5 +97,49 @@
     "location": "Cartagena de Indias",
     "url": "https://convocatorias.ipcc.gov.co/",
     "verified": "2026-12-03"
+  },
+  {
+    "id": "becas-fulbright-colombia",
+    "title": "Programas Fulbright para personas colombianas",
+    "type": "becas",
+    "organizer": "Comisión Fulbright Colombia",
+    "description": "Directorio de programas de intercambio y formación. Cada ficha indica si su convocatoria está abierta o cerrada.",
+    "requirements": "Revisa nacionalidad, nivel de estudios, experiencia, idioma y documentos en los términos del programa específico.",
+    "location": "Colombia y Estados Unidos, según programa",
+    "url": "https://fulbright.edu.co/programas/para-colombianos/",
+    "verified": "2026-12-04"
+  },
+  {
+    "id": "convocatorias-minciencias",
+    "title": "Convocatorias de Minciencias",
+    "type": "investigacion",
+    "organizer": "Ministerio de Ciencia, Tecnología e Innovación de Colombia",
+    "description": "Listado oficial de convocatorias de ciencia, tecnología e innovación con objetivos y documentos propios.",
+    "requirements": "Comprueba si postula una persona, grupo o entidad y revisa los términos, cronograma y anexos vigentes de cada llamado.",
+    "location": "Colombia",
+    "url": "https://minciencias.gov.co/convocatorias/TODAS",
+    "verified": "2026-12-04"
+  },
+  {
+    "id": "voluntariado-onu",
+    "title": "Oportunidades de Voluntarios de Naciones Unidas",
+    "type": "voluntariado",
+    "organizer": "Programa de Voluntarios de las Naciones Unidas",
+    "description": "Plataforma para explorar asignaciones de voluntariado presenciales y en línea, según el perfil y la disponibilidad.",
+    "requirements": "Consulta idioma, experiencia, dedicación, país y condiciones de cada asignación antes de crear o usar tu perfil.",
+    "mode": "En línea o presencial, según asignación",
+    "url": "https://app.unv.org/",
+    "verified": "2026-12-04"
+  },
+  {
+    "id": "becas-daad-colombia",
+    "title": "Buscador de becas DAAD Colombia",
+    "type": "becas",
+    "organizer": "Servicio Alemán de Intercambio Académico (DAAD)",
+    "description": "Buscador de programas de apoyo a estudios e investigación. La elegibilidad y las fechas se consultan en cada ficha.",
+    "requirements": "Filtra por perfil y propósito; verifica nivel académico, idioma, país, documentos y cierre en la convocatoria original.",
+    "location": "Alemania u otros destinos, según programa",
+    "url": "https://www.daad.co/es/becas/buscador-de-becas/",
+    "verified": "2026-12-04"
   }
 ]

@@ -5,6 +5,8 @@ create table if not exists public.editorial_entries (
   area text not null check (area in ('universidad', 'cartagena', 'odontologia', 'oportunidades', 'pacientes', 'actualidad', 'biblioteca')),
   title text not null check (char_length(title) between 8 and 150),
   description text not null check (char_length(description) between 30 and 300),
+  author_name text,
+  category text,
   sections jsonb not null check (jsonb_typeof(sections) = 'array' and jsonb_array_length(sections) between 2 and 12),
   sources jsonb not null check (jsonb_typeof(sources) = 'array' and jsonb_array_length(sources) between 1 and 12),
   status text not null default 'draft' check (status in ('draft', 'review', 'approved', 'archived')),
@@ -18,6 +20,13 @@ create table if not exists public.editorial_entries (
   updated_at timestamptz not null default now(),
   constraint editorial_approved_has_review check (
     status <> 'approved' or (reviewed_by is not null and reviewed_at is not null)
+  ),
+  constraint editorial_news_metadata check (
+    area <> 'actualidad' or (
+      char_length(trim(coalesce(author_name, ''))) between 4 and 100
+      and category is not null
+      and category in ('universidad', 'cartagena', 'educacion', 'odontologia', 'salud', 'investigacion', 'tecnologia', 'movilidad', 'eventos', 'oportunidades')
+    )
   )
 );
 
