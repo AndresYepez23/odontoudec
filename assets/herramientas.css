@@ -111,3 +111,7 @@
 .tools-flash-position { color: #564761; font-size: .9rem; font-weight: 700; }
 .tools-records .tools-task > :first-child { min-width: 0; overflow-wrap: anywhere; }
 .tools-records .tools-task > button { flex-shrink: 0; }
+.tools-inventory-row { align-items: flex-start; }
+.tools-inventory-details { display: grid; gap: .25rem; min-width: 0; overflow-wrap: anywhere; }
+.tools-inventory-details .tools-field { max-width: 11rem; }
+.tools-inventory-check { display: flex; gap: .4rem; align-items: center; }

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#32105f">
+<title>Creador de cuestionarios | OdontoUdeC</title>
+<meta name="description" content="Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado.">
+<link rel="canonical" href="https://odontoudec.online/herramientas/cuestionarios.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OdontoUdeC">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Creador de cuestionarios">
+<meta property="og:description" content="Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado.">
+<meta property="og:url" content="https://odontoudec.online/herramientas/cuestionarios.html">
+<meta property="og:image" content="https://odontoudec.online/assets/download-removebg-preview%20(2).png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/pwa-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/public-site.css">
+<link rel="stylesheet" href="/assets/herramientas.css"><script type="module" src="/assets/herramientas-cuestionarios.mjs"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://odontoudec.online/"},{"@type":"ListItem","position":2,"name":"Herramientas estudiantiles","item":"https://odontoudec.online/herramientas.html"},{"@type":"ListItem","position":3,"name":"Creador de cuestionarios","item":"https://odontoudec.online/herramientas/cuestionarios.html"}]}</script>
+</head>
+<body class="public-site">
+<a class="public-skip" href="#contenido">Saltar al contenido</a>
+<header class="public-header">
+  <div class="public-wrap public-header-row">
+    <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec.webp" width="42" height="42" alt="">OdontoUdeC</a>
+    <a class="public-search-link" href="/buscar.html">Buscar</a>
+    <nav class="public-nav" aria-label="Navegación principal"><a href="/">Inicio</a>
+<a href="/academia.html" aria-current="page">Academia</a>
+<a href="/universidad.html">Universidad</a>
+<a href="/cartagena.html">Cartagena</a>
+<a href="/actualidad.html">Actualidad</a>
+<a href="/#comunidad">Comunidad</a>
+<a href="/oportunidades.html">Oportunidades</a>
+<a href="/mi-espacio.html">Mi espacio</a></nav>
+  </div>
+</header>
+<main id="contenido" class="public-wrap ">
+<nav class="public-crumbs" aria-label="Ruta de navegación">
+  <ol><li><a href="/">Inicio</a></li><li><a href="/herramientas.html">Herramientas estudiantiles</a></li><li aria-current="page">Creador de cuestionarios</li></ol>
+</nav>
+<div>
+<header class="tools-intro"><h1>Creador de cuestionarios</h1><p>Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado.</p></header>
+<div class="tools-layout">
+<section class="tools-panel" aria-labelledby="tool-heading">
+<h2 id="tool-heading">Crea tus preguntas</h2>
+<noscript><p>Activa JavaScript para usar esta herramienta.</p></noscript>
+<form class="tools-form" data-tool="cuestionarios" method="post"><fieldset class="tools-flash-fields" disabled>
+<label class="tools-field">Pregunta<textarea name="question" maxlength="300" rows="2" required></textarea></label>
+<label class="tools-field">Opción A<input name="option-a" maxlength="180" required></label>
+<label class="tools-field">Opción B<input name="option-b" maxlength="180" required></label>
+<label class="tools-field">Opción C<input name="option-c" maxlength="180" required></label>
+<label class="tools-field">Opción D<input name="option-d" maxlength="180" required></label>
+<label class="tools-field">Respuesta correcta<select name="correct"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label>
+<button class="tools-button" type="submit">Guardar pregunta</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<p data-quiz-count></p>
+<ul class="tools-tasks" data-quiz-list aria-label="Preguntas guardadas"></ul>
+<button class="tools-button" type="button" data-quiz-start>Iniciar cuestionario</button>
+<section data-quiz-session hidden aria-live="polite">
+<h3>Responde el cuestionario</h3>
+<p data-quiz-position></p>
+<p data-quiz-question></p>
+<fieldset data-quiz-options><legend>Elige una respuesta</legend></fieldset>
+<button class="tools-button" type="button" data-quiz-answer>Comprobar respuesta</button>
+<button class="tools-button secondary" type="button" data-quiz-next hidden>Siguiente pregunta</button>
+<p data-quiz-feedback role="status"></p>
+</section></form>
+</section>
+<aside aria-label="Ayuda de la herramienta">
+<h2>Cómo funciona</h2><p>Escribe una pregunta con cuatro respuestas posibles y señala la correcta. Repite para construir tu banco. Al iniciar, se presentan las preguntas una por una y se muestra el resultado al terminar. El banco se guarda en este navegador.</p>
+<h2>Ejemplo</h2><p>Pregunta: ¿Cuántas superficies presenta la corona de un incisivo? Escribe cuatro opciones y selecciona la correcta según tu material de clase.</p>
+<h2>Herramientas relacionadas</h2>
+<ul><li><a href="/herramientas/presupuesto.html">Calculadora de presupuesto estudiantil</a></li><li><a href="/herramientas/dias-academicos.html">Contador de días académicos</a></li><li><a href="/herramientas/horario.html">Generador de horario semanal</a></li></ul>
+<p><a href="/herramientas.html">Ver todas las herramientas</a></p>
+</aside>
+</div></div>
+</main>
+<footer class="public-footer">
+<div class="public-wrap">
+  <p>OdontoUdeC · Comunidad estudiantil independiente de la Universidad de Cartagena</p>
+  <nav aria-label="Enlaces del sitio">
+    <a href="/sobre-odontoudec.html">Sobre OdontoUdeC</a>
+    <a href="/politica-editorial.html">Política editorial y contacto</a>
+    <a href="/privacidad.html">Privacidad</a>
+    <a href="/terminos.html">Términos</a>
+  </nav>
+</div>
+</footer>
+</body>
+</html>

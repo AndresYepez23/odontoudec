@@ -203,6 +203,96 @@ const tools = [
     })
   },
   {
+    slug: 'cuestionarios',
+    title: 'Creador de cuestionarios',
+    category: 'Organización personal',
+    heading: 'Crea tus preguntas',
+    module: 'herramientas-cuestionarios.mjs',
+    description: 'Crea preguntas con cuatro opciones, responde el cuestionario y revisa tu resultado.',
+    explanation: 'Escribe una pregunta con cuatro respuestas posibles y señala la correcta. Repite para construir tu banco. Al iniciar, se presentan las preguntas una por una y se muestra el resultado al terminar. El banco se guarda en este navegador.',
+    example: 'Pregunta: ¿Cuántas superficies presenta la corona de un incisivo? Escribe cuatro opciones y selecciona la correcta según tu material de clase.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+<label class="tools-field">Pregunta<textarea name="question" maxlength="300" rows="2" required></textarea></label>
+<label class="tools-field">Opción A<input name="option-a" maxlength="180" required></label>
+<label class="tools-field">Opción B<input name="option-b" maxlength="180" required></label>
+<label class="tools-field">Opción C<input name="option-c" maxlength="180" required></label>
+<label class="tools-field">Opción D<input name="option-d" maxlength="180" required></label>
+<label class="tools-field">Respuesta correcta<select name="correct"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label>
+<button class="tools-button" type="submit">Guardar pregunta</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div>
+<p data-quiz-count></p>
+<ul class="tools-tasks" data-quiz-list aria-label="Preguntas guardadas"></ul>
+<button class="tools-button" type="button" data-quiz-start>Iniciar cuestionario</button>
+<section data-quiz-session hidden aria-live="polite">
+<h3>Responde el cuestionario</h3>
+<p data-quiz-position></p>
+<p data-quiz-question></p>
+<fieldset data-quiz-options><legend>Elige una respuesta</legend></fieldset>
+<button class="tools-button" type="button" data-quiz-answer>Comprobar respuesta</button>
+<button class="tools-button secondary" type="button" data-quiz-next hidden>Siguiente pregunta</button>
+<p data-quiz-feedback role="status"></p>
+</section>`
+  },
+  {
+    slug: 'lista-materiales',
+    title: 'Lista de materiales por asignatura',
+    category: 'Organización personal',
+    heading: 'Organiza tus materiales',
+    module: 'herramientas-inventarios.mjs',
+    description: 'Apunta los materiales que necesitas en cada asignatura y registra cuántos tienes.',
+    explanation: 'Indica la asignatura, el material y la cantidad necesaria. Cambia la cantidad disponible cuando revises tus insumos. El filtro muestra una asignatura o todas. Esta lista personal se guarda en tu navegador.',
+    example: 'Para una asignatura puedes anotar dos cuadernos y marcar uno disponible. El resumen mostrará uno pendiente.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+${text('subject', 'Asignatura', true, 90)}
+${text('item', 'Material', true, 120)}
+${numeric('required', 'Cantidad necesaria', { min: 1, max: 10000, step: '1' })}
+${numeric('available', 'Cantidad disponible', { max: 10000, step: '1', value: 0 })}
+<button class="tools-button" type="submit">Agregar material</button>
+<label class="tools-field">Ver asignatura<select name="filter"><option value="">Todas las asignaturas</option></select></label>
+</fieldset>
+<div class="tools-result" data-result role="status"></div><p data-material-summary></p>
+<p data-material-empty>No hay materiales para mostrar.</p><ul class="tools-tasks tools-records" data-material-list></ul>`
+  },
+  {
+    slug: 'organizador-instrumental',
+    title: 'Organizador de instrumental',
+    category: 'Organización personal',
+    heading: 'Organiza tu inventario',
+    module: 'herramientas-inventarios.mjs',
+    description: 'Crea un inventario personal de instrumental por estuche y ubicación.',
+    explanation: 'Anota la cantidad de cada instrumento, el estuche y dónde lo guardas. Marca los artículos que tienes localizados. El inventario se guarda en este navegador. Para cualquier uso clínico comprueba aparte el estado, la limpieza y las indicaciones de tu supervisor.',
+    example: 'Registra un espejo en el estuche de exploración y anota en qué compartimiento lo guardas.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+${text('item', 'Instrumento', true, 100)}
+${text('kit', 'Estuche o grupo', true, 80)}
+${text('location', 'Ubicación de guardado', true, 100)}
+${numeric('quantity', 'Unidades', { min: 1, max: 10000, step: '1' })}
+<button class="tools-button" type="submit">Agregar al inventario</button>
+<label class="tools-field">Ver estuche<select name="filter"><option value="">Todos los estuches</option></select></label>
+</fieldset>
+<div class="tools-result" data-result role="status"></div><p data-instrument-summary></p>
+<p data-instrument-empty>No hay instrumentos para mostrar.</p><ul class="tools-tasks tools-records" data-instrument-list></ul>`
+  },
+  {
+    slug: 'requisitos-clinicos',
+    title: 'Control personal de requisitos clínicos',
+    category: 'Organización personal',
+    heading: 'Registra tus metas',
+    module: 'herramientas-inventarios.mjs',
+    description: 'Configura objetivos de actividades clínicas y registra tu avance personal sin datos de pacientes.',
+    explanation: 'Define una actividad, su meta y lo que llevas completado. Puedes actualizar el avance para ver el restante. Usa solamente nombres de actividades generales. Confirma requisitos oficiales y validaciones con tu docente o coordinación.',
+    example: 'Si tu docente indica una meta de 5 ejercicios y llevas 2 registrados, quedarán 3 por completar.',
+    fields: `<fieldset class="tools-flash-fields" disabled>
+${text('activity', 'Actividad general', true, 120)}
+${numeric('target', 'Meta', { min: 1, max: 10000, step: '1' })}
+${numeric('completed', 'Completadas', { max: 10000, step: '1', value: 0 })}
+<button class="tools-button" type="submit">Agregar objetivo</button>
+</fieldset>
+<div class="tools-result" data-result role="status"></div><p data-requirement-summary></p>
+<p data-requirement-empty>No hay objetivos registrados.</p><ul class="tools-tasks tools-records" data-requirement-list></ul>`
+  },
+  {
     slug: 'tarjetas',
     title: 'Tarjetas de estudio',
     category: 'Organización personal',
