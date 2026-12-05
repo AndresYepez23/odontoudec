@@ -385,6 +385,11 @@
     "description": "Aprende a leer perfiles de salud oral y a distinguir prevalencia, factores de riesgo y cobertura de servicios."
   },
   {
+    "path": "/lectura-esterilizacion-odontologica-monitoreo-conceptos.html",
+    "title": "Esterilización dental: etapas y monitoreo para estudiar",
+    "description": "Ordena clasificación de instrumental, reprocesamiento y controles sin sustituir el protocolo de la clínica."
+  },
+  {
     "path": "/lectura-evaluar-revista-antes-de-enviar-articulo.html",
     "title": "Cómo evaluar una revista antes de enviar un artículo",
     "description": "Revisa alcance, arbitraje, costos y políticas editoriales con una lista verificable."
@@ -430,6 +435,16 @@
     "description": "Estudia indicaciones y límites de la evidencia sin convertir una guía académica en una receta."
   },
   {
+    "path": "/lectura-fluor-remineralizacion-esmalte-estudio.html",
+    "title": "Flúor y remineralización del esmalte: mapa para estudiar",
+    "description": "Relaciona desmineralización, saliva y exposición al flúor sin convertir una explicación de mecanismo en una indicación individual."
+  },
+  {
+    "path": "/lectura-guia-cancer-oral-ada-lectura-critica.html",
+    "title": "Cómo leer la guía ADA 2026 sobre detección de cáncer oral",
+    "description": "Distingue examen clínico, pruebas complementarias y fuerza de la evidencia en una guía odontológica reciente."
+  },
+  {
     "path": "/lectura-histologia-esmalte-dentina-cemento.html",
     "title": "Histología del diente: esmalte, dentina y cemento",
     "description": "Compara el origen, la ubicación y la función de tres tejidos dentales para estudiar histología sin memorizar listas aisladas."
@@ -463,6 +478,11 @@
     "path": "/lectura-limpieza-dental-profesional-que-preguntar.html",
     "title": "Limpieza dental profesional: qué preguntar en la consulta",
     "description": "Distingue la limpieza habitual del tratamiento de las encías y prepara preguntas sobre el cuidado posterior."
+  },
+  {
+    "path": "/lectura-lineas-agua-unidad-dental-biofilm.html",
+    "title": "Líneas de agua de la unidad dental: por qué importan",
+    "description": "Estudia cómo el diseño y la operación de las líneas favorecen el biofilm y qué debe verificar un programa de control."
   },
   {
     "path": "/lectura-lluvia-cartagena-camino-universidad.html",
@@ -663,6 +683,11 @@
     "path": "/lectura-protesis-removible-preguntas-consulta.html",
     "title": "Prótesis removible: cómo preparar tus preguntas",
     "description": "Organiza una conversación sobre adaptación, limpieza, controles y expectativas de una prótesis dental removible."
+  },
+  {
+    "path": "/lectura-radiografia-dental-calidad-imagen-estudio.html",
+    "title": "Radiografía dental: calidad de imagen y contexto clínico",
+    "description": "Aprende a revisar identificación, motivo y limitaciones de una imagen antes de interpretarla con supervisión."
   },
   {
     "path": "/lectura-radiografias-dentales-preguntas-pacientes.html",
