@@ -150,6 +150,11 @@ for (const guide of guides) {
     `Lecturas relacionadas repetidas o excesivas: ${guide.slug}`);
   const article = sections.map(section => `<section><h2>${escape(section.title)}</h2>
 ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}</section>`).join('\n');
+  const contextNotice = area === 'pacientes'
+    ? '<aside class="public-context" aria-label="Alcance de esta guía">Información educativa general. No sustituye una valoración odontológica individual ni confirma disponibilidad de atención. Ante síntomas urgentes, utiliza los servicios de salud de tu localidad.</aside>\n'
+    : area === 'odontologia'
+      ? '<aside class="public-context" aria-label="Alcance de esta guía">Material de estudio. No es un protocolo clínico ni acredita competencia para atender pacientes; sigue la supervisión y las normas de tu institución.</aside>\n'
+      : '';
   const share = new URL('https://wa.me/');
   share.searchParams.set('text', `${title} ${new URL(path, origin).href}`);
   add({ path, title, description, reviewedAt },
@@ -159,7 +164,7 @@ ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}
   dateStyle: 'long', timeZone: 'UTC'
 }).format(new Date(reviewedAt))}</time>.</p>${area === 'actualidad' ? `
 <p>${escape(newsCategories[guide.category])} · Autoría: ${escape(guide.authorName)}</p>` : ''}
-${article}
+${contextNotice}${article}
 <section><h2>Fuentes</h2><ul>${sources.map(source =>
   `<li><a href="${escape(source.url)}">${escape(source.label)}</a></li>`).join('')}</ul></section>
 ${related.length ? `<section><h2>Lecturas relacionadas</h2><ul>${related.map(item =>

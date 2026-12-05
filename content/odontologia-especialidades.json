@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "instrumental-odontologico-clasificar-riesgo",
+    "area": "odontologia",
+    "title": "Instrumental odontológico: clasificarlo por función y riesgo",
+    "description": "Organiza una ficha de estudio que distinga uso, contacto con tejidos y reprocesamiento institucional.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Identifica la función antes del nombre", "paragraphs": [
+        "Al estudiar una bandeja, agrupa las piezas según lo que permiten observar, sujetar, cortar, medir o manipular. Para cada instrumento registra nombre, descripción visual, especialidad en que aparece y material de fabricación si está documentado. Un mismo aspecto puede recordar a varios instrumentos; verifica el catálogo o la explicación del docente antes de asignar un nombre a una fotografía sin escala.",
+        "Separa el aprendizaje de identificación del permiso de uso clínico. Reconocer una pieza en una imagen no demuestra competencia para emplearla con pacientes. En las prácticas se siguen la supervisión, el inventario y las instrucciones del servicio. Si un instrumento llega dañado o sin trazabilidad, consulta al responsable de la clínica en vez de incorporarlo a una bandeja por parecido con otro." ]},
+      {"title": "Relaciona contacto y riesgo", "paragraphs": [
+        "Los CDC clasifican artículos de atención dental en críticos, semicríticos y no críticos según el uso previsto y el riesgo de infección. Los críticos penetran tejidos blandos o hueso; los semicríticos contactan mucosas; los no críticos tienen un contacto menor. Esta clasificación ayuda a comprender por qué el reprocesamiento cambia entre categorías, pero el procedimiento concreto depende del fabricante, el material y el protocolo institucional.",
+        "En tu ficha añade una columna para la categoría y otra para la razón de esa decisión. No clasifiques una pieza solo por su nombre comercial: pregunta dónde se usa y qué tejidos toca. Tampoco conviertas una guía de estudio en instrucciones de esterilización. La limpieza, preparación, esterilización, verificación y almacenamiento requieren equipos, formación y controles documentados." ]},
+      {"title": "Construye un inventario útil", "paragraphs": [
+        "Para repasar, fotografía únicamente instrumentos autorizados por la clínica y evita captar pacientes o documentos. Etiqueta cada foto con fecha, asignatura y fuente de identificación. Compara una bandeja real con tu lista y marca qué piezas no reconociste. Revisa luego el manual de la institución para corregir. El objetivo es detectar vacíos de aprendizaje y prevenir confusiones, no establecer un protocolo clínico paralelo." ]}
+    ],
+    "sources": [
+      {"label": "CDC · Esterilización y desinfección odontológica", "url": "https://www.cdc.gov/dental-infection-control/hcp/summary/sterilization-disinfection.html"},
+      {"label": "CDC · Preguntas de reprocesamiento dental", "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/dental-sterilization.html"}
+    ],
+    "related": ["bioseguridad-atencion-odontologica", "materiales-restauradores-comparacion"]
+  },
+  {
+    "slug": "implantologia-conceptos-para-estudiar",
+    "area": "odontologia",
+    "title": "Implantología: conceptos para organizar el estudio",
+    "description": "Distingue implante, restauración, integración ósea y seguimiento sin convertir un esquema en plan terapéutico.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Separa los componentes", "paragraphs": [
+        "En un esquema básico distingue el implante colocado en el hueso, los elementos de conexión y la restauración que busca recuperar función. Dibuja cada parte con una etiqueta distinta y explica qué estructura reemplaza. Evita llamar «implante» a toda la prótesis: los componentes pueden tener indicaciones, materiales y momentos de instalación diferentes. Usa una fuente de anatomía para ubicar dientes vecinos, encía y hueso alrededor del espacio.",
+        "La osteointegración describe una relación entre el implante y el hueso. Estudiarla no equivale a prometer que ocurrirá en todos los casos ni en un plazo fijo. La literatura aborda diseño, superficies, calidad del soporte y múltiples factores del paciente. Anota las variables que encuentres y separa mecanismos biológicos de afirmaciones comerciales sobre marcas o técnicas." ]},
+      {"title": "Organiza las preguntas clínicas sin responderlas", "paragraphs": [
+        "Para comprender una decisión profesional, pregunta qué información se evalúa antes de proponer un implante: historia de salud, examen, espacio disponible, tejidos de soporte, alternativas y preferencias. No deduzcas viabilidad a partir de una fotografía de la sonrisa o una radiografía aislada. El plan requiere valoración individual y consentimiento informado.",
+        "Compara la restauración implantosoportada con otras opciones de rehabilitación según los objetivos del caso de estudio. Anota ventajas, limitaciones, necesidad de mantenimiento y cuestiones aún no resueltas, siempre vinculadas a fuentes. Una tabla académica no sustituye la discusión entre especialidades ni justifica recomendar un procedimiento a una persona que consulta en línea." ]},
+      {"title": "Incluye seguimiento en el mapa", "paragraphs": [
+        "Añade a tu esquema el control de tejidos, higiene y revisión de la restauración después de la colocación. Pregunta al docente qué datos se usan para evaluar salud periimplantaria y qué se debe documentar en un caso. Si lees un estudio de supervivencia, distingue esa medida de ausencia de complicaciones y observa el tiempo de seguimiento. Esta guía es para estudiar términos, no para indicar implantes." ]}
+    ],
+    "sources": [
+      {"label": "NCBI Bookshelf · Dental Implants", "url": "https://www.ncbi.nlm.nih.gov/books/NBK470448/"},
+      {"label": "NLM MeSH · Osseointegration", "url": "https://www.ncbi.nlm.nih.gov/mesh/68016348"}
+    ],
+    "related": ["periodoncia-tejidos-soporte", "odontologia-digital-escaneo-intraoral"]
+  },
+  {
+    "slug": "oclusion-contactos-movimientos-mandibulares",
+    "area": "odontologia",
+    "title": "Oclusión: distinguir contactos dentales y movimientos mandibulares",
+    "description": "Usa diagramas y observaciones controladas para separar posición, movimiento y anatomía oclusal.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Dibuja dos arcos y sus superficies", "paragraphs": [
+        "La oclusión estudia las relaciones entre dientes superiores e inferiores, junto con los movimientos mandibulares que cambian esas relaciones. Empieza por dibujar superficies oclusales y bordes incisales, y marca qué piezas se aproximan en una posición representada. Una imagen fija muestra un instante: no permite deducir por sí sola cómo ocurre el desplazamiento desde otra posición.",
+        "Anota la referencia de orientación usada por tu material docente. Términos como vestibular, lingual, mesial y distal ayudan a describir dónde está un contacto. Si cambias de vista, conserva las etiquetas de lado derecho e izquierdo para evitar invertir el esquema. Usa modelos docentes o ilustraciones autorizadas, no registros de pacientes sin permiso." ]},
+      {"title": "Separa posición y recorrido", "paragraphs": [
+        "En una segunda lámina representa apertura, cierre y movimientos laterales mediante flechas. Relaciona músculos masticatorios y articulación temporomandibular con el movimiento sin atribuir una función a un solo diente. El capítulo de NCBI Bookshelf sobre contactos oclusales y movimientos mandibulares puede servir para comprobar vocabulario anatómico y funcional. Contrasta las definiciones con las usadas en tu asignatura.",
+        "No etiquetes un contacto como patológico por verlo en un esquema o una fotografía. La evaluación clínica requiere historia, examen y contexto funcional. Diferencia lo que observaste, lo que mediste y la hipótesis que intentas probar. Esta separación hace más clara una presentación de caso y evita convertir conceptos académicos en diagnósticos apresurados." ]},
+      {"title": "Comprueba tu comprensión", "paragraphs": [
+        "Describe a otra persona un contacto dental sin señalarlo con el dedo: nombra arco, diente, superficie y posición. Después explica qué cambiaría al mover la mandíbula hacia un lado, sin asumir que todos los pacientes siguen el mismo patrón. Si el dibujo no permite contestar, identifica qué dato falta. Revisa después los términos de la fuente y corrige las flechas o etiquetas. El objetivo es razonamiento anatómico, no ajuste oclusal clínico." ]}
+    ],
+    "sources": [
+      {"label": "NCBI Bookshelf · Contactos oclusales y movimientos mandibulares", "url": "https://www.ncbi.nlm.nih.gov/books/NBK570625/"},
+      {"label": "NLM MeSH · Dental Occlusion", "url": "https://www.ncbi.nlm.nih.gov/mesh/68003766"}
+    ],
+    "related": ["articulacion-temporomandibular-esquema-estudio", "musculos-masticacion-mapa-funcional"]
+  }
+]

@@ -245,6 +245,11 @@
     "description": "Localiza tu cronograma en el Acuerdo 81 y organiza matrícula, clases y solicitudes con el calendario de tu programa."
   },
   {
+    "path": "/lectura-cambios-boca-cuando-consultar.html",
+    "title": "Cambios en la boca: cómo describirlos y cuándo consultar",
+    "description": "Organiza información sobre una lesión o molestia oral para buscar valoración sin autodiagnosticarte."
+  },
+  {
     "path": "/lectura-carne-estudiantil.html",
     "title": "Consulta y solicitud del carné estudiantil en Unicartagena",
     "description": "Ubica el módulo institucional de carné, comprueba tus datos académicos y documenta una inconsistencia del portal."
@@ -258,6 +263,11 @@
     "path": "/lectura-comparar-posgrados-unicartagena.html",
     "title": "Cómo comparar programas de posgrado de Unicartagena",
     "description": "Ordena modalidad, plan de estudios, requisitos y costos antes de solicitar información de una cohorte."
+  },
+  {
+    "path": "/lectura-comprobar-correcciones-retractaciones-articulo.html",
+    "title": "Cómo comprobar correcciones y retractaciones de un artículo",
+    "description": "Verifica el estado editorial de una publicación antes de citarla en trabajos o materiales de salud."
   },
   {
     "path": "/lectura-consultar-becas-daad-colombia.html",
@@ -293,6 +303,16 @@
     "path": "/lectura-desvios-transcaribe-clases-cartagena.html",
     "title": "Qué hacer si una ruta de TransCaribe cambia antes de clases",
     "description": "Comprueba desvíos y paraderos afectados antes de elegir otro trayecto hacia la universidad."
+  },
+  {
+    "path": "/lectura-diabetes-y-consulta-odontologica-preguntas.html",
+    "title": "Diabetes y consulta odontológica: información que conviene compartir",
+    "description": "Prepara una conversación sobre encías, medicamentos, cuidado diario y coordinación con tu equipo de salud."
+  },
+  {
+    "path": "/lectura-distinguir-preprint-articulo-revisado.html",
+    "title": "Cómo distinguir un preprint de un artículo revisado",
+    "description": "Comprueba versión, revisión por pares y publicación posterior antes de citar un hallazgo de salud."
   },
   {
     "path": "/lectura-elegir-habitacion-cartagena-estudiantes.html",
@@ -350,6 +370,11 @@
     "description": "Revisa alcance, arbitraje, costos y políticas editoriales con una lista verificable."
   },
   {
+    "path": "/lectura-evaluar-riesgo-sesgo-ensayo.html",
+    "title": "Riesgo de sesgo en un ensayo: preguntas para empezar",
+    "description": "Examina asignación, desviaciones, datos faltantes y medición de un resultado sin usar una lista de calidad mecánica."
+  },
+  {
     "path": "/lectura-exodoncia-evaluacion-y-seguimiento.html",
     "title": "Extracción dental: valoración y seguimiento informado",
     "description": "Qué contar en la consulta y qué confirmar cuando un profesional considera la extracción de un diente."
@@ -380,9 +405,29 @@
     "description": "Compara el origen, la ubicación y la función de tres tejidos dentales para estudiar histología sin memorizar listas aisladas."
   },
   {
+    "path": "/lectura-implantologia-conceptos-para-estudiar.html",
+    "title": "Implantología: conceptos para organizar el estudio",
+    "description": "Distingue implante, restauración, integración ósea y seguimiento sin convertir un esquema en plan terapéutico."
+  },
+  {
+    "path": "/lectura-instrumental-odontologico-clasificar-riesgo.html",
+    "title": "Instrumental odontológico: clasificarlo por función y riesgo",
+    "description": "Organiza una ficha de estudio que distinga uso, contacto con tejidos y reprocesamiento institucional."
+  },
+  {
+    "path": "/lectura-interpretar-certeza-evidencia-grade.html",
+    "title": "Cómo interpretar la certeza de la evidencia con GRADE",
+    "description": "Lee una tabla de hallazgos y separa certeza de magnitud del efecto y de recomendaciones."
+  },
+  {
     "path": "/lectura-leer-criticamente-un-articulo.html",
     "title": "Cómo leer críticamente un artículo científico",
     "description": "Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones."
+  },
+  {
+    "path": "/lectura-leer-registro-ensayo-clinico.html",
+    "title": "Cómo leer el registro de un ensayo clínico",
+    "description": "Ubica objetivo, estado, criterios, resultados y fechas en ClinicalTrials.gov sin confundir registro con eficacia."
   },
   {
     "path": "/lectura-limpieza-dental-profesional-que-preguntar.html",
@@ -418,6 +463,11 @@
     "path": "/lectura-musculos-masticacion-mapa-funcional.html",
     "title": "Músculos de la masticación: mapa funcional para estudiar",
     "description": "Compara trayecto y función del temporal, masetero y pterigoideos sin reducirlos a una lista de origen e inserción."
+  },
+  {
+    "path": "/lectura-oclusion-contactos-movimientos-mandibulares.html",
+    "title": "Oclusión: distinguir contactos dentales y movimientos mandibulares",
+    "description": "Usa diagramas y observaciones controladas para separar posición, movimiento y anatomía oclusal."
   },
   {
     "path": "/lectura-odontogenesis-para-estudiar.html",
@@ -600,6 +650,11 @@
     "description": "Estudia cómo la secreción salival participa en la lubricación, la deglución, el gusto y la protección de la boca."
   },
   {
+    "path": "/lectura-salud-oral-personas-mayores-cuidados.html",
+    "title": "Salud oral en personas mayores: preparar cuidados y consultas",
+    "description": "Revisa dificultades de higiene, prótesis, sequedad y apoyo cotidiano sin atribuir todo a la edad."
+  },
+  {
     "path": "/lectura-semilleros-de-investigacion-unicartagena.html",
     "title": "Cómo acercarte a un semillero de investigación en Unicartagena",
     "description": "Encuentra grupos y semilleros desde Adaggio y prepara una consulta para confirmar si reciben estudiantes."
@@ -630,6 +685,11 @@
     "description": "Consulta los datos abiertos y el visor distrital antes de registrar una dirección en un formulario."
   },
   {
+    "path": "/lectura-usar-datos-abiertos-cartagena-proyecto.html",
+    "title": "Cómo usar datos abiertos de Cartagena en un proyecto estudiantil",
+    "description": "Localiza un conjunto distrital, revisa sus metadatos y documenta límites antes de crear un gráfico o informe."
+  },
+  {
     "path": "/lectura-usar-mesh-busqueda-biomedica.html",
     "title": "Cómo usar términos MeSH en una búsqueda biomédica",
     "description": "Relaciona lenguaje cotidiano y vocabulario controlado para ampliar o precisar una búsqueda en PubMed."
@@ -648,6 +708,11 @@
     "path": "/lectura-verificar-doi-metadatos-crossref.html",
     "title": "Cómo verificar un DOI y corregir una referencia con Crossref",
     "description": "Comprueba título, autoría, revista y año antes de incorporar un DOI a tu trabajo académico."
+  },
+  {
+    "path": "/lectura-verificar-recargas-tarjeta-transcaribe.html",
+    "title": "Cómo verificar recargas y saldo de la tarjeta TransCaribe",
+    "description": "Consulta los canales anunciados por el operador y conserva comprobantes antes de un trayecto universitario."
   },
   {
     "path": "/lectura-wifi-publico-cartagena-estudiar.html",

@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "verificar-recargas-tarjeta-transcaribe",
+    "area": "cartagena",
+    "title": "Cómo verificar recargas y saldo de la tarjeta TransCaribe",
+    "description": "Consulta los canales anunciados por el operador y conserva comprobantes antes de un trayecto universitario.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Empieza por los canales del operador", "paragraphs": [
+        "Antes de recargar, abre el sitio oficial de TransCaribe y revisa la información actual del sistema de recaudo. El operador ha informado sobre taquillas, máquinas de autoservicio en estaciones, puntos externos y su portal del usuario. La disponibilidad de un punto o una modalidad puede cambiar, así que confirma el canal y su ubicación antes de desplazarte. Evita seguir un enlace de pago enviado por un tercero que no puedas reconocer en la publicación institucional.",
+        "TransCaribe también ha advertido sobre plataformas de recarga no autorizadas. Compara el dominio del sitio y la información publicada por el operador antes de introducir datos de tarjeta o pago. Si tienes dudas, usa un punto de atención anunciado en el portal. No compartas fotos de la tarjeta, códigos ni capturas con datos bancarios en grupos estudiantiles." ]},
+      {"title": "Comprueba saldo y movimientos", "paragraphs": [
+        "El operador anunció una aplicación y un portal para consultar saldo y movimientos de la tarjeta. Revisa en su sitio cómo acceder a la versión vigente y qué funciones están disponibles en ese momento. Una pantalla antigua o una captura reenviada no garantiza que una recarga reciente ya aparezca; conserva el comprobante y comprueba el saldo antes de salir hacia una clase o práctica.",
+        "Si el valor no se refleja como esperabas, apunta la fecha, el lugar o canal de recarga y la referencia del comprobante. Acude al canal de soporte que TransCaribe publique para ese tipo de incidencia. Evita intentar pagos repetidos mientras no sepas si el primero quedó registrado. Protege el comprobante porque puede mostrar información de transacción." ]},
+      {"title": "Planifica el viaje sin depender de una sola consulta", "paragraphs": [
+        "Mira también la ruta y los avisos de operación antes de viajar. Saldo, frecuencia y desvíos responden a fuentes distintas y pueden actualizarse en momentos diferentes. Si dependes de un transbordo o de una clase nocturna, deja margen para resolver una recarga fallida por un canal oficial. Esta guía explica cómo comprobar información; no promete tarifas, horarios ni puntos de recarga permanentes." ]}
+    ],
+    "sources": [
+      {"label": "TransCaribe · Rutas del sistema", "url": "https://transcaribe.gov.co/index.php/rutas-sitm/"},
+      {"label": "TransCaribe · Aviso sobre recargas no autorizadas", "url": "https://transcaribe.gov.co/index.php/noticia/comunicado-de-transcaribe-sobre-plataformas-no-autorizadas-para-recargas/"},
+      {"label": "TransCaribe · Portal del usuario", "url": "https://transcaribe.gov.co/index.php/noticia/transcaribe-activa-el-portal-del-usuario-para-la-consulta-de-saldos-y-la-gestion-de-los-viajes/"}
+    ],
+    "related": ["transcaribe-para-estudiantes", "presupuesto-de-transporte-estudiantil"]
+  },
+  {
+    "slug": "usar-datos-abiertos-cartagena-proyecto",
+    "area": "cartagena",
+    "title": "Cómo usar datos abiertos de Cartagena en un proyecto estudiantil",
+    "description": "Localiza un conjunto distrital, revisa sus metadatos y documenta límites antes de crear un gráfico o informe.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Formula una pregunta verificable", "paragraphs": [
+        "Empieza con una pregunta que indique lugar, periodo y variable. En el portal distrital busca palabras relacionadas y abre la ficha del conjunto de datos, no solo una vista previa. El catálogo de la Alcaldía permite explorar recursos de distintas dependencias. Comprueba título, entidad responsable, descripción, fecha de actualización y formato de descarga. Que un archivo esté disponible no significa que responda exactamente a tu pregunta.",
+        "Lee el diccionario de campos cuando exista. Identifica la unidad de observación: un registro puede representar una sede, una actividad, una conexión o una medición, según el conjunto. Si el portal no explica una columna, no le asignes un significado por intuición. Anota la duda y busca documentación de la entidad que publicó el archivo." ]},
+      {"title": "Revisa cobertura y calidad", "paragraphs": [
+        "Antes de hacer un promedio o mapa, observa el rango de fechas, filas faltantes, duplicados y cambios de categorías. Si comparas dos años, verifica que la definición del indicador sea igual en ambos. No mezcles datos de barrios con datos de localidades como si fueran unidades equivalentes. En una tabla de trabajo conserva el valor original y documenta cada limpieza para que otra persona pueda reproducir el análisis.",
+        "Los datos abiertos pueden incluir información agregada o registros de detalle. Si encuentras datos personales en una descarga, no los redistribuyas ni los cruces para identificar a personas; consulta al docente y a la entidad responsable sobre el uso adecuado. La disponibilidad técnica no elimina las obligaciones de privacidad ni convierte una correlación en una explicación causal." ]},
+      {"title": "Cita y comparte con contexto", "paragraphs": [
+        "En el informe incluye nombre del conjunto, entidad, URL, fecha de descarga, filtros aplicados y transformaciones. Acompaña cada gráfico con denominador y límites de cobertura. Si el conjunto se actualiza después, tu captura metodológica permitirá entender por qué cambian las cifras. Publica un enlace a la fuente y evita presentar el resultado de una práctica de clase como estadística oficial del Distrito." ]}
+    ],
+    "sources": [
+      {"label": "Alcaldía de Cartagena · Portal de datos abiertos", "url": "https://datosabiertos.cartagena.gov.co/"},
+      {"label": "Alcaldía de Cartagena · Catálogo de conjuntos", "url": "https://datosabiertos.cartagena.gov.co/dataset/catalogo-conjuntos-de-datos-alcaldia-mayor-de-cartagena"}
+    ],
+    "related": ["ubicar-barrio-cartagena-tramites", "wifi-publico-cartagena-estudiar"]
+  }
+]
