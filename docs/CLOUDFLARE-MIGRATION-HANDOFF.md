@@ -140,3 +140,38 @@ Keep all mail/authentication records DNS-only. Before nameserver cutover, audit 
 - Resend DKIM TXT, DMARC TXT, and two sending CNAMEs are DNS-only.
 - A live HTTP smoke test from the execution environment was blocked by outbound-domain restrictions. Cloudflare API confirms deployment, routing source, assets, secrets, custom domains, and active zone; user should still test critical browser flows.
 - Netlify remains intact as rollback until end-to-end verification is complete.
+
+## Editorial API synchronization prepared — 2026-12-05
+
+The `integration/editorial-worker-sync` branch prepares the Cloudflare Worker for the
+editorial actions added to `netlify/functions/admin-api.js` on
+`expansion/odontoudec-2027`. **This branch has not been deployed.** The active
+`odontoudec-staging` deployment remains `b185d11b-cde7-462f-bf86-7489a6bf9dbb`
+(version `5519f354-72f8-4b0d-b43f-93c536419c6c`, 100% traffic), as confirmed
+through the Cloudflare API on 2026-12-05. Its `admin-api.js` has no editorial actions.
+
+Commit `7cf27f8` deleted the four `src/` files while adding the production
+verification note. This branch restores them from `1fdd872`, the last commit
+containing the full Worker source. The restored `src/admin-api.js` matched the
+current Cloudflare module before the editorial additions. It preserves the
+`createAdminHandler(env)` adapter, the Fetch router in `src/worker.js`, the three
+existing function routes, and the `ODO_ASSETS` KV binding. The new administrative
+actions are `editorial`, `editorial-item`, `editorial-history`, `editorial-export`,
+`editorial-save`, and `editorial-status`.
+
+Run the local Worker integration checks with:
+
+```sh
+node --test scripts/test-worker-editorial.mjs
+git diff --check
+```
+
+Do not upload this branch directly to the production Worker. The expansion
+branch also introduces the editorial database migration and many static pages;
+they must be integrated and verified before release. The deployed KV assets
+still represent the 2026-11-16 snapshot (85 keys). Any eventual upload must
+retain the `ODO_ASSETS` binding and all seven existing secret bindings. A direct
+`PUT /workers/scripts/odontoudec-staging` activates a new version, so prepare
+and review a complete Worker version and static KV asset set first, then make
+an explicit release decision after database migration, admin flow, and browser
+checks pass.
