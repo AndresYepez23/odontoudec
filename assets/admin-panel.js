@@ -132,6 +132,7 @@
         <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="community">Comunidad</button>
         <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="reports">Reportes <span class="ou-admin-tab-count" id="ouAdminReportBadge">0</span></button>
         <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="academic">Academia</button>
+        <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="editorial">Editorial</button>
         <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="groups">Grupos</button>
         <button type="button" class="ou-admin-tab" role="tab" aria-selected="false" data-admin-tab="analytics">Analítica</button>
       </nav>
@@ -241,6 +242,9 @@
         <div class="ou-admin-section-heading"><div><span class="ou-admin-eyebrow">ANALÍTICA</span><h3>Tráfico y uso de OdontoUdeC</h3><p>Estadísticas agregadas de visitas y secciones consultadas.</p></div></div>
         <div id="ouAdminAnalyticsSlot"></div>
       </section>
+      <section class="ou-admin-pane" role="tabpanel" data-admin-pane="editorial" hidden>
+        <div id="ouAdminEditorialSlot"><p role="status">Cargando contenido editorial…</p></div>
+      </section>
     `;
 
     panel.replaceChildren(shell);
@@ -267,6 +271,7 @@
     shell.querySelector("#ouAdminResourceCancel").addEventListener("click", resetResourceForm);
   }
 
+  let editorialPromise;
   function setTab(name) {
     if (!mounted) return;
     panel.querySelectorAll("[data-admin-tab]").forEach((tab) => {
@@ -280,6 +285,15 @@
       pane.hidden = !active;
     });
     if (name === "analytics") refreshAnalytics();
+    if (name === "editorial") {
+      editorialPromise ||= import("/assets/admin-editorial.mjs")
+        .then(module => module.mountEditorial({ api, toast, formatDate }))
+        .catch(error => {
+          editorialPromise = null;
+          panel.querySelector("#ouAdminEditorialSlot").textContent = "No se pudo cargar el editor. Comprueba la conexión y vuelve a intentar.";
+          toast(error.message || "No se pudo cargar el editor.", true);
+        });
+    }
   }
 
   function toast(message, isError) {
@@ -292,10 +306,11 @@
     box.__hideTimer = window.setTimeout(() => box.classList.remove("is-visible"), 4200);
   }
 
-  async function api(action, method, payload) {
+  async function api(action, method, payload, query) {
     const { data: { session } } = await supabaseClient.auth.getSession();
     if (!session || !session.access_token) throw new Error("Tu sesión terminó. Inicia sesión nuevamente.");
-    const response = await fetch("/.netlify/functions/admin-api?action=" + encodeURIComponent(action), {
+    const params = new URLSearchParams({ action, ...(query || {}) });
+    const response = await fetch("/.netlify/functions/admin-api?" + params, {
       method: method || "GET",
       headers: {
         Authorization: "Bearer " + session.access_token,

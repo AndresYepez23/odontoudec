@@ -25,7 +25,7 @@ function backendOptions(source) {
   assert(start >= 0 && end > start, "No se encontró el catálogo OPTIONS del backend.");
   const block = source.slice(start, end);
   const result = new Map();
-  const re = /\s{2}([a-z_]+): \[([^]*?)\](?:,|\n)/g;
+  const re = /^\s{2}"?([a-z_]+)"?: \[([^]*?)\](?:,|\n)/gm;
   for (const match of block.matchAll(re)) {
     result.set(match[1], [...match[2].matchAll(/"([^"]+)"/g)].map(x => x[1]));
   }

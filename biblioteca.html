@@ -1,0 +1,265 @@
+<!doctype html>
+<!-- Generado por scripts/generate-public-site.mjs -->
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#32105f">
+<title>Biblioteca académica | OdontoUdeC</title>
+<meta name="description" content="Recursos de odontología, investigación y Universidad de Cartagena. Filtra por tema, tipo de recurso o disponibilidad.">
+<link rel="canonical" href="https://odontoudec.online/biblioteca.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OdontoUdeC">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Biblioteca académica">
+<meta property="og:description" content="Recursos de odontología, investigación y Universidad de Cartagena. Filtra por tema, tipo de recurso o disponibilidad.">
+<meta property="og:url" content="https://odontoudec.online/biblioteca.html">
+<meta property="og:image" content="https://odontoudec.online/assets/download-removebg-preview%20(2).png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/pwa-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/public-site.css">
+<link rel="stylesheet" href="/assets/public-library.css">
+<script src="/assets/public-library.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://odontoudec.online/"},{"@type":"ListItem","position":2,"name":"Biblioteca académica","item":"https://odontoudec.online/biblioteca.html"}]}</script>
+</head>
+<body class="public-site">
+<a class="public-skip" href="#contenido">Saltar al contenido</a>
+<header class="public-header">
+  <div class="public-wrap public-header-row">
+    <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec-128.webp" width="42" height="42" alt="">OdontoUdeC</a>
+    <a class="public-search-link" href="/buscar.html">Buscar</a>
+    <nav class="public-nav" aria-label="Navegación principal"><a href="/">Inicio</a>
+<a href="/academia.html">Academia</a>
+<a href="/universidad.html">Universidad</a>
+<a href="/cartagena.html">Cartagena</a>
+<a href="/actualidad.html">Actualidad</a>
+<a href="/comunidad.html">Comunidad</a>
+<a href="/oportunidades.html">Oportunidades</a>
+<a href="/mi-espacio.html">Mi espacio</a></nav>
+  </div>
+</header>
+<main id="contenido" class="public-wrap ">
+<nav class="public-crumbs" aria-label="Ruta de navegación">
+  <ol><li><a href="/">Inicio</a></li><li aria-current="page">Biblioteca académica</li></ol>
+</nav>
+<header class="public-intro">
+<h1>Biblioteca académica</h1>
+<p>Recursos de odontología, investigación y Universidad de Cartagena. Filtra por tema, tipo de recurso o disponibilidad.</p>
+</header><section aria-labelledby="recursos-titulo">
+<h2 id="recursos-titulo">Recursos seleccionados</h2>
+<p>Los enlaces abren el sitio de origen. Los recursos de acceso institucional pueden pedir credenciales universitarias.</p>
+<form id="library-filters" class="public-search" role="search" aria-label="Filtrar recursos de la biblioteca" hidden>
+  <label>Buscar recursos<input type="search" name="q" maxlength="120" placeholder="Tema, fuente o título"></label>
+  <label>Tema<select name="topic"><option value="">Todos</option><option value="investigacion">Investigación y citación</option><option value="odontologia">Odontología y salud oral</option><option value="universidad">Universidad de Cartagena</option></select></label>
+  <label>Tipo<select name="type"><option value="">Todos</option><option value="buscador">Buscador</option><option value="revista">Revista</option><option value="guia">Guía</option><option value="repositorio">Repositorio</option></select></label>
+  <label>Acceso<select name="access"><option value="">Todos</option><option value="abierto">Consulta pública</option><option value="institucional">Acceso institucional</option></select></label>
+  <label>Idioma<select name="language"><option value="">Todos</option><option value="es">Español</option><option value="en">Inglés</option><option value="multiple">Varios idiomas</option></select></label>
+  <label class="library-saved-filter"><input type="checkbox" name="saved"> Guardados en este navegador</label>
+  <label>Colección<select name="collection"><option value="">Todas las colecciones</option></select></label>
+  <button type="reset">Limpiar filtros</button>
+</form>
+<div id="library-collections" hidden>
+  <h3>Mis colecciones en este navegador</h3>
+  <p>Crea una colección para organizar recursos por asignatura o trabajo. Se guarda únicamente en este navegador.</p>
+  <form id="library-collection-create">
+    <label>Nombre de la colección<input name="name" maxlength="40" required placeholder="Por ejemplo: proyecto de grado"></label>
+    <button type="submit">Crear colección</button>
+  </form>
+  <ul id="library-collection-list" aria-label="Colecciones creadas"></ul>
+  <div class="library-transfer">
+    <button id="library-export" type="button">Descargar respaldo</button>
+    <label>Importar respaldo JSON<input id="library-import" type="file" accept="application/json,.json"></label>
+  </div>
+  <p>El respaldo incluye identificadores de recursos guardados y nombres de colecciones; no incluye documentos ni información de tu cuenta. La importación suma los elementos válidos sin borrar los actuales.</p>
+</div>
+<p id="library-status" role="status"></p>
+<p id="library-empty" hidden>No hay recursos con esos filtros. Puedes cambiar la búsqueda o limpiar los filtros.</p>
+<p id="library-storage" role="status" hidden></p>
+<ul id="library-resources" class="public-list"><li data-resource="biblioteca-unicartagena" data-topic="universidad" data-type="guia" data-access="abierto" data-language="es">
+  <h3><a href="https://unicartagena.edu.co/biblioteca">Biblioteca de la Universidad de Cartagena</a></h3>
+  <p data-resource-description>Punto de entrada a los servicios bibliotecarios, al catálogo y a las colecciones digitales de la Universidad. Úsalo para ubicar el canal adecuado según necesites un libro, una base de datos o un documento institucional.</p>
+  <p class="library-meta" data-resource-meta>Universidad de Cartagena · Universidad de Cartagena · Guía · Consulta pública · Español</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Biblioteca de la Universidad de Cartagena" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Biblioteca de la Universidad de Cartagena<select data-library-assign aria-label="Colección de Biblioteca de la Universidad de Cartagena"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="bases-unicartagena" data-topic="universidad" data-type="buscador" data-access="institucional" data-language="multiple">
+  <h3><a href="https://bdmenu.unicartagenaproxy.elogim.com/">Bases de datos de Unicartagena</a></h3>
+  <p data-resource-description>Menú institucional de bases de datos. Si conoces el título o DOI de un artículo y la revista solicita acceso, busca primero la base que la reúne y sigue las instrucciones de autenticación de la Biblioteca.</p>
+  <p class="library-meta" data-resource-meta>Universidad de Cartagena · Universidad de Cartagena · Buscador · Acceso institucional · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Bases de datos de Unicartagena" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Bases de datos de Unicartagena<select data-library-assign aria-label="Colección de Bases de datos de Unicartagena"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="adaggio-unicartagena" data-topic="universidad" data-type="guia" data-access="abierto" data-language="es">
+  <h3><a href="https://adaggio.unicartagena.edu.co/">Portal de ciencia, tecnología e innovación ADAGGIO</a></h3>
+  <p data-resource-description>Consulta el portal de investigación de Unicartagena para ubicar información institucional de ciencia, tecnología e innovación antes de contactar una dependencia.</p>
+  <p class="library-meta" data-resource-meta>Universidad de Cartagena · Universidad de Cartagena · Guía · Consulta pública · Español</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Portal de ciencia, tecnología e innovación ADAGGIO" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Portal de ciencia, tecnología e innovación ADAGGIO<select data-library-assign aria-label="Colección de Portal de ciencia, tecnología e innovación ADAGGIO"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="pubmed" data-topic="investigacion" data-type="buscador" data-access="abierto" data-language="multiple">
+  <h3><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a></h3>
+  <p data-resource-description>Busca referencias y resúmenes biomédicos por autor, título o tema. El buscador es público. El texto completo depende de la disponibilidad indicada en cada registro.</p>
+  <p class="library-meta" data-resource-meta>Biblioteca Nacional de Medicina de Estados Unidos · Investigación y citación · Buscador · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar PubMed" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de PubMed<select data-library-assign aria-label="Colección de PubMed"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="ayuda-pubmed" data-topic="investigacion" data-type="guia" data-access="abierto" data-language="en">
+  <h3><a href="https://pubmed.ncbi.nlm.nih.gov/help/">Ayuda oficial de PubMed</a></h3>
+  <p data-resource-description>Aprende a combinar términos, revisar cómo interpretó PubMed tu consulta y configurar filtros. Anota la consulta y la fecha si necesitas repetir tu búsqueda.</p>
+  <p class="library-meta" data-resource-meta>Biblioteca Nacional de Medicina de Estados Unidos · Investigación y citación · Guía · Consulta pública · Inglés</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Ayuda oficial de PubMed" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Ayuda oficial de PubMed<select data-library-assign aria-label="Colección de Ayuda oficial de PubMed"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="pubmed-central" data-topic="investigacion" data-type="repositorio" data-access="abierto" data-language="multiple">
+  <h3><a href="https://pmc.ncbi.nlm.nih.gov/">PubMed Central</a></h3>
+  <p data-resource-description>Archivo de textos completos en biomedicina y ciencias de la vida. Úsalo para leer el artículo disponible y verifica la licencia del documento si planeas reutilizar figuras o material suplementario.</p>
+  <p class="library-meta" data-resource-meta>Biblioteca Nacional de Medicina de Estados Unidos · Investigación y citación · Repositorio · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar PubMed Central" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de PubMed Central<select data-library-assign aria-label="Colección de PubMed Central"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="scielo" data-topic="investigacion" data-type="buscador" data-access="abierto" data-language="multiple">
+  <h3><a href="https://www.scielo.org/es/">Red SciELO</a></h3>
+  <p data-resource-description>Explora colecciones de revistas de acceso abierto por país y temática. Es un buen punto de partida para contrastar estudios latinoamericanos con resultados de otras bases.</p>
+  <p class="library-meta" data-resource-meta>SciELO · Investigación y citación · Buscador · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Red SciELO" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Red SciELO<select data-library-assign aria-label="Colección de Red SciELO"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="redalyc" data-topic="investigacion" data-type="buscador" data-access="abierto" data-language="multiple">
+  <h3><a href="https://www.redalyc.org/">Redalyc</a></h3>
+  <p data-resource-description>Consulta artículos de revistas científicas de acceso abierto. Las colecciones regionales permiten buscar literatura en español sobre educación, salud pública y ciencias sociales.</p>
+  <p class="library-meta" data-resource-meta>Universidad Autónoma del Estado de México · Investigación y citación · Buscador · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Redalyc" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Redalyc<select data-library-assign aria-label="Colección de Redalyc"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="decs" data-topic="investigacion" data-type="buscador" data-access="abierto" data-language="multiple">
+  <h3><a href="https://decs.bvsalud.org/es/">Descriptores en Ciencias de la Salud (DeCS)</a></h3>
+  <p data-resource-description>Busca términos normalizados y equivalencias entre idiomas para mejorar una estrategia bibliográfica. Combina los descriptores seleccionados con sinónimos en lenguaje libre.</p>
+  <p class="library-meta" data-resource-meta>BIREME / Organización Panamericana de la Salud · Investigación y citación · Buscador · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Descriptores en Ciencias de la Salud (DeCS)" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Descriptores en Ciencias de la Salud (DeCS)<select data-library-assign aria-label="Colección de Descriptores en Ciencias de la Salud (DeCS)"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="equator" data-topic="investigacion" data-type="guia" data-access="abierto" data-language="multiple">
+  <h3><a href="https://equator-network.org/">Guías de reporte EQUATOR</a></h3>
+  <p data-resource-description>Identifica una guía de reporte según el diseño del estudio. Utilízala para comprobar qué información debe describir un manuscrito y consulta la versión correspondiente a tu proyecto.</p>
+  <p class="library-meta" data-resource-meta>EQUATOR Network · Investigación y citación · Guía · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Guías de reporte EQUATOR" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Guías de reporte EQUATOR<select data-library-assign aria-label="Colección de Guías de reporte EQUATOR"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="acta-odontologica-colombiana" data-topic="odontologia" data-type="revista" data-access="abierto" data-language="multiple">
+  <h3><a href="https://revistas.unal.edu.co/index.php/actaodontocol">Acta Odontológica Colombiana</a></h3>
+  <p data-resource-description>Revista académica de la Facultad de Odontología de la Universidad Nacional de Colombia. Revisa el tipo de artículo y la población estudiada antes de extrapolar resultados a un contexto distinto.</p>
+  <p class="library-meta" data-resource-meta>Universidad Nacional de Colombia · Odontología y salud oral · Revista · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Acta Odontológica Colombiana" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Acta Odontológica Colombiana<select data-library-assign aria-label="Colección de Acta Odontológica Colombiana"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="revista-odontologica-mexicana" data-topic="odontologia" data-type="revista" data-access="abierto" data-language="multiple">
+  <h3><a href="https://www.revistas.unam.mx/index.php/rom">Revista Odontológica Mexicana</a></h3>
+  <p data-resource-description>Publicación de la Facultad de Odontología de la UNAM. Explora sus números para practicar la lectura crítica de artículos y distinguir estudios originales de reportes clínicos.</p>
+  <p class="library-meta" data-resource-meta>Universidad Nacional Autónoma de México · Odontología y salud oral · Revista · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Revista Odontológica Mexicana" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Revista Odontológica Mexicana<select data-library-assign aria-label="Colección de Revista Odontológica Mexicana"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="openstax-anatomia-bucal" data-topic="odontologia" data-type="guia" data-access="abierto" data-language="en">
+  <h3><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus">Boca, faringe y esófago en OpenStax</a></h3>
+  <p data-resource-description>Capítulo de anatomía y fisiología con figuras y descripciones de la cavidad oral, los dientes, la lengua y las glándulas salivales. Sirve como repaso antes de consultar bibliografía especializada.</p>
+  <p class="library-meta" data-resource-meta>OpenStax / Rice University · Odontología y salud oral · Guía · Consulta pública · Inglés</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Boca, faringe y esófago en OpenStax" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Boca, faringe y esófago en OpenStax<select data-library-assign aria-label="Colección de Boca, faringe y esófago en OpenStax"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="oms-salud-bucodental" data-topic="odontologia" data-type="guia" data-access="abierto" data-language="es">
+  <h3><a href="https://www.who.int/es/news-room/fact-sheets/detail/oral-health">Salud bucodental según la OMS</a></h3>
+  <p data-resource-description>Ficha para estudiar el impacto de las enfermedades bucodentales y sus factores de riesgo. Consulta las fuentes y la fecha de actualización antes de citar cifras en un trabajo.</p>
+  <p class="library-meta" data-resource-meta>Organización Mundial de la Salud · Odontología y salud oral · Guía · Consulta pública · Español</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Salud bucodental según la OMS" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Salud bucodental según la OMS<select data-library-assign aria-label="Colección de Salud bucodental según la OMS"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="nidcr-temas-salud" data-topic="odontologia" data-type="guia" data-access="abierto" data-language="es">
+  <h3><a href="https://www.nidcr.nih.gov/espanol/temas-de-salud">Recursos de salud oral del NIDCR</a></h3>
+  <p data-resource-description>Índice de materiales en español sobre dientes, encías y otras condiciones orales. Úsalo para practicar cómo explicar conceptos técnicos con lenguaje comprensible.</p>
+  <p class="library-meta" data-resource-meta>Instituto Nacional de Investigación Dental y Craneofacial de Estados Unidos · Odontología y salud oral · Guía · Consulta pública · Español</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Recursos de salud oral del NIDCR" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Recursos de salud oral del NIDCR<select data-library-assign aria-label="Colección de Recursos de salud oral del NIDCR"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="openalex" data-topic="investigacion" data-type="buscador" data-access="abierto" data-language="multiple">
+  <h3><a href="https://openalex.org/">OpenAlex</a></h3>
+  <p data-resource-description>Explora metadatos de trabajos académicos, autores, fuentes e instituciones. Comprueba en la publicación original la versión, afiliación y acceso antes de citar.</p>
+  <p class="library-meta" data-resource-meta>OpenAlex · Investigación y citación · Buscador · Consulta pública · Varios idiomas</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar OpenAlex" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de OpenAlex<select data-library-assign aria-label="Colección de OpenAlex"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="creative-commons-reutilizacion" data-topic="investigacion" data-type="guia" data-access="abierto" data-language="en">
+  <h3><a href="https://creativecommons.org/reusing-cc-licensed-content/">Guía de reutilización Creative Commons</a></h3>
+  <p data-resource-description>Consulta cómo comprobar una licencia y atribuir una obra antes de incluir imágenes o textos ajenos en material académico.</p>
+  <p class="library-meta" data-resource-meta>Creative Commons · Investigación y citación · Guía · Consulta pública · Inglés</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Guía de reutilización Creative Commons" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Guía de reutilización Creative Commons<select data-library-assign aria-label="Colección de Guía de reutilización Creative Commons"><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="think-check-submit" data-topic="investigacion" data-type="guia" data-access="abierto" data-language="en">
+  <h3><a href="https://thinkchecksubmit.org/journals/">Lista para evaluar revistas Think. Check. Submit.</a></h3>
+  <p data-resource-description>Revisa alcance, revisión por pares, políticas y costos de una revista antes de elegir dónde enviar un manuscrito.</p>
+  <p class="library-meta" data-resource-meta>Think. Check. Submit. · Investigación y citación · Guía · Consulta pública · Inglés</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Lista para evaluar revistas Think. Check. Submit." hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Lista para evaluar revistas Think. Check. Submit.<select data-library-assign aria-label="Colección de Lista para evaluar revistas Think. Check. Submit."><option value="">Sin colección</option></select></label>
+</li>
+<li data-resource="doaj-criterios" data-topic="investigacion" data-type="guia" data-access="abierto" data-language="en">
+  <h3><a href="https://doaj.org/apply/guide/">Criterios del directorio DOAJ</a></h3>
+  <p data-resource-description>Conoce qué condiciones de acceso abierto, transparencia y publicación pide DOAJ a las revistas que solicitan ser incluidas.</p>
+  <p class="library-meta" data-resource-meta>Directory of Open Access Journals · Investigación y citación · Guía · Consulta pública · Inglés</p>
+  <button type="button" data-library-save aria-pressed="false" aria-label="Guardar Criterios del directorio DOAJ" hidden>Guardar</button>
+  <label class="library-assign" hidden>Colección de Criterios del directorio DOAJ<select data-library-assign aria-label="Colección de Criterios del directorio DOAJ"><option value="">Sin colección</option></select></label>
+</li></ul>
+</section>
+<section aria-labelledby="biblioteca-guias">
+<h2 id="biblioteca-guias">Guías para investigar</h2>
+<ul class="public-list"><li><h3><a href="/lectura-formular-pregunta-pico-investigacion.html">Cómo formular una pregunta de investigación con PICO</a></h3><p>Convierte una duda amplia en población, intervención, comparación y resultados para orientar una búsqueda.</p></li>
+<li><h3><a href="/lectura-registrar-protocolo-revision-prospero.html">Qué revisar antes de registrar una revisión en PROSPERO</a></h3><p>Comprueba elegibilidad, estado del trabajo y protocolo antes de intentar un registro prospectivo.</p></li>
+<li><h3><a href="/lectura-usar-strobe-estudio-observacional.html">Cómo usar STROBE al leer un estudio observacional</a></h3><p>Revisa participantes, variables, sesgos y datos faltantes en cohortes, casos y controles o estudios transversales.</p></li>
+<li><h3><a href="/lectura-leer-estudio-diagnostico-con-stard.html">Cómo leer un estudio de exactitud diagnóstica con STARD</a></h3><p>Identifica prueba índice, referencia y flujo de participantes antes de interpretar sensibilidad o especificidad.</p></li>
+<li><h3><a href="/lectura-plan-gestion-datos-investigacion.html">Cómo empezar un plan de gestión de datos de investigación</a></h3><p>Define archivos, documentación, acceso y conservación antes de recolectar datos en un proyecto.</p></li>
+<li><h3><a href="/lectura-buscar-literatura-gris-revision.html">Cómo buscar literatura gris para una revisión</a></h3><p>Registra una búsqueda reproducible de informes, tesis y documentos que pueden faltar en bases de revistas.</p></li>
+<li><h3><a href="/lectura-identificar-instituciones-investigacion-ror.html">Cómo identificar una institución de investigación con ROR</a></h3><p>Distingue nombres parecidos y registra un identificador institucional persistente en afiliaciones y metadatos.</p></li>
+<li><h3><a href="/lectura-verificar-doi-metadatos-crossref.html">Cómo verificar un DOI y corregir una referencia con Crossref</a></h3><p>Comprueba título, autoría, revista y año antes de incorporar un DOI a tu trabajo académico.</p></li>
+<li><h3><a href="/lectura-encontrar-texto-completo-pmc.html">Cómo consultar artículos de texto completo en PubMed Central</a></h3><p>Distingue un registro bibliográfico de un texto archivado y revisa las condiciones de reutilización.</p></li>
+<li><h3><a href="/lectura-usar-mesh-busqueda-biomedica.html">Cómo usar términos MeSH en una búsqueda biomédica</a></h3><p>Relaciona lenguaje cotidiano y vocabulario controlado para ampliar o precisar una búsqueda en PubMed.</p></li>
+<li><h3><a href="/lectura-buscar-literatura-latinoamericana-scielo.html">Cómo buscar literatura latinoamericana en SciELO</a></h3><p>Usa colecciones, idiomas y tipos de documento para estudiar un tema desde publicaciones de la región.</p></li>
+<li><h3><a href="/lectura-crear-perfil-investigacion-orcid.html">Cómo organizar tus aportes académicos con ORCID</a></h3><p>Usa un identificador persistente para distinguir tu autoría y ordenar trabajos verificables.</p></li>
+<li><h3><a href="/lectura-usar-prisma-revision-sistematica.html">Cómo usar PRISMA 2020 para informar una revisión sistemática</a></h3><p>Reconoce la lista de comprobación y el diagrama de flujo al documentar una revisión.</p></li>
+<li><h3><a href="/lectura-citar-conjuntos-datos-investigacion.html">Cómo citar un conjunto de datos de investigación</a></h3><p>Identifica versión, autoría, repositorio y DOI antes de reutilizar datos en un trabajo.</p></li>
+<li><h3><a href="/lectura-acordar-autoria-trabajo-cientifico.html">Cómo conversar sobre autoría en un trabajo científico</a></h3><p>Prepara un acuerdo de contribuciones y revisa los criterios de autoría antes de enviar un manuscrito.</p></li>
+<li><h3><a href="/lectura-leer-criticamente-un-articulo.html">Cómo leer críticamente un artículo científico</a></h3><p>Organiza una lectura académica con preguntas sobre el diseño, las mediciones y el alcance de las conclusiones.</p></li>
+<li><h3><a href="/lectura-organizar-referencias-con-zotero.html">Organiza tus referencias académicas con Zotero</a></h3><p>Crea una colección por trabajo, revisa los metadatos importados y comparte una bibliografía verificable.</p></li>
+<li><h3><a href="/lectura-encontrar-texto-completo-academico.html">Cómo encontrar el texto completo de un artículo</a></h3><p>Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar.</p></li>
+<li><h3><a href="/lectura-leer-registro-ensayo-clinico.html">Cómo leer el registro de un ensayo clínico</a></h3><p>Ubica objetivo, estado, criterios, resultados y fechas en ClinicalTrials.gov sin confundir registro con eficacia.</p></li>
+<li><h3><a href="/lectura-distinguir-preprint-articulo-revisado.html">Cómo distinguir un preprint de un artículo revisado</a></h3><p>Comprueba versión, revisión por pares y publicación posterior antes de citar un hallazgo de salud.</p></li>
+<li><h3><a href="/lectura-interpretar-certeza-evidencia-grade.html">Cómo interpretar la certeza de la evidencia con GRADE</a></h3><p>Lee una tabla de hallazgos y separa certeza de magnitud del efecto y de recomendaciones.</p></li>
+<li><h3><a href="/lectura-evaluar-revista-antes-de-enviar-articulo.html">Cómo evaluar una revista antes de enviar un artículo</a></h3><p>Revisa alcance, arbitraje, costos y políticas editoriales con una lista verificable.</p></li>
+<li><h3><a href="/lectura-crear-alerta-de-busqueda-pubmed.html">Cómo guardar una búsqueda y crear alertas en PubMed</a></h3><p>Convierte una búsqueda repetible en un seguimiento de literatura sin perder el criterio de selección.</p></li>
+<li><h3><a href="/lectura-explorar-produccion-academica-openalex.html">Cómo explorar publicaciones de un tema con OpenAlex</a></h3><p>Usa metadatos de obras para encontrar líneas de estudio y verifica cada publicación en su fuente.</p></li>
+<li><h3><a href="/lectura-atribuir-imagenes-academicas-licencias-cc.html">Cómo atribuir imágenes con licencias Creative Commons</a></h3><p>Comprueba licencia, autoría y cambios antes de reutilizar una figura en material académico.</p></li>
+<li><h3><a href="/lectura-comprobar-correcciones-retractaciones-articulo.html">Cómo comprobar correcciones y retractaciones de un artículo</a></h3><p>Verifica el estado editorial de una publicación antes de citarla en trabajos o materiales de salud.</p></li>
+<li><h3><a href="/lectura-evaluar-riesgo-sesgo-ensayo.html">Riesgo de sesgo en un ensayo: preguntas para empezar</a></h3><p>Examina asignación, desviaciones, datos faltantes y medición de un resultado sin usar una lista de calidad mecánica.</p></li></ul>
+</section>
+<section aria-labelledby="biblioteca-comunidad">
+<h2 id="biblioteca-comunidad">Biblioteca de la comunidad</h2>
+<ul>
+<li><a href="/biblioteca-comunidad.html">Buscar materiales compartidos</a></li>
+<li><a href="/biblioteca-upload.html">Aportar material propio o autorizado</a></li>
+<li><a href="/literatura-cientifica.html">Buscar literatura científica</a></li>
+<li><a href="/politica-editorial.html">Reportar un enlace o solicitar una corrección</a></li>
+</ul>
+</section>
+</main>
+<footer class="public-footer">
+<div class="public-wrap">
+  <p>OdontoUdeC · Comunidad estudiantil independiente de la Universidad de Cartagena</p>
+  <nav aria-label="Enlaces del sitio">
+    <a href="/sobre-odontoudec.html">Sobre OdontoUdeC</a>
+    <a href="/politica-editorial.html">Política editorial y contacto</a>
+    <a href="/privacidad.html">Privacidad</a>
+    <a href="/terminos.html">Términos</a>
+  </nav>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# Preserve the upstream Supabase bundle byte for byte; it contains whitespace in minified string literals.
+assets/vendor/supabase-js-2.120.0.js -whitespace

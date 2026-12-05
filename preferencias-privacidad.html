@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#32105f">
+  <meta name="robots" content="noindex, follow">
+  <title>Preferencias de privacidad · OdontoUdeC</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/pwa-icon.svg">
+  <link rel="stylesheet" href="/assets/site-shell.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #f8f6fa; color: #261c2e; font: 1rem/1.6 system-ui, sans-serif; }
+    main { width: min(40rem, calc(100% - 2rem)); margin: 2rem auto; }
+    h1, h2 { line-height: 1.2; color: var(--ou-purple); }
+    fieldset { display: flex; flex-wrap: wrap; gap: .75rem; padding: 1rem; border: 1px solid #a797b7; border-radius: .5rem; }
+    legend { padding: 0 .4rem; font-weight: 650; }
+    button { padding: .6rem 1rem; min-height: 44px; border: 1px solid var(--ou-purple); border-radius: .35rem; background: #fff; color: var(--ou-purple); font: inherit; cursor: pointer; }
+    button:first-of-type { color: #fff; background: var(--ou-purple); }
+    button:disabled { opacity: .65; cursor: default; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #855d00; outline-offset: 3px; }
+  </style>
+  <script src="/assets/privacy-preferences.js" defer></script>
+</head>
+<body>
+  <header class="site-shell-header">
+    <a class="brand" href="/"><img src="/assets/download-removebg-preview%20(2).png" alt="">OdontoUdeC</a>
+  </header>
+  <main>
+    <h1>Preferencias de privacidad</h1>
+    <h2>Analítica opcional</h2>
+    <p>Si la activas, enviamos a PostHog las páginas y algunas herramientas que se abren, junto con un identificador aleatorio de este navegador. Así podemos contar visitas y entender qué recursos se usan más.</p>
+    <p>La analítica está desactivada por defecto. Puedes retirar tu permiso aquí en cualquier momento. Al desactivarla, borramos el identificador guardado para futuras visitas. La preferencia de este navegador es independiente del inicio de sesión y de las notificaciones.</p>
+    <form id="ou-privacy-preferences">
+      <fieldset disabled>
+        <legend>Guardar preferencia en este navegador</legend>
+        <button type="submit" value="enable">Activar analítica</button>
+        <button type="submit" value="disable">Desactivar analítica</button>
+      </fieldset>
+      <p id="ou-privacy-status" role="status">Analítica desactivada en este navegador.</p>
+    </form>
+    <p><a href="/">Volver a Inicio</a></p>
+  </main>
+</body>
+</html>

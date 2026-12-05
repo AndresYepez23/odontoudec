@@ -1,0 +1,174 @@
+[
+  {
+    "slug": "entender-una-restauracion-dental",
+    "area": "pacientes",
+    "title": "Restauraciones dentales: preguntas para tu consulta",
+    "description": "Comprende qué suele evaluar el odontólogo antes de recomendar una restauración y qué información conviene llevar a la cita.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Qué información conviene llevar",
+        "paragraphs": [
+          "Una restauración busca reparar un diente que ha perdido estructura. Las causas pueden incluir caries, fracturas o desgaste, y el profesional necesita examinar el diente para establecer el alcance del problema. Antes de la cita, anota qué diente te preocupa, desde cuándo sientes molestias, qué las provoca y si ya recibió tratamiento. Lleva las radiografías que te hayan entregado, junto con la lista de medicamentos y alergias que conozcas.",
+          "El diagnóstico también puede revelar necesidades distintas de una restauración. La elección depende del estado del diente y de la valoración clínica. Si el diente duele con fuerza, está hinchado o tienes síntomas generales, informa estos datos al solicitar la cita para que puedan orientarte sobre la prioridad de atención."
+        ]
+      },
+      {
+        "title": "Cómo conversar sobre opciones y límites",
+        "paragraphs": [
+          "Pregunta qué tejido está afectado, qué opciones se consideran y qué ventajas, limitaciones y cuidados tiene cada una en tu caso. Es razonable pedir que te expliquen el material propuesto, las citas previstas, los costos confirmados y qué situaciones podrían cambiar el plan. Ningún material garantiza por sí solo que una restauración dure un tiempo determinado.",
+          "Si recibes una explicación técnica, pide que señalen el diente y que traduzcan los términos a lenguaje cotidiano. Puedes repetir con tus palabras lo que entendiste y pedir una aclaración antes de consentir. Guarda las indicaciones que te entreguen y consulta directamente si aparece una molestia que no esperabas."
+        ]
+      },
+      {
+        "title": "Qué revisar después de la consulta",
+        "paragraphs": [
+          "Asegúrate de saber a quién llamar si necesitas seguimiento, cuándo te citarán de nuevo y qué cambios deben motivar una nueva valoración. Los hábitos de limpieza, el uso de flúor y los controles que te recomienden siguen siendo relevantes para los dientes tratados y los demás dientes. Esta página sirve para preparar preguntas, no para elegir un tratamiento sin examen profesional."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIDCR · La caries dental",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+      },
+      {
+        "label": "NHS · Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      }
+    ],
+    "related": [
+      "preparar-una-consulta-dental",
+      "prevencion-de-caries"
+    ]
+  },
+  {
+    "slug": "entender-un-tratamiento-de-conductos",
+    "area": "pacientes",
+    "title": "Tratamiento de conductos: cómo prepararte para hablarlo",
+    "description": "Una guía de preguntas para comprender la valoración, las etapas posibles y el seguimiento de un tratamiento de conductos.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Por qué puede mencionarse este tratamiento",
+        "paragraphs": [
+          "El tratamiento de conductos se estudia cuando la pulpa, el tejido que está dentro del diente, está inflamada o infectada. Un dolor persistente, sensibilidad o cambios alrededor del diente pueden llevar a una valoración, pero los síntomas por sí solos no identifican la causa. El odontólogo combina tu relato con el examen y, cuando corresponde, imágenes u otras pruebas para plantear opciones.",
+          "Anota cuándo comenzó el dolor, si cambia con la temperatura o al morder y si hubo un golpe o tratamiento previo. Comparte tus antecedentes de salud, medicamentos, alergias y cualquier restricción para asistir a futuras citas. Si hay hinchazón que aumenta, fiebre o dificultad para respirar o tragar, solicita orientación sanitaria urgente."
+        ]
+      },
+      {
+        "title": "Preguntas que aclaran el plan",
+        "paragraphs": [
+          "Pide que te expliquen cuál es el diagnóstico propuesto, qué alternativas existen y qué objetivo tiene cada cita. Pregunta si el diente necesitará una restauración posterior y cómo se coordina con el tratamiento de conductos. También conviene consultar los costos confirmados, la necesidad de seguimiento y qué factores pueden afectar el pronóstico en ese diente concreto.",
+          "Si un término como «pulpa» o «conducto» no queda claro, solicita un esquema o una explicación en palabras sencillas. Una buena decisión requiere comprender las opciones y sus límites, además de comunicar tus preferencias y dudas antes del consentimiento."
+        ]
+      },
+      {
+        "title": "Seguimiento y fuentes",
+        "paragraphs": [
+          "Al terminar cada cita, conserva las indicaciones escritas del profesional y pregunta cómo contactar al servicio si aparecen síntomas que requieren revisión. No sustituyas una valoración por remedios caseros o antibióticos que no te hayan indicado. Esta guía explica el diálogo alrededor del tratamiento y no describe un procedimiento que deba realizarse fuera de un entorno clínico supervisado."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHS · Root canal treatment",
+        "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+      },
+      {
+        "label": "NHS · Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      }
+    ],
+    "related": [
+      "preparar-una-consulta-dental",
+      "radiografias-dentales-preguntas-pacientes"
+    ]
+  },
+  {
+    "slug": "protesis-removible-preguntas-consulta",
+    "area": "pacientes",
+    "title": "Prótesis removible: cómo preparar tus preguntas",
+    "description": "Organiza una conversación sobre adaptación, limpieza, controles y expectativas de una prótesis dental removible.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Describe tu situación y tus prioridades",
+        "paragraphs": [
+          "Una prótesis removible puede reemplazar dientes ausentes y se diseña según la boca de cada persona. Al consultar, informa cuándo perdiste los dientes, si ya usaste una prótesis y qué dificultades tienes al comer o hablar. Lleva la prótesis anterior, si la conservas, y explica qué te resulta cómodo o incómodo de ella. Comparte además tus condiciones de salud y medicamentos relevantes.",
+          "Pregunta qué tipo de prótesis se está considerando, cómo se sostiene y qué alternativas podrías valorar. Es útil hablar de tiempos de elaboración, citas de prueba, costos y ajustes posteriores. La adaptación suele requerir seguimiento y las expectativas deben ajustarse al examen clínico, no a fotografías o testimonios ajenos."
+        ]
+      },
+      {
+        "title": "Pide instrucciones personalizadas de cuidado",
+        "paragraphs": [
+          "Solicita una demostración de cómo retirar, limpiar y guardar tu prótesis según el material del que esté hecha. Pregunta qué productos debes utilizar y cuáles evitar. El profesional también puede recomendarte la limpieza de encías, lengua y dientes que conservas. Asegúrate de entender si debes retirarla al dormir y qué hacer si se rompe o queda floja.",
+          "Una prótesis que produce dolor persistente, heridas o problemas para comer merece revisión. Comunica el problema al equipo que la ajustó antes de intentar modificarla por tu cuenta. Guarda las fechas y resultados de tus controles para explicar cómo ha cambiado el ajuste con el tiempo."
+        ]
+      },
+      {
+        "title": "Seguimiento del plan",
+        "paragraphs": [
+          "Pide un canal de contacto y una cita de control. Pregunta qué cambios normales pueden ocurrir durante la adaptación y cuáles requieren evaluación. El cuidado de la prótesis y de la boca sigue siendo necesario aunque ya no queden dientes naturales. Esta página ayuda a organizar la conversación y no reemplaza la indicación que recibas después de la valoración."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHS · Dentures (false teeth)",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      },
+      {
+        "label": "NIDCR · Temas de salud oral",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud"
+      }
+    ],
+    "related": [
+      "salud-oral-personas-mayores-cuidados",
+      "preparar-una-consulta-dental"
+    ]
+  },
+  {
+    "slug": "exodoncia-evaluacion-y-seguimiento",
+    "area": "pacientes",
+    "title": "Extracción dental: valoración y seguimiento informado",
+    "description": "Qué contar en la consulta y qué confirmar cuando un profesional considera la extracción de un diente.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Cómo entender por qué se propone una extracción",
+        "paragraphs": [
+          "La decisión de extraer un diente depende de su estado, de las posibilidades de conservarlo y de tu situación de salud. Pregunta qué hallazgos motivan la recomendación y si existen alternativas apropiadas para tu caso. Una radiografía o el nombre de un diagnóstico no bastan por sí solos para que una persona ajena al equipo clínico indique una extracción.",
+          "Explica al profesional si tienes enfermedades, tomas anticoagulantes u otros medicamentos, tienes alergias o has tenido dificultades con la anestesia. Indica también si estás embarazada o existe posibilidad de embarazo. Lleva los documentos clínicos que te pidieron y confirma cuáles son realmente necesarios antes de enviarlos por canales digitales."
+        ]
+      },
+      {
+        "title": "Qué acordar antes de consentir",
+        "paragraphs": [
+          "Solicita una explicación de la razón de la extracción, los riesgos y cuidados relevantes para ti, las opciones de anestesia y el seguimiento previsto. Pregunta qué apoyo necesitas para volver a casa y a quién llamar si aparece un problema. Si falta alguna respuesta, anótala y pide aclaración. Los costos, la posibilidad de reemplazar el diente y los tiempos de esa decisión también conviene hablarlos antes.",
+          "Tras el procedimiento sigue las instrucciones escritas que te entregue el equipo. Evita copiar recomendaciones de otra persona, porque las condiciones y el procedimiento pueden ser diferentes. No te automediques para dolor, infección o sangrado sin orientación profesional."
+        ]
+      },
+      {
+        "title": "Cuándo pedir ayuda",
+        "paragraphs": [
+          "Antes de salir, confirma qué síntomas requieren consultar al servicio y cómo hacerlo fuera del horario habitual. Si aparece una dificultad para respirar o tragar, busca atención urgente. Esta guía se limita a preparar la comunicación y el consentimiento. No contiene instrucciones para realizar extracciones ni sustituye una valoración odontológica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHS · Wisdom tooth removal",
+        "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/"
+      },
+      {
+        "label": "NHS · Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      }
+    ],
+    "related": [
+      "preparar-una-consulta-dental",
+      "radiografias-dentales-preguntas-pacientes"
+    ]
+  }
+]

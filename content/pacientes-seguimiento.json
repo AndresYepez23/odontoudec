@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "limpieza-dental-profesional-que-preguntar",
+    "area": "pacientes",
+    "title": "Limpieza dental profesional: qué preguntar en la consulta",
+    "description": "Distingue la limpieza habitual del tratamiento de las encías y prepara preguntas sobre el cuidado posterior.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Limpieza en casa y limpieza profesional",
+        "paragraphs": [
+          "La placa que queda sobre los dientes puede endurecerse y convertirse en sarro. El cepillado y la limpieza entre los dientes ayudan a retirar placa cada día, pero el sarro adherido requiere limpieza profesional. Por eso conviene explicar cómo te limpias actualmente, si te sangran las encías, si sientes sensibilidad y cuándo fue tu última valoración. El profesional podrá examinar tus dientes y encías antes de aconsejarte un plan.",
+          "No todas las personas necesitan el mismo procedimiento ni el mismo intervalo entre visitas. Si te proponen una limpieza más profunda para tratar una enfermedad de las encías, pregunta qué hallazgos la justifican y cómo se diferencia de una limpieza habitual. No intentes retirar sarro con instrumentos caseros: podrías lastimar tejidos y no resolver la causa de la inflamación."
+        ]
+      },
+      {
+        "title": "Preguntas antes de empezar",
+        "paragraphs": [
+          "Pide que te expliquen qué zonas requieren atención, qué se hará en la cita y si es probable que necesites controles adicionales. Menciona enfermedades, medicamentos, alergias y experiencias previas que puedan cambiar el plan. Pregunta por molestias esperables, formas de manejarlas según tu situación y señales por las que deberías llamar al servicio. Confirma el costo y el alcance de la atención con la entidad que te recibirá.",
+          "Si escuchas términos como «raspado» o «alisado radicular», solicita una explicación de su objetivo y de las alternativas consideradas. La decisión debe basarse en el examen, no en un paquete comercial ni en una frecuencia fija que alguien te haya recomendado por internet."
+        ]
+      },
+      {
+        "title": "Cuidado y seguimiento",
+        "paragraphs": [
+          "Antes de salir, pide una demostración de cepillado y de limpieza interdental adaptada a tu boca. Anota la fecha de control indicada y el canal para comunicar dolor, sangrado persistente u otra inquietud. Una limpieza profesional no sustituye el cuidado diario ni garantiza que un problema de encías se resuelva sin seguimiento. Esta guía organiza preguntas; el equipo tratante debe individualizar las indicaciones."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIDCR · Enfermedad periodontal",
+        "url": "https://www.nidcr.nih.gov/health-info/gum-disease"
+      }
+    ],
+    "related": [
+      "encias-y-sangrado",
+      "prevencion-de-caries"
+    ]
+  },
+  {
+    "slug": "radiografias-dentales-preguntas-pacientes",
+    "area": "pacientes",
+    "title": "Radiografías dentales: preguntas antes de tomarlas",
+    "description": "Comprende por qué se solicitan imágenes y cómo conversar sobre estudios previos, necesidad y seguridad.",
+    "reviewedAt": "2026-12-04",
+    "sections": [
+      {
+        "title": "Qué puede aportar una imagen",
+        "paragraphs": [
+          "Una radiografía puede mostrar información que el examen visual no revela y ayudar a valorar dientes, hueso y estructuras cercanas. Su utilidad depende de la pregunta clínica. El odontólogo debe revisar tu historia, los síntomas y el examen antes de decidir si una imagen ayudará al diagnóstico o al plan. Una cita nueva no implica por sí sola que necesites repetir todas las radiografías.",
+          "Si conservas imágenes anteriores, pregunta cómo entregarlas de forma segura y si siguen siendo útiles para la decisión actual. Comunica qué estudios recuerdas haberte hecho y cualquier condición de salud pertinente. No hace falta que interpretes por tu cuenta una imagen para plantear dudas: pide que el profesional señale lo que observa y explique qué incertidumbre permanece."
+        ]
+      },
+      {
+        "title": "Preguntas sobre necesidad y seguridad",
+        "paragraphs": [
+          "Puedes preguntar qué decisión concreta ayudará a tomar la radiografía, qué tipo de imagen se propone y si hay un estudio previo que permita evitar una repetición. La frecuencia de las imágenes cambia con la edad, la salud oral, el riesgo y los síntomas; no existe un calendario idéntico para todos. Pregunta también cómo se limita la exposición y qué controles usa el servicio para obtener una imagen útil desde el primer intento.",
+          "Las recomendaciones profesionales actuales han cambiado algunas prácticas de protección, como el uso rutinario de delantales de plomo. Si te sorprende un procedimiento distinto al de una visita anterior, solicita una explicación y consulta qué exige la normativa del lugar. No rechaces ni solicites una radiografía solo por una regla general leída fuera de tu contexto clínico."
+        ]
+      },
+      {
+        "title": "Conserva el resultado y el plan",
+        "paragraphs": [
+          "Pide saber dónde quedarán guardadas las imágenes, cómo obtener una copia y a quién se enviarán. Pregunta cuándo te explicarán el resultado y cuál es el siguiente paso si la imagen no responde toda la pregunta clínica. Comparte los archivos únicamente por un canal que el servicio te indique para proteger tu información. Esta página es una ayuda para participar en la decisión, no una indicación individual de imagen diagnóstica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · X-rays para pacientes",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/x-rays"
+      },
+      {
+        "label": "ADA · Radiografías dentales y selección de pacientes",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+      }
+    ],
+    "related": [
+      "preparar-una-consulta-dental",
+      "entender-un-tratamiento-de-conductos"
+    ]
+  }
+]

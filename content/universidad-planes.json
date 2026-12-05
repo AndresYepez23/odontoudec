@@ -1,0 +1,26 @@
+[
+  {
+    "draft": true,
+    "slug": "verificar-programa-plan-estudios-unicartagena",
+    "area": "universidad",
+    "title": "Cómo verificar un programa y su plan de estudios en Unicartagena",
+    "description": "Compara la ficha de la Universidad, la malla de tu cohorte y el registro público del SNIES antes de decidir.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Empieza por la ficha del programa", "paragraphs": [
+        "En el catálogo oficial de pregrados busca el nombre completo del programa que te interesa. Abre su ficha y anota facultad, modalidad, sede, título y enlace al plan de estudios cuando esté disponible. Lee la fecha y el número de versión de la malla. Si hay varios planes, no elijas el más nuevo por intuición: pregunta a la coordinación cuál corresponde a la cohorte de ingreso que estás considerando.",
+        "Una ficha institucional describe la oferta del programa, pero la convocatoria de admisiones determina si recibe estudiantes en un periodo concreto. Verifica por separado requisitos, calendario y modalidad de la convocatoria. No uses un PDF de otra universidad ni una captura de redes como reemplazo del plan que publica la Facultad." ]},
+      {"title": "Comprueba el registro público", "paragraphs": [
+        "El SNIES del Ministerio de Educación ofrece una consulta pública de programas. Busca por nombre de institución y programa, y compara nivel académico, modalidad, lugar y estado. Su código ayuda a distinguir ofertas con nombres parecidos. La plataforma explica que un registro puede figurar activo o inactivo; para la admisión de nuevos estudiantes interesa confirmar el estado vigente, además de la convocatoria de la Universidad.",
+        "Si los datos de SNIES y de la ficha institucional no coinciden, anota los campos y fechas de consulta. Solicita aclaración al programa o a Admisiones antes de pagar una inscripción o planificar un traslado. No concluyas que un cambio de nombre, sede o plan es un error sin conocer la versión aplicable a tu cohorte." ]},
+      {"title": "Lee la malla como una secuencia", "paragraphs": [
+        "Marca asignaturas base, prácticas, requisitos previos y cursos que podrían exigir horarios o sedes diferentes. Calcula tu carga solo con créditos y reglas publicados para el plan correspondiente, no con una lista compartida en un grupo. Si ya estás matriculado y evalúas cambiar de programa, consulta homologación y transferencia por el procedimiento oficial; ninguna coincidencia de títulos garantiza reconocimiento automático. Guarda los enlaces y la fecha de revisión para volver a comprobar la oferta cuando se abra el siguiente periodo." ]}
+    ],
+    "sources": [
+      {"label": "Universidad de Cartagena · Oferta de pregrados", "url": "https://unicartagena.edu.co/pregrados"},
+      {"label": "Ministerio de Educación · Consulta de programas SNIES", "url": "https://snies.mineducacion.gov.co/portal/CONSULTAS-PUBLICAS/Consulta-Programas/"},
+      {"label": "SNIES · Preguntas frecuentes", "url": "https://snies.mineducacion.gov.co/portal/AYUDA/Preguntas-Frecuentes/"}
+    ],
+    "related": ["matricula-y-admisiones", "solicitudes-academicas", "comparar-posgrados-unicartagena"]
+  }
+]

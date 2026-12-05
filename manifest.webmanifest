@@ -2,7 +2,7 @@
   "id": "/",
   "name": "OdontoUdeC",
   "short_name": "OdontoUdeC",
-  "description": "Comunidad académica de estudiantes de Odontología de la Universidad de Cartagena.",
+  "description": "Guías, herramientas académicas y comunidad estudiantil de OdontoUdeC en Cartagena.",
   "lang": "es-CO",
   "dir": "ltr",
   "start_url": "/index.html",
@@ -62,6 +62,18 @@
       "name": "Academia",
       "short_name": "Academia",
       "url": "/academia.html",
+      "icons": [
+        {
+          "src": "/assets/pwa-icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Herramientas estudiantiles",
+      "short_name": "Herramientas",
+      "url": "/herramientas.html",
       "icons": [
         {
           "src": "/assets/pwa-icon.svg",
