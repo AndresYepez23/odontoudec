@@ -216,7 +216,29 @@ the uploader checked that `latest` was exactly the deployed version
 `5519f354-72f8-4b0d-b43f-93c536419c6c` immediately before upload.
 The deployment list still shows that old version at 100% traffic.
 
-Version URLs are currently disabled. Automatic approval review rejected
-enabling them because they would add a public URL for a Worker with production
-bindings. The staged version therefore has not received live HTTP testing and
-**must not be activated** until a safe test route is approved and exercised.
+Version URLs remained disabled. Automatic approval review rejected enabling
+them because they would add a public URL for a Worker with production bindings.
+The owner subsequently requested direct publication. The Worker version was
+therefore deployed to the existing domain, with the old version and KV kept for
+rollback.
+
+### Production activation
+
+Deployment `0892134d-66bc-4b6e-97a3-b4bedd9a24f3` now assigns 100% of
+`odontoudec-staging` traffic to version 13
+(`78ff1a22-738b-4610-9841-53311fc45128`). The domain health response is
+`ok`, reports 339 assets, seven configured secrets and release
+`expansion-2027-8457844`. A `curl` crawl checked all 220 indexable routes for
+HTTP 200, H1 and canonical, with no failures. Chromium loaded eight key routes
+at 390 and 1280 px without JavaScript errors or horizontal overflow. The
+SDK asset serves as JavaScript, `sitemap.xml` as XML, and missing routes return
+`404.html` with HTTP 404. Unauthenticated requests to the three server
+functions returned HTTP 401. No authenticated or database write flow was
+tested during activation. The market and editorial SQL migrations remain
+unapplied; their UI is still held from this release.
+
+Rollback: deploy version 12 `5519f354-72f8-4b0d-b43f-93c536419c6c` at
+100% to rebind the untouched original KV namespace
+`65c7a40b759a473891bb8c9fbba9b91c`. Check `/_cloudflare/health` for 85
+assets afterward. Do not delete either namespace until the later database
+activation is verified.
