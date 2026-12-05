@@ -2,6 +2,10 @@ import { createAdminHandler } from "./admin-api.js";
 import { createGiphyHandler } from "./giphy-config.js";
 import { createPosthogHandler } from "./posthog-analytics.js";
 
+// Change this identifier for every static release. It keeps Cache API entries
+// from an older KV namespace out of a newly deployed Worker version.
+const ASSET_CACHE_VERSION = "expansion-2027-8457844";
+
 function toEvent(request, body = null) {
   const url = new URL(request.url);
   return {
@@ -42,6 +46,28 @@ function cacheControlFor(key) {
   return "public, max-age=3600, s-maxage=86400";
 }
 
+function contentTypeFor(key, supplied) {
+  if (supplied && supplied !== "application/octet-stream") return supplied;
+  const extension = key.split(".").pop()?.toLowerCase();
+  const mime = {
+    html: "text/html; charset=utf-8",
+    css: "text/css; charset=utf-8",
+    js: "text/javascript; charset=utf-8",
+    mjs: "text/javascript; charset=utf-8",
+    json: "application/json; charset=utf-8",
+    webmanifest: "application/manifest+json; charset=utf-8",
+    xml: "application/xml; charset=utf-8",
+    txt: "text/plain; charset=utf-8",
+    svg: "image/svg+xml",
+    webp: "image/webp",
+    png: "image/png",
+    jpg: "image/jpeg",
+    jpeg: "image/jpeg",
+    pdf: "application/pdf"
+  };
+  return mime[extension] || "application/octet-stream";
+}
+
 function resolveAssetKeys(pathname) {
   if (pathname === "/") return ["index.html"];
   if (pathname === "/guias") return ["guias/index.html"];
@@ -66,7 +92,9 @@ async function serveStatic(request, env, ctx) {
   }
 
   const cache = caches.default;
-  const cacheKey = new Request(url.toString(), { method: "GET" });
+  const cacheUrl = new URL(url);
+  cacheUrl.searchParams.set("__odonto_release", ASSET_CACHE_VERSION);
+  const cacheKey = new Request(cacheUrl.toString(), { method: "GET" });
   const cached = await cache.match(cacheKey);
   if (cached) {
     return new Response(request.method === "HEAD" ? null : cached.body, {
@@ -82,7 +110,7 @@ async function serveStatic(request, env, ctx) {
     if (!asset || asset.value === null) continue;
 
     const headers = new Headers({
-      "Content-Type": asset.metadata?.contentType || "application/octet-stream",
+      "Content-Type": contentTypeFor(key, asset.metadata?.contentType),
       "Cache-Control": cacheControlFor(key),
       "X-Content-Type-Options": "nosniff",
       "Referrer-Policy": "strict-origin-when-cross-origin"
@@ -95,10 +123,11 @@ async function serveStatic(request, env, ctx) {
     return response;
   }
 
-  return new Response("Not Found", {
+  const notFound = await env.ODO_ASSETS.getWithMetadata("404.html", { type: "arrayBuffer" });
+  return new Response(request.method === "HEAD" ? null : notFound?.value ?? "Not Found", {
     status: 404,
     headers: {
-      "Content-Type": "text/plain; charset=utf-8",
+      "Content-Type": notFound?.value ? contentTypeFor("404.html", notFound.metadata?.contentType) : "text/plain; charset=utf-8",
       "Cache-Control": "no-store",
       "X-Content-Type-Options": "nosniff"
     }
@@ -122,9 +151,10 @@ export default {
         "POSTHOG_PERSONAL_API_KEY"
       ];
       const missingSecrets = requiredSecrets.filter((name) => !env[name]);
-      const [homePage, guidesPage] = await Promise.all([
+      const [homePage, guidesPage, release] = await Promise.all([
         env.ODO_ASSETS.get("index.html", { type: "arrayBuffer" }),
-        env.ODO_ASSETS.get("guias/index.html", { type: "arrayBuffer" })
+        env.ODO_ASSETS.get("guias/index.html", { type: "arrayBuffer" }),
+        env.ODO_ASSETS.get("_release.json", { type: "json" })
       ]);
       const assetsReady = Boolean(homePage && guidesPage);
       return json({
@@ -132,12 +162,12 @@ export default {
         platform: "Cloudflare Workers",
         storage: "Cloudflare Workers KV",
         status: assetsReady && missingSecrets.length === 0 ? "ok" : "degraded",
-        assets: { homePage: Boolean(homePage), guidesPage: Boolean(guidesPage), totalUploaded: 85 },
+        assets: { homePage: Boolean(homePage), guidesPage: Boolean(guidesPage), totalUploaded: release?.assetCount ?? null },
         configuredSecrets: requiredSecrets.length - missingSecrets.length,
         requiredSecrets: requiredSecrets.length,
         missingSecretCount: missingSecrets.length,
         functions: ["admin-api", "giphy-config", "posthog-analytics"],
-        version: "cloudflare-migration-2026-11-16"
+        version: ASSET_CACHE_VERSION
       });
     }
 

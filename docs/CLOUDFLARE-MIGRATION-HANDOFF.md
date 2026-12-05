@@ -166,12 +166,35 @@ node --test scripts/test-worker-editorial.mjs
 git diff --check
 ```
 
-Do not upload this branch directly to the production Worker. The expansion
-branch also introduces the editorial database migration and many static pages;
-they must be integrated and verified before release. The deployed KV assets
-still represent the 2026-11-16 snapshot (85 keys). Any eventual upload must
-retain the `ODO_ASSETS` binding and all seven existing secret bindings. A direct
-`PUT /workers/scripts/odontoudec-staging` activates a new version, so prepare
-and review a complete Worker version and static KV asset set first, then make
-an explicit release decision after database migration, admin flow, and browser
-checks pass.
+Do not use a direct `PUT /workers/scripts/odontoudec-staging`: that endpoint
+activates code immediately. The release uses the Versions endpoint without
+traffic, followed by a separate deployment. The current deployed KV namespace
+contains 85 keys and remains the rollback target. The new version must retain
+all seven secrets through explicit `inherit` bindings from the deployed version.
+
+## Static-first release prepared on 2026-12-05
+
+Supabase is on the Free plan with no verified database backup, so the three
+new SQL migrations remain unapplied. `survey-submissions` v6 and
+`patient-bank-intake` v8 are deployed and backward compatible with the present
+schema. Market and editorial UI stay unpublished until the schema and access
+tests are ready.
+
+`scripts/build-kv-release.mjs` builds a reviewable KV package from the clean
+expansion checkout. In `static-first` mode it preserves seven current pages or
+scripts that depend on backend rollout, and includes the other 331 public files.
+The package contains 338 values (about 6.84 MB) plus `_release.json`: 339 keys
+total. `scripts/verify-kv-release.mjs` checked the 220 sitemap routes, hashes,
+MIME types, exclusion list and 6,108 HTML/CSS/PWA links. Browser checks at 390
+and 1280 px loaded the mixed site without JavaScript errors, missing local
+assets or horizontal overflow. The Worker tests passed 9/9.
+
+The package was built from expansion commit `8457844`; Worker cache and release
+marker use `expansion-2027-8457844`. A new KV namespace must receive all 339
+keys; never overwrite the current namespace. Stage the Worker as a new version
+with `ODO_ASSETS` bound to that namespace, inherited secrets from version
+`5519f354-72f8-4b0d-b43f-93c536419c6c`, and zero production traffic.
+Check its health, index, sitemap, version URL, functions, 404, and critical
+mobile routes. Only then deploy it to the domain. Rollback deploys the old
+Worker version, which still binds the untouched old KV namespace. Database
+changes and their data require a separate backup and rollback plan.
