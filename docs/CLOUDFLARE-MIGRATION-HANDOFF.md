@@ -198,3 +198,25 @@ Check its health, index, sitemap, version URL, functions, 404, and critical
 mobile routes. Only then deploy it to the domain. Rollback deploys the old
 Worker version, which still binds the untouched old KV namespace. Database
 changes and their data require a separate backup and rollback plan.
+
+### Remote staging result
+
+The isolated namespace `ODONTOUDEC_STATIC_ASSETS_2027_8457844`
+(`e2010874a1034abf84372bfd93fe1626`) now contains all 339 expected keys.
+Cloudflare listed 339 keys and returned the correct release marker. SHA-256
+matches were checked after upload for `index.html`, `404.html`, `sitemap.xml`,
+the large PDF worker, and the preserved survey and admin script. The previous
+namespace `65c7a40b759a473891bb8c9fbba9b91c` was not modified.
+
+Worker version 13 (`78ff1a22-738b-4610-9841-53311fc45128`) was uploaded
+without a deployment. Its `ODO_ASSETS` binding points to the isolated namespace
+and all seven `secret_text` bindings were inherited from the preceding version.
+Cloudflare's Versions API accepted only `version_id: "latest"` for inheritance;
+the uploader checked that `latest` was exactly the deployed version
+`5519f354-72f8-4b0d-b43f-93c536419c6c` immediately before upload.
+The deployment list still shows that old version at 100% traffic.
+
+Version URLs are currently disabled. Automatic approval review rejected
+enabling them because they would add a public URL for a Worker with production
+bindings. The staged version therefore has not received live HTTP testing and
+**must not be activated** until a safe test route is approved and exercised.
