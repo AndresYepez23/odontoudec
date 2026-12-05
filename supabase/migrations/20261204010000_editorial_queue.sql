@@ -74,10 +74,12 @@ begin
 end;
 $$;
 
+drop trigger if exists editorial_enforce_revision_before_update on public.editorial_entries;
 create trigger editorial_enforce_revision_before_update
 before update on public.editorial_entries
 for each row execute function public.editorial_enforce_revision();
 
+drop trigger if exists editorial_record_revision_after_write on public.editorial_entries;
 create trigger editorial_record_revision_after_write
 after insert or update on public.editorial_entries
 for each row execute function public.editorial_record_revision();

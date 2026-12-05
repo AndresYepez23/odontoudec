@@ -62,8 +62,8 @@ export const marketAdminMarkup = `<header class="public-intro"><h1>Moderación d
 <section aria-labelledby="market-reports-title"><h2 id="market-reports-title">Reportes pendientes</h2><div id="market-reports-list" class="market-list"></div></section>
 </div>`;
 
-export const marketHead = '<link rel="stylesheet" href="/assets/market.css">\n<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>\n<script src="/assets/market.js" defer></script>';
-export const marketAdminHead = '<link rel="stylesheet" href="/assets/market.css">\n<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>\n<script src="/assets/market-admin.js" defer></script>';
+export const marketHead = '<link rel="stylesheet" href="/assets/market.css">\n<script src="/assets/vendor/supabase-js-2.120.0.js" defer></script>\n<script src="/assets/market.js" defer></script>';
+export const marketAdminHead = '<link rel="stylesheet" href="/assets/market.css">\n<script src="/assets/vendor/supabase-js-2.120.0.js" defer></script>\n<script src="/assets/market-admin.js" defer></script>';
 
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
   const { writeFileSync } = await import('node:fs');

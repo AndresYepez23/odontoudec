@@ -5,7 +5,7 @@ export const communityLibraryRoute = {
 };
 
 export const communityLibraryHead = `<link rel="stylesheet" href="/assets/community-library.css">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="/assets/vendor/supabase-js-2.120.0.js" defer></script>
 <script src="/assets/community-library.js" defer></script>`;
 
 export const communityLibraryBody = `<header class="public-intro">

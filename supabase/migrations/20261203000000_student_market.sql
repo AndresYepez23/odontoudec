@@ -53,6 +53,10 @@ alter table public.market_listings enable row level security;
 alter table public.market_favorites enable row level security;
 alter table public.market_reports enable row level security;
 
+-- Policies and the moderation UI call this function as authenticated. Earlier
+-- migrations revoked PUBLIC access, so grant this role explicitly.
+grant execute on function public.is_admin() to authenticated;
+
 revoke all on public.market_listings, public.market_favorites, public.market_reports from public, anon, authenticated;
 grant select on public.market_listings to anon, authenticated;
 grant insert (seller_id, title, description, category, price_cop) on public.market_listings to authenticated;
