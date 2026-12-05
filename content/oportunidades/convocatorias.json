@@ -141,5 +141,48 @@
     "location": "Alemania u otros destinos, según programa",
     "url": "https://www.daad.co/es/becas/buscador-de-becas/",
     "verified": "2026-12-04"
+  },
+  {
+    "id": "maestrias-erasmus-mundus",
+    "title": "Catálogo de maestrías Erasmus Mundus",
+    "type": "becas",
+    "organizer": "Comisión Europea · Erasmus+",
+    "description": "Canal para explorar maestrías conjuntas y sus sitios de postulación; cada programa define requisitos y fechas.",
+    "requirements": "Consulta nivel de estudios, idioma, admisión y disponibilidad de beca en la edición del programa concreto.",
+    "location": "Varios países, según programa",
+    "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+    "verified": "2026-12-05"
+  },
+  {
+    "id": "credito-beca-colfuturo",
+    "title": "Programa Crédito Beca de COLFUTURO",
+    "type": "financiacion",
+    "organizer": "COLFUTURO",
+    "description": "Canal para consultar convocatorias de financiación de posgrado en el exterior. Una parte del apoyo constituye crédito.",
+    "requirements": "Revisa reglamento de la promoción, programa elegible, obligaciones, costos y condiciones de eventual condonación.",
+    "location": "Estudios en el exterior",
+    "url": "https://www.colfuturo.org/programas/credito-beca/informacion-general",
+    "verified": "2026-12-05"
+  },
+  {
+    "id": "becas-oea",
+    "title": "Becas y alianzas educativas de la OEA",
+    "type": "becas",
+    "organizer": "Organización de los Estados Americanos",
+    "description": "Portal de programas académicos y alianzas con instituciones; cada oferta tiene cobertura y condiciones propias.",
+    "requirements": "Comprueba nacionalidad, nivel de estudios, entidad receptora, financiación y plazo de la edición vigente.",
+    "url": "https://www.oas.org/es/becas/",
+    "verified": "2026-12-05"
+  },
+  {
+    "id": "agencia-publica-empleo-sena",
+    "title": "Agencia Pública de Empleo del SENA",
+    "type": "empleo",
+    "organizer": "Servicio Nacional de Aprendizaje (SENA)",
+    "description": "Canal institucional para buscar vacantes y orientación laboral; la disponibilidad depende de cada empleador.",
+    "requirements": "Verifica funciones, perfil, ciudad y proceso de selección antes de postularte. No pagues intermediarios.",
+    "location": "Colombia, según vacante",
+    "url": "https://www.sena.edu.co/empleabilidad/busque-empleo",
+    "verified": "2026-12-05"
   }
 ]

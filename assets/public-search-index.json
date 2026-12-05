@@ -265,6 +265,11 @@
     "description": "Ordena modalidad, plan de estudios, requisitos y costos antes de solicitar información de una cohorte."
   },
   {
+    "path": "/lectura-comparar-programa-credito-beca-colfuturo.html",
+    "title": "Cómo comparar el programa Crédito Beca de COLFUTURO",
+    "description": "Lee el reglamento de tu promoción y separa crédito, condonación, costos y obligaciones antes de aplicar."
+  },
+  {
     "path": "/lectura-comprobar-correcciones-retractaciones-articulo.html",
     "title": "Cómo comprobar correcciones y retractaciones de un artículo",
     "description": "Verifica el estado editorial de una publicación antes de citarla en trabajos o materiales de salud."
@@ -273,6 +278,11 @@
     "path": "/lectura-consultar-becas-daad-colombia.html",
     "title": "Cómo consultar becas DAAD desde Colombia",
     "description": "Usa el buscador oficial para comparar destino, nivel de estudios, idioma, cobertura y plazos."
+  },
+  {
+    "path": "/lectura-consultar-becas-oea-programa.html",
+    "title": "Cómo consultar becas y alianzas educativas de la OEA",
+    "description": "Distingue programas académicos de alianzas y confirma elegibilidad, cobertura y canal del país."
   },
   {
     "path": "/lectura-convocatorias-culturales-ipcc.html",
@@ -383,6 +393,11 @@
     "path": "/lectura-explorar-formacion-virtual-simaextension.html",
     "title": "Cómo evaluar un curso virtual de SIMA Extensión",
     "description": "Compara objetivos, requisitos y reconocimiento de un curso antes de incorporarlo a tu plan de estudio."
+  },
+  {
+    "path": "/lectura-explorar-maestrias-erasmus-mundus.html",
+    "title": "Cómo explorar maestrías conjuntas Erasmus Mundus",
+    "description": "Compara programas del catálogo y comprueba en cada universidad requisitos, beca y calendario propio."
   },
   {
     "path": "/lectura-explorar-produccion-academica-openalex.html",
@@ -683,6 +698,11 @@
     "path": "/lectura-ubicar-barrio-cartagena-tramites.html",
     "title": "Cómo verificar barrio y localidad para un trámite en Cartagena",
     "description": "Consulta los datos abiertos y el visor distrital antes de registrar una dirección en un formulario."
+  },
+  {
+    "path": "/lectura-usar-agencia-publica-empleo-sena.html",
+    "title": "Cómo usar la Agencia Pública de Empleo del SENA",
+    "description": "Busca vacantes por perfil, verifica al empleador y sigue los cambios del portal oficial sin pagar intermediarios."
   },
   {
     "path": "/lectura-usar-datos-abiertos-cartagena-proyecto.html",

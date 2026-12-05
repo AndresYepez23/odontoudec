@@ -51,7 +51,7 @@
 <p>Los canales oficiales reúnen oportunidades con fechas propias. Consulta la fuente para confirmar cupos y cambios de cronograma.</p>
 <form id="opportunity-filters" class="public-search" role="search" aria-label="Filtrar oportunidades" hidden>
 <label>Buscar oportunidades<input type="search" name="q" maxlength="120" placeholder="Nombre, organizador o tema"></label>
-<label>Tipo <select name="type"><option value="">Todos</option><option value="becas">Becas</option><option value="financiacion">Financiación educativa</option><option value="practicas">Prácticas</option><option value="formacion">Formación</option><option value="investigacion">Investigación</option><option value="cultura">Cultura</option><option value="voluntariado">Voluntariado</option></select></label>
+<label>Tipo <select name="type"><option value="">Todos</option><option value="becas">Becas</option><option value="financiacion">Financiación educativa</option><option value="practicas">Prácticas</option><option value="formacion">Formación</option><option value="investigacion">Investigación</option><option value="cultura">Cultura</option><option value="voluntariado">Voluntariado</option><option value="empleo">Empleo</option></select></label>
 <label>Estado <select name="state"><option value="">Todos</option><option value="vigente">Vigente según cronograma</option><option value="proxima">Próxima</option><option value="confirmar">Disponibilidad por confirmar</option><option value="cerrada">Cerrada</option><option value="canal">Canal oficial</option></select></label>
 <label class="opportunity-saved-filter"><input type="checkbox" name="saved"> Guardadas en este navegador</label>
 <button type="reset">Limpiar filtros</button>
@@ -276,11 +276,87 @@
 
 <button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Buscador de becas DAAD Colombia" hidden>Guardar</button>
 </article>
+</li>
+<li data-opportunity data-type="becas" data-state="canal" data-opening="" data-closing="" data-id="maestrias-erasmus-mundus" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Becas</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Catálogo de maestrías Erasmus Mundus</h3>
+<p>Canal para explorar maestrías conjuntas y sus sitios de postulación; cada programa define requisitos y fechas.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Comisión Europea · Erasmus+</dd></div>
+<div><dt>Requisitos</dt><dd>Consulta nivel de estudios, idioma, admisión y disponibilidad de beca en la edición del programa concreto.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Varios países, según programa</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters">Fuente oficial<span class="opportunity-sr"> de Catálogo de maestrías Erasmus Mundus</span></a>
+<span>Verificada el <time datetime="2026-12-05">5 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Catálogo de maestrías Erasmus Mundus" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="financiacion" data-state="canal" data-opening="" data-closing="" data-id="credito-beca-colfuturo" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Financiación educativa</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Programa Crédito Beca de COLFUTURO</h3>
+<p>Canal para consultar convocatorias de financiación de posgrado en el exterior. Una parte del apoyo constituye crédito.</p>
+<dl>
+<div><dt>Organiza</dt><dd>COLFUTURO</dd></div>
+<div><dt>Requisitos</dt><dd>Revisa reglamento de la promoción, programa elegible, obligaciones, costos y condiciones de eventual condonación.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Estudios en el exterior</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://www.colfuturo.org/programas/credito-beca/informacion-general">Fuente oficial<span class="opportunity-sr"> de Programa Crédito Beca de COLFUTURO</span></a>
+<span>Verificada el <time datetime="2026-12-05">5 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Programa Crédito Beca de COLFUTURO" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="becas" data-state="canal" data-opening="" data-closing="" data-id="becas-oea" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Becas</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Becas y alianzas educativas de la OEA</h3>
+<p>Portal de programas académicos y alianzas con instituciones; cada oferta tiene cobertura y condiciones propias.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Organización de los Estados Americanos</dd></div>
+<div><dt>Requisitos</dt><dd>Comprueba nacionalidad, nivel de estudios, entidad receptora, financiación y plazo de la edición vigente.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+
+</dl>
+<p class="opportunity-source"><a href="https://www.oas.org/es/becas/">Fuente oficial<span class="opportunity-sr"> de Becas y alianzas educativas de la OEA</span></a>
+<span>Verificada el <time datetime="2026-12-05">5 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Becas y alianzas educativas de la OEA" hidden>Guardar</button>
+</article>
+</li>
+<li data-opportunity data-type="empleo" data-state="canal" data-opening="" data-closing="" data-id="agencia-publica-empleo-sena" data-deadline="" data-confirm="false">
+<article>
+<p class="opportunity-label"><span>Empleo</span> · <span data-opportunity-state>Canal oficial</span></p>
+<h3>Agencia Pública de Empleo del SENA</h3>
+<p>Canal institucional para buscar vacantes y orientación laboral; la disponibilidad depende de cada empleador.</p>
+<dl>
+<div><dt>Organiza</dt><dd>Servicio Nacional de Aprendizaje (SENA)</dd></div>
+<div><dt>Requisitos</dt><dd>Verifica funciones, perfil, ciudad y proceso de selección antes de postularte. No pagues intermediarios.</dd></div>
+<div><dt>Cierre de inscripciones</dt><dd>Según cada convocatoria</dd></div>
+
+<div><dt>Ubicación</dt><dd>Colombia, según vacante</dd></div>
+</dl>
+<p class="opportunity-source"><a href="https://www.sena.edu.co/empleabilidad/busque-empleo">Fuente oficial<span class="opportunity-sr"> de Agencia Pública de Empleo del SENA</span></a>
+<span>Verificada el <time datetime="2026-12-05">5 de diciembre de 2026</time></span></p>
+
+<button type="button" data-opportunity-save aria-pressed="false" aria-label="Guardar Agencia Pública de Empleo del SENA" hidden>Guardar</button>
+</article>
 </li></ul>
 </section><h2>Guías para postularte</h2><ul class="public-list"><li><h3><a href="/lectura-becas-icetex-en-el-exterior.html">Cómo comparar becas para estudiar en el exterior en ICETEX</a></h3><p>Revisa las bases, calcula los gastos por cubrir y prepara la postulación en el canal oficial.</p></li>
 <li><h3><a href="/lectura-cursos-cortos-sena.html">Cómo encontrar cursos cortos del SENA en Betowa</a></h3><p>Consulta la oferta oficial del SENA y evalúa modalidad, duración y requisitos antes de inscribirte.</p></li>
 <li><h3><a href="/lectura-semilleros-de-investigacion-unicartagena.html">Cómo acercarte a un semillero de investigación en Unicartagena</a></h3><p>Encuentra grupos y semilleros desde Adaggio y prepara una consulta para confirmar si reciben estudiantes.</p></li>
 <li><h3><a href="/lectura-convocatorias-culturales-ipcc.html">Cómo consultar convocatorias culturales del IPCC</a></h3><p>Revisa el portal oficial del IPCC y organiza documentos, presupuesto y plazos para una convocatoria cultural.</p></li>
+<li><h3><a href="/lectura-explorar-maestrias-erasmus-mundus.html">Cómo explorar maestrías conjuntas Erasmus Mundus</a></h3><p>Compara programas del catálogo y comprueba en cada universidad requisitos, beca y calendario propio.</p></li>
+<li><h3><a href="/lectura-comparar-programa-credito-beca-colfuturo.html">Cómo comparar el programa Crédito Beca de COLFUTURO</a></h3><p>Lee el reglamento de tu promoción y separa crédito, condonación, costos y obligaciones antes de aplicar.</p></li>
+<li><h3><a href="/lectura-consultar-becas-oea-programa.html">Cómo consultar becas y alianzas educativas de la OEA</a></h3><p>Distingue programas académicos de alianzas y confirma elegibilidad, cobertura y canal del país.</p></li>
+<li><h3><a href="/lectura-usar-agencia-publica-empleo-sena.html">Cómo usar la Agencia Pública de Empleo del SENA</a></h3><p>Busca vacantes por perfil, verifica al empleador y sigue los cambios del portal oficial sin pagar intermediarios.</p></li>
 <li><h3><a href="/lectura-explorar-programas-fulbright-colombia.html">Cómo explorar programas Fulbright para colombianos</a></h3><p>Distingue programas, estado de convocatoria y condiciones de postulación antes de preparar documentos.</p></li>
 <li><h3><a href="/lectura-preparar-convocatoria-minciencias.html">Cómo preparar una convocatoria de Minciencias</a></h3><p>Localiza los términos y verifica quién puede postular antes de construir una propuesta de investigación.</p></li>
 <li><h3><a href="/lectura-buscar-voluntariado-naciones-unidas.html">Cómo buscar voluntariado en Naciones Unidas</a></h3><p>Compara asignaciones en línea y presenciales por requisitos, dedicación, idioma y condiciones.</p></li>

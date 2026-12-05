@@ -7,7 +7,7 @@ const sourcesFile = new URL('../content/oportunidades/convocatorias.json', impor
 const types = {
   becas: 'Becas', financiacion: 'Financiación educativa', practicas: 'Prácticas',
   formacion: 'Formación', investigacion: 'Investigación', cultura: 'Cultura',
-  voluntariado: 'Voluntariado'
+  voluntariado: 'Voluntariado', empleo: 'Empleo'
 };
 
 const states = {
