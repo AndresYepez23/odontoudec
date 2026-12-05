@@ -37,7 +37,11 @@
         "url": "https://www.universounicartagena.co/2026/11/conoce-el-calendario-academico-de-unicartagena-2027-1.html?m=1"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "preparar-induccion-primer-semestre-unicartagena",
+      "matricula-y-admisiones"
+    ]
   },
   {
     "slug": "matricula-y-admisiones",
@@ -77,7 +81,11 @@
         "url": "https://tickets.unicartagena.edu.co/admisiones/upload/open.php"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "calendario-academico-2027-1",
+      "solicitudes-academicas"
+    ]
   },
   {
     "slug": "solicitudes-academicas",
@@ -117,7 +125,11 @@
         "url": "https://www.universounicartagena.co/2026/11/conoce-el-calendario-academico-de-unicartagena-2027-1.html?m=1"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "pedir-certificado-academico-unicartagena",
+      "solicitar-soporte-admisiones-unicartagena"
+    ]
   },
   {
     "slug": "bases-de-datos-biblioteca",
@@ -153,7 +165,11 @@
         "url": "https://bdmenu.unicartagenaproxy.elogim.com/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "usar-sima-aulas-virtuales-unicartagena",
+      "explorar-semilleros-investigacion-unicartagena"
+    ]
   },
   {
     "slug": "carne-estudiantil",
@@ -189,7 +205,11 @@
         "url": "https://academico.unicartagena.edu.co/solicitar_carnet_estudiantil?tab=solicitar"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "pedir-certificado-academico-unicartagena",
+      "reportar-problema-acceso-sistemas-unicartagena"
+    ]
   },
   {
     "slug": "transcaribe-para-estudiantes",
@@ -229,7 +249,12 @@
         "url": "https://transcaribe.gov.co/index.php/preguntas-y-respuestas-frecuentes/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "verificar-recargas-tarjeta-transcaribe",
+      "desvios-transcaribe-clases-cartagena",
+      "transcaribe-accesibilidad-movilidad-reducida"
+    ]
   },
   {
     "slug": "bibliotecas-publicas-para-estudiar",
@@ -265,7 +290,11 @@
         "url": "https://datosabiertos.cartagena.gov.co/dataset/listado-de-bibliotecas-distritales-y-comunitarias"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "encontrar-talleres-bibliotecas-cartagena",
+      "wifi-publico-cartagena-estudiar"
+    ]
   },
   {
     "slug": "presupuesto-de-transporte-estudiantil",
@@ -305,7 +334,11 @@
         "url": "https://transcaribe.gov.co/index.php/preguntas-y-respuestas-frecuentes/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "transcaribe-para-estudiantes",
+      "presupuesto-primer-mes-cartagena"
+    ]
   },
   {
     "slug": "becas-icetex-en-el-exterior",
@@ -341,7 +374,11 @@
         "url": "https://web.icetex.gov.co/es/becas/becas-para-estudios-en-el-exterior/becas-vigentes"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "comparar-programa-credito-beca-colfuturo",
+      "explorar-maestrias-erasmus-mundus"
+    ]
   },
   {
     "slug": "cursos-cortos-sena",
@@ -377,7 +414,11 @@
         "url": "https://betowa.sena.edu.co/oferta"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "usar-agencia-publica-empleo-sena",
+      "preparar-convocatoria-minciencias"
+    ]
   },
   {
     "slug": "anatomia-del-diente",
@@ -417,7 +458,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK279619/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "histologia-esmalte-dentina-cemento",
+      "anatomia-pulpar-endodoncia"
+    ]
   },
   {
     "slug": "odontogenesis-para-estudiar",
@@ -461,7 +506,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK538475/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "embriologia-odontogenesis-etapas",
+      "histologia-esmalte-dentina-cemento"
+    ]
   },
   {
     "slug": "periodonto-ubicacion-y-funcion",
@@ -501,7 +550,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK570590/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "periodoncia-tejidos-soporte",
+      "histologia-esmalte-dentina-cemento"
+    ]
   },
   {
     "slug": "biofilm-y-cariologia-basica",
@@ -545,7 +598,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "microbiologia-biofilm-oral",
+      "fluor-remineralizacion-esmalte-estudio"
+    ]
   },
   {
     "slug": "prevencion-de-caries",
@@ -585,7 +642,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "limpieza-dental-profesional-que-preguntar",
+      "boca-seca-y-saliva"
+    ]
   },
   {
     "slug": "buscar-evidencia-en-pubmed",
@@ -621,7 +682,11 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "biofilm-y-cariologia-basica",
+      "epidemiologia-salud-oral"
+    ]
   },
   {
     "slug": "semilleros-de-investigacion-unicartagena",
@@ -657,7 +722,11 @@
         "url": "https://adaggio.unicartagena.edu.co/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "preparar-convocatoria-minciencias",
+      "explorar-programas-fulbright-colombia"
+    ]
   },
   {
     "slug": "convocatorias-culturales-ipcc",
@@ -693,7 +762,11 @@
         "url": "https://convocatorias.ipcc.gov.co/"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "buscar-voluntariado-naciones-unidas",
+      "explorar-programas-fulbright-colombia"
+    ]
   },
   {
     "slug": "encias-y-sangrado",
@@ -733,7 +806,11 @@
         "url": "https://www.who.int/es/news-room/fact-sheets/detail/oral-health"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "limpieza-dental-profesional-que-preguntar",
+      "preparar-una-consulta-dental"
+    ]
   },
   {
     "slug": "boca-seca-y-saliva",
@@ -773,7 +850,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "salud-oral-personas-mayores-cuidados",
+      "preparar-una-consulta-dental"
+    ]
   },
   {
     "slug": "preparar-una-consulta-dental",
@@ -817,6 +898,10 @@
         "url": "https://www.mouthhealthy.org/dental-care/questions-about-going-to-the-dentist"
       }
     ],
-    "reviewedAt": "2026-12-05"
+    "reviewedAt": "2026-12-05",
+    "related": [
+      "radiografias-dentales-preguntas-pacientes",
+      "cambios-boca-cuando-consultar"
+    ]
   }
 ]

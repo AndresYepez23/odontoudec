@@ -32,7 +32,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "bibliotecas-publicas-para-estudiar",
+      "encontrar-talleres-bibliotecas-cartagena"
+    ]
   },
   {
     "slug": "elegir-habitacion-cartagena-estudiantes",
@@ -75,7 +79,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "presupuesto-primer-mes-cartagena",
+      "ubicar-barrio-cartagena-tramites"
+    ]
   },
   {
     "slug": "presupuesto-primer-mes-cartagena",
@@ -114,7 +122,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "elegir-habitacion-cartagena-estudiantes",
+      "presupuesto-de-transporte-estudiantil"
+    ]
   },
   {
     "slug": "empleo-estudiantil-cartagena-busqueda",
@@ -149,7 +161,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "presupuesto-primer-mes-cartagena",
+      "usar-datos-abiertos-cartagena-proyecto"
+    ]
   },
   {
     "slug": "agenda-cultural-cartagena-estudiantes",
@@ -188,7 +204,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "encontrar-talleres-bibliotecas-cartagena",
+      "visitar-museos-cartagena-como-estudiante"
+    ]
   },
   {
     "slug": "deporte-recreacion-ider-cartagena",
@@ -227,7 +247,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "agenda-cultural-cartagena-estudiantes",
+      "transcaribe-para-estudiantes"
+    ]
   },
   {
     "slug": "transcaribe-accesibilidad-movilidad-reducida",
@@ -266,7 +290,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "transcaribe-para-estudiantes",
+      "desvios-transcaribe-clases-cartagena"
+    ]
   },
   {
     "slug": "desvios-transcaribe-clases-cartagena",
@@ -309,7 +337,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "transcaribe-para-estudiantes",
+      "lluvia-cartagena-camino-universidad"
+    ]
   },
   {
     "slug": "lluvia-cartagena-camino-universidad",
@@ -352,7 +384,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "desvios-transcaribe-clases-cartagena",
+      "presupuesto-de-transporte-estudiantil"
+    ]
   },
   {
     "slug": "ubicar-barrio-cartagena-tramites",
@@ -391,7 +427,11 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "elegir-habitacion-cartagena-estudiantes",
+      "usar-carpeta-cartagena-tramites"
+    ]
   },
   {
     "slug": "peticion-servicio-distrital-cartagena",
@@ -426,6 +466,10 @@
       }
     ],
     "area": "cartagena",
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "usar-carpeta-cartagena-tramites",
+      "agendar-atencion-distrital-cartagena"
+    ]
   }
 ]

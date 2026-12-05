@@ -8,7 +8,8 @@
 .site-shell-header .brand,.site-shell-header .ou-space-brand{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;color:var(--ou-purple);font-size:1.08rem;font-weight:850;letter-spacing:-.025em;text-decoration:none}
 .site-shell-header .brand>img,.site-shell-header .brand-mark img,.site-shell-header .ou-space-logo{width:42px;height:42px;max-width:42px;flex:0 0 42px;object-fit:contain;background:#fff;border-radius:11px;padding:2px}
 .site-shell-header .brandmark{color:var(--ou-purple)}
-.site-shell-header .brand>span>span,.site-shell-header .brandmark span,.site-shell-header .ou-space-brand-name strong span{color:#a77b10}
+.site-shell-header .brand>span{color:var(--ou-purple)}
+.site-shell-header .brand>span>span,.site-shell-header .brandmark span,.site-shell-header .ou-space-brand-name strong span{color:#75570c}
 .site-shell-header .navlinks,.site-shell-header .site-nav,.site-shell-header .ou-space-nav{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap;min-width:0}
 .site-shell-header .navlinks a,.site-shell-header .site-nav a,.site-shell-header .ou-space-nav a{display:inline-flex;align-items:center;padding:8px 10px;border-radius:10px;color:#594b64;text-decoration:none;font-size:.84rem;font-weight:720;white-space:nowrap;transition:background .16s ease,color .16s ease}
 .site-shell-header .navlinks a:hover,.site-shell-header .site-nav a:hover,.site-shell-header .ou-space-nav a:hover,.site-shell-header .navlinks a:focus-visible,.site-shell-header .site-nav a:focus-visible,.site-shell-header .ou-space-nav a:focus-visible{background:var(--ou-purple-soft);color:var(--ou-purple);outline:2px solid transparent}

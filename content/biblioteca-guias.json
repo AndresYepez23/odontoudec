@@ -37,6 +37,10 @@
         "label": "EQUATOR Network · Biblioteca de guías de reporte",
         "url": "https://www.equator-network.org/library/"
       }
+    ],
+    "related": [
+      "evaluar-riesgo-sesgo-ensayo",
+      "interpretar-certeza-evidencia-grade"
     ]
   },
   {
@@ -77,6 +81,10 @@
         "label": "Zotero · Detección de duplicados",
         "url": "https://www.zotero.org/support/duplicate_detection"
       }
+    ],
+    "related": [
+      "verificar-doi-metadatos-crossref",
+      "citar-conjuntos-datos-investigacion"
     ]
   },
   {
@@ -121,6 +129,10 @@
         "label": "Universidad de Cartagena · Portal de bases de datos",
         "url": "https://bdmenu.unicartagenaproxy.elogim.com/"
       }
+    ],
+    "related": [
+      "encontrar-texto-completo-pmc",
+      "buscar-literatura-latinoamericana-scielo"
     ]
   }
 ]

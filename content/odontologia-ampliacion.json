@@ -44,7 +44,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK572055/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "anatomia-del-diente",
+      "mucosa-oral-histologia-comparada"
+    ]
   },
   {
     "slug": "embriologia-odontogenesis-etapas",
@@ -91,7 +95,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK560515/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "odontogenesis-para-estudiar",
+      "histologia-esmalte-dentina-cemento"
+    ]
   },
   {
     "slug": "saliva-y-funciones-orales",
@@ -142,7 +150,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-boca-seca"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "biofilm-y-cariologia-basica",
+      "fluor-remineralizacion-esmalte-estudio"
+    ]
   },
   {
     "slug": "microbiologia-biofilm-oral",
@@ -189,7 +201,11 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/37364551/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "biofilm-y-cariologia-basica",
+      "riesgo-caries-factores-protectores"
+    ]
   },
   {
     "slug": "materiales-restauradores-comparacion",
@@ -236,7 +252,11 @@
         "url": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-direct-restorations/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "biofilm-y-cariologia-basica",
+      "histologia-esmalte-dentina-cemento"
+    ]
   },
   {
     "slug": "anatomia-pulpar-endodoncia",
@@ -283,7 +303,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK537112/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "anatomia-del-diente",
+      "histologia-esmalte-dentina-cemento"
+    ]
   },
   {
     "slug": "periodoncia-tejidos-soporte",
@@ -330,7 +354,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "periodonto-ubicacion-y-funcion",
+      "microbiologia-biofilm-oral"
+    ]
   },
   {
     "slug": "radiologia-odontologica-seguridad",
@@ -377,7 +405,11 @@
         "url": "https://www.iaea.org/publications/14720/radiation-protection-in-dental-radiology"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "radiografia-dental-calidad-imagen-estudio",
+      "patologia-oral-describir-lesiones"
+    ]
   },
   {
     "slug": "patologia-oral-describir-lesiones",
@@ -424,7 +456,11 @@
         "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/cancer-oral"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "guia-cancer-oral-ada-lectura-critica",
+      "radiologia-odontologica-seguridad"
+    ]
   },
   {
     "slug": "ortodoncia-oclusion-rasgos",
@@ -471,7 +507,11 @@
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK592395/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "oclusion-contactos-movimientos-mandibulares",
+      "musculos-masticacion-mapa-funcional"
+    ]
   },
   {
     "slug": "odontopediatria-denticion-desarrollo",
@@ -518,7 +558,11 @@
         "url": "https://www.aapd.org/research/oral-health-policies--recommendations/management-of-the-developing-dentition-and-occlusion-in-pediatric-dentistry/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "embriologia-odontogenesis-etapas",
+      "sellantes-fosas-fisuras-evidencia"
+    ]
   },
   {
     "slug": "bioseguridad-atencion-odontologica",
@@ -569,7 +613,11 @@
         "url": "https://www.cdc.gov/dental-infection-control/hcp/summary/sterilization-disinfection.html"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "esterilizacion-odontologica-monitoreo-conceptos",
+      "higiene-manos-guantes-atencion-dental"
+    ]
   },
   {
     "slug": "epidemiologia-salud-oral",
@@ -620,7 +668,11 @@
         "url": "https://www.who.int/teams/noncommunicable-diseases/surveillance/data/oral-health-profiles"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "encuestas-salud-bucal-interpretar-indicadores",
+      "plan-mundial-salud-oral-2030"
+    ]
   },
   {
     "slug": "odontologia-digital-escaneo-intraoral",
@@ -667,7 +719,11 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/39561342/"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "radiografia-dental-calidad-imagen-estudio",
+      "materiales-restauradores-comparacion"
+    ]
   },
   {
     "slug": "farmacologia-antibioticos-odontologia",
@@ -714,6 +770,10 @@
         "url": "https://www.ada.org/resources/ada-library/oral-health-topics/antibiotic-stewardship"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "bioseguridad-atencion-odontologica",
+      "buscar-evidencia-en-pubmed"
+    ]
   }
 ]

@@ -27,6 +27,7 @@ const areas = {
   odontologia: ['Guías de odontología', 'Temas de estudio y recursos para complementar lo que aprendes en la Academia de OdontoUdeC.'],
   oportunidades: ['Oportunidades para estudiantes', 'Consulta becas, prácticas, formación y convocatorias con sus fuentes, fechas verificadas y guías de postulación.'],
   pacientes: ['Salud oral para pacientes', 'Información educativa para preparar una consulta odontológica y entender conceptos de salud oral.'],
+  comunidad: ['Comunidad estudiantil', 'Participa con cuidado en grupos de estudio, recursos y conversaciones de OdontoUdeC.'],
   biblioteca: [libraryRoute.title, libraryRoute.description],
   actualidad: ['Actualidad universitaria', 'Canales para consultar avisos de la Universidad de Cartagena y novedades que afectan la vida estudiantil.']
 };
@@ -66,7 +67,12 @@ for (const file of readdirSync(new URL('content/', root)).filter(file => file.en
     assert(/^\d{4}-\d{2}-\d{2}$/.test(reviewedAt) && Number.isFinite(Date.parse(reviewedAt)), `Fecha inválida: ${slug}`);
     assert(sections.every(section => section.title?.trim() && section.paragraphs?.length && section.paragraphs.every(p => p.trim())),
       `Sección vacía: ${slug}`);
+    const words = sections.flatMap(section => section.paragraphs).join(' ').match(/[\p{L}\p{N}]+/gu)?.length || 0;
+    assert(words >= 200, `Guía demasiado breve (${words} palabras): ${slug}`);
     assert(sources.every(source => source.label?.trim() && new URL(source.url).protocol === 'https:'), `Fuente inválida: ${slug}`);
+    assert(new Set(sources.map(source => source.url)).size === sources.length, `Fuentes repetidas: ${slug}`);
+    assert(Array.isArray(item.related) && item.related.length >= 1 && item.related.length <= 3,
+      `La guía necesita lecturas relacionadas curadas: ${slug}`);
     if (area === 'actualidad') {
       assert(typeof item.authorName === 'string' && item.authorName.trim().length >= 4 && item.authorName.length <= 100,
         `La noticia necesita autoría real: ${slug}`);
@@ -99,6 +105,12 @@ const supplemental = {
     { path: '/#agenda', title: 'Agenda académica', description: 'Revisa el calendario que comparte la comunidad estudiantil.' },
     { path: 'https://www.unicartagena.edu.co/', title: 'Universidad de Cartagena', description: 'Consulta el portal oficial de la Universidad para verificar anuncios y comunicados.' },
     { path: 'https://www.cartagena.gov.co/', title: 'Alcaldía de Cartagena', description: 'Consulta los canales distritales para novedades de la ciudad.' }
+  ],
+  comunidad: [
+    { path: '/grupos-estudio.html', title: 'Grupos de estudio', description: 'Encuentra o crea un grupo con tu cuenta y acuerda objetivos y reglas de participación.' },
+    { path: '/mensajes.html', title: 'Mensajes privados', description: 'Continúa conversaciones de tu cuenta sin publicar información personal en espacios abiertos.' },
+    { path: '/biblioteca-comunidad.html', title: 'Recursos de la comunidad', description: 'Consulta aportes ya publicados y guarda recursos en tu cuenta cuando tengas sesión.' },
+    { path: '/#comunidad', title: 'Espacio comunitario en la portada', description: 'Accede a los módulos de participación existentes desde la página de inicio.' }
   ]
 };
 
@@ -126,6 +138,14 @@ for (const [area, [title, description]] of Object.entries(areas)) {
     add({ path: areaPath(area), title, description }, intro(title, description) +
       (published.length ? `<h2>Noticias publicadas</h2>${byCategory}` : '<p>Las noticias están en revisión editorial. Consulta los canales oficiales para información reciente.</p>') +
       '<h2>Canales para verificar avisos</h2>' + list(supplemental.actualidad));
+    continue;
+  }
+  if (area === 'comunidad') {
+    const communityGuides = guides.filter(guide => guide.area === area);
+    add({ path: areaPath(area), title, description }, intro(title, description) +
+      '<p>Los espacios participativos pueden requerir una cuenta. Antes de compartir datos de otras personas, revisa las normas y la privacidad de cada módulo.</p>' +
+      '<h2>Espacios de participación</h2>' + list(supplemental.comunidad) +
+      (communityGuides.length ? '<h2>Guías para participar con cuidado</h2>' + list(communityGuides) : ''));
     continue;
   }
   const programs = items.filter(item => item.slug?.startsWith('programa-'));

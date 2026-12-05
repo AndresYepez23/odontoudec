@@ -3,7 +3,7 @@ export const crest = '/assets/download-removebg-preview%20(2).png';
 export const navigation = [
   ['Inicio', '/'], ['Academia', '/academia.html'], ['Universidad', '/universidad.html'],
   ['Cartagena', '/cartagena.html'], ['Actualidad', '/actualidad.html'],
-  ['Comunidad', '/#comunidad'], ['Oportunidades', '/oportunidades.html'],
+  ['Comunidad', '/comunidad.html'], ['Oportunidades', '/oportunidades.html'],
   ['Mi espacio', '/mi-espacio.html']
 ];
 
@@ -12,7 +12,7 @@ export const escape = value => String(value).replace(/[&<>"']/g, char => ({
 })[char]);
 
 export function navigationLinks(active = '', { mobile = false, home = false } = {}) {
-  const compact = new Set(['/', '/academia.html', '/#comunidad', '/mi-espacio.html']);
+  const compact = new Set(['/', '/academia.html', '/comunidad.html', '/mi-espacio.html']);
   return navigation.filter(([, path]) => !mobile || !compact.has(path)).map(([label, path]) => {
     const attributes = [
       path === active && 'aria-current="page"',
@@ -63,7 +63,7 @@ ${head}
 <a class="public-skip" href="#contenido">Saltar al contenido</a>
 <header class="public-header">
   <div class="public-wrap public-header-row">
-    <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec.webp" width="42" height="42" alt="">OdontoUdeC</a>
+    <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec-128.webp" width="42" height="42" alt="">OdontoUdeC</a>
     <a class="public-search-link" href="/buscar.html">Buscar</a>
     <nav class="public-nav" aria-label="Navegación principal">${navigationLinks(area || path)}</nav>
   </div>
