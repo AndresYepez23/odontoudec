@@ -67,6 +67,11 @@
     <button type="submit">Crear colección</button>
   </form>
   <ul id="library-collection-list" aria-label="Colecciones creadas"></ul>
+  <div class="library-transfer">
+    <button id="library-export" type="button">Descargar respaldo</button>
+    <label>Importar respaldo JSON<input id="library-import" type="file" accept="application/json,.json"></label>
+  </div>
+  <p>El respaldo incluye identificadores de recursos guardados y nombres de colecciones; no incluye documentos ni información de tu cuenta. La importación suma los elementos válidos sin borrar los actuales.</p>
 </div>
 <p id="library-status" role="status"></p>
 <p id="library-empty" hidden>No hay recursos con esos filtros. Puedes cambiar la búsqueda o limpiar los filtros.</p>

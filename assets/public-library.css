@@ -49,5 +49,8 @@
 #library-collection-list { padding-left: 1.4rem; }
 #library-collection-list li { margin: .5rem 0; }
 #library-collection-list button { margin-left: .75rem; }
+.library-transfer { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+.library-transfer label { display: grid; gap: .3rem; }
+.library-transfer input { max-width: 100%; }
 #library-resources .library-assign { display: block; max-width: 24rem; margin-top: .5rem; }
 #library-resources .library-assign select { display: block; width: 100%; }

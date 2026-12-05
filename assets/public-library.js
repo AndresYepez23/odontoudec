@@ -143,6 +143,11 @@
       storageNotice.textContent = 'Usa un nombre de 1 a 40 caracteres.';
       return;
     }
+    if (collections.length >= 1000) {
+      storageNotice.hidden = false;
+      storageNotice.textContent = 'Alcanzaste el límite de 1000 colecciones.';
+      return;
+    }
     if (collections.some(other => other.toLocaleLowerCase('es') === name.toLocaleLowerCase('es'))) {
       storageNotice.hidden = false;
       storageNotice.textContent = 'Ya existe una colección con ese nombre.';
@@ -152,6 +157,82 @@
     collectionForm.reset();
     renderCollections();
     if (persist()) storageNotice.textContent = `Colección ${name} creada. Asigna un recurso guardado desde su ficha.`;
+  });
+
+  document.querySelector('#library-export').addEventListener('click', () => {
+    const backup = {
+      kind: 'odontoudec-library', version: 1,
+      saved: [...saved].sort(),
+      collections: collections.map(name => ({ name, resources: Object.entries(assignments)
+        .filter(([id, assigned]) => saved.has(id) && assigned === name).map(([id]) => id).sort() }))
+    };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2) + '\n'], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'odontoudec-biblioteca.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    storageNotice.hidden = false;
+    storageNotice.textContent = 'Respaldo descargado. Guárdalo en un lugar privado.';
+  });
+
+  document.querySelector('#library-import').addEventListener('change', async event => {
+    const input = event.currentTarget;
+    const file = input.files?.[0];
+    if (!file) return;
+    storageNotice.hidden = false;
+    try {
+      if (file.size > 262144) throw new Error('El archivo supera 256 KiB.');
+      const backup = JSON.parse(await file.text());
+      if (backup?.kind !== 'odontoudec-library' || backup.version !== 1 ||
+        !Array.isArray(backup.saved) || !Array.isArray(backup.collections) ||
+        backup.saved.length > knownIds.size || backup.collections.length > 1000 ||
+        backup.saved.some(id => typeof id !== 'string') ||
+        backup.collections.some(group => !group || typeof group.name !== 'string' ||
+          !group.name.length || group.name.length > 40 || group.name.trim() !== group.name ||
+          !Array.isArray(group.resources) || group.resources.length > knownIds.size ||
+          group.resources.some(id => typeof id !== 'string'))) throw new Error('Formato de respaldo inválido.');
+      const importedSaved = new Set(backup.saved.filter(id => knownIds.has(id)));
+      const names = new Set();
+      const importedGroups = [];
+      for (const group of backup.collections) {
+        const key = group.name.toLocaleLowerCase('es');
+        if (names.has(key)) throw new Error('El respaldo contiene colecciones repetidas.');
+        names.add(key);
+        if (group.resources.some(id => !backup.saved.includes(id))) throw new Error('El respaldo tiene asignaciones sin recurso guardado.');
+        importedGroups.push({ name: group.name, resources: group.resources.filter(id => knownIds.has(id)) });
+      }
+      const newCount = importedGroups.filter(group => !collections.some(existing =>
+        existing.toLocaleLowerCase('es') === group.name.toLocaleLowerCase('es'))).length;
+      if (collections.length + newCount > 1000) throw new Error('La importación superaría el límite de 1000 colecciones.');
+      const priorNames = [...collections];
+      const priorAssignments = { ...assignments };
+      const priorSaved = new Set(saved);
+      for (const id of importedSaved) saved.add(id);
+      let importedCollections = 0;
+      for (const group of importedGroups) {
+        let name = collections.find(existing => existing.toLocaleLowerCase('es') === group.name.toLocaleLowerCase('es'));
+        if (!name) {
+          name = group.name;
+          collections.push(name);
+          importedCollections++;
+        }
+        for (const id of group.resources) if (!assignments[id]) assignments[id] = name;
+      }
+      if (!persist()) {
+        saved.clear(); priorSaved.forEach(id => saved.add(id));
+        collections.splice(0, collections.length, ...priorNames);
+        for (const id of Object.keys(assignments)) delete assignments[id];
+        Object.assign(assignments, priorAssignments);
+        throw new Error('El navegador no permitió guardar el respaldo importado.');
+      }
+      renderCollections(); render();
+      storageNotice.textContent = `Respaldo importado: ${importedSaved.size} recursos reconocidos y ${importedCollections} colecciones nuevas. Se conservaron tus guardados actuales.`;
+    } catch (error) {
+      storageNotice.textContent = error instanceof SyntaxError ? 'El archivo no contiene JSON válido.' : error.message;
+    } finally {
+      input.value = '';
+    }
   });
 
   form.addEventListener('input', render);

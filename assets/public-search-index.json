@@ -175,6 +175,11 @@
     "description": "Identifica actividades de la ciudad, confirma el acceso y planea una visita sin depender de listados vencidos."
   },
   {
+    "path": "/lectura-agendar-atencion-distrital-cartagena.html",
+    "title": "Cómo agendar atención distrital en Cartagena",
+    "description": "Selecciona dependencia, sede y servicio en el agendamiento oficial y comprueba la confirmación de tu cita."
+  },
+  {
     "path": "/lectura-anatomia-del-diente.html",
     "title": "Anatomía dental para estudiar corona, raíz y tejidos",
     "description": "Reconoce las regiones del diente y distingue esmalte, dentina, cemento y pulpa en un esquema."
@@ -345,6 +350,11 @@
     "description": "Reconoce señales que conviene comentar con el equipo odontológico y reúne información útil sobre el sangrado."
   },
   {
+    "path": "/lectura-encontrar-talleres-bibliotecas-cartagena.html",
+    "title": "Cómo encontrar talleres en bibliotecas de Cartagena",
+    "description": "Distingue servicios de lectura y procesos de formación artística, y confirma inscripción en cada sede."
+  },
+  {
     "path": "/lectura-encontrar-texto-completo-academico.html",
     "title": "Cómo encontrar el texto completo de un artículo",
     "description": "Usa el título, el DOI y los repositorios autorizados para encontrar una versión que puedas consultar y citar."
@@ -408,6 +418,11 @@
     "path": "/lectura-explorar-programas-fulbright-colombia.html",
     "title": "Cómo explorar programas Fulbright para colombianos",
     "description": "Distingue programas, estado de convocatoria y condiciones de postulación antes de preparar documentos."
+  },
+  {
+    "path": "/lectura-explorar-semilleros-investigacion-unicartagena.html",
+    "title": "Cómo explorar semilleros de investigación en Unicartagena",
+    "description": "Relaciona tus intereses con grupos y convocatorias oficiales antes de preguntar por una vinculación."
   },
   {
     "path": "/lectura-farmacologia-antibioticos-odontologia.html",
@@ -518,6 +533,11 @@
     "path": "/lectura-patologia-oral-describir-lesiones.html",
     "title": "Patología oral: describir una lesión sin diagnosticarla",
     "description": "Practica un registro descriptivo de cambios de mucosa y aprende cuándo la valoración profesional es imprescindible."
+  },
+  {
+    "path": "/lectura-pedir-certificado-academico-unicartagena.html",
+    "title": "Cómo preparar una solicitud de certificado académico en Unicartagena",
+    "description": "Identifica el documento que necesitas, consulta el manual institucional y conserva la constancia del trámite."
   },
   {
     "path": "/lectura-periodoncia-tejidos-soporte.html",
@@ -703,6 +723,11 @@
     "path": "/lectura-usar-agencia-publica-empleo-sena.html",
     "title": "Cómo usar la Agencia Pública de Empleo del SENA",
     "description": "Busca vacantes por perfil, verifica al empleador y sigue los cambios del portal oficial sin pagar intermediarios."
+  },
+  {
+    "path": "/lectura-usar-carpeta-cartagena-tramites.html",
+    "title": "Cómo buscar un trámite en La Carpeta Cartagena",
+    "description": "Explora el catálogo digital distrital y distingue información, solicitud y seguimiento de un trámite."
   },
   {
     "path": "/lectura-usar-datos-abiertos-cartagena-proyecto.html",
