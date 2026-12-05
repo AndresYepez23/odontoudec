@@ -95,3 +95,10 @@ Antes de desplegar se necesita un entorno autorizado con cuentas de prueba y per
 Con autorización y pruebas superadas, actualiza primero los Edge Functions `survey-submissions` y `patient-bank-intake`, aplica las migraciones aprobadas y sincroniza la API administrativa del Worker antes de activar las páginas que dependen de ellas. Después publica los archivos públicos. El Worker debe publicar solo los artefactos públicos requeridos. Excluye `content/`, `docs/`, scripts y código de funciones. Comprueba la resolución de las rutas nuevas y el tipo MIME de `.mjs`, JSON, WebP y XML en el Worker. Configura que las rutas ausentes devuelvan `404.html` con estado HTTP 404. Verifica las respuestas con caché, el alcance del service worker de OneSignal, el sitemap y las canónicas en el dominio antes de la apertura.
 
 Para la siguiente entrega quedan la aplicación y validación de las tres migraciones, la revisión del rol editorial más allá de administrador, la programación y publicación automatizada de noticias, notificaciones de oportunidades, colecciones sincronizadas con cuenta y gestión administrativa de la biblioteca, apertura moderada del mercado y el observatorio con publicación de agregados protegidos. También quedan la revisión de accesibilidad y rendimiento autenticado y la expansión gradual hacia 220 páginas. Las experiencias estudiantiles y los protocolos clínicos requieren revisión editorial o profesional según el contenido.
+
+## Commits recientes de la expansión
+
+- `f2f7b4a`: trece guías verificadas, advertencias clínicas y revisión de guías históricas.
+- `70336d8`: cuatro guías de oportunidades, cuatro fichas y ampliación de las guías fundacionales.
+- `a62a62f`: actualización del índice de búsqueda disponible sin JavaScript.
+- `90ad016`: ampliación de tres guías de biblioteca, relaciones entre programas y borrador de verificación de planes hasta recuperar la consulta SNIES.
