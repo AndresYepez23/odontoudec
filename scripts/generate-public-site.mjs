@@ -137,6 +137,15 @@ for (const [area, [title, description]] of Object.entries(areas)) {
     }).join('');
     add({ path: areaPath(area), title, description }, intro(title, description) +
       (published.length ? `<h2>Noticias publicadas</h2>${byCategory}` : '<p>Las noticias están en revisión editorial. Consulta los canales oficiales para información reciente.</p>') +
+      `<section class="public-reading" aria-labelledby="verificar-aviso">
+<h2 id="verificar-aviso">Cómo comprobar un aviso antes de actuar</h2>
+<ol>
+<li>Abre el enlace original de la dependencia que publica el aviso y confirma que la página o el documento sea oficial.</li>
+<li>Revisa la fecha de publicación, la fecha límite y a qué programa, sede o grupo se dirige. Un aviso anterior puede haber sido reemplazado.</li>
+<li>Comprueba requisitos, documentos y forma de inscripción en el texto completo. Si un enlace compartido en redes no abre, busca el anuncio en el portal de la entidad.</li>
+</ol>
+<p>Para fechas de clases y evaluaciones, contrasta la información con tu programa o docente. Si encuentras una discrepancia en OdontoUdeC, comparte el enlace y la fuente mediante el canal de <a href="/politica-editorial.html">correcciones editoriales</a>.</p>
+</section>` +
       '<h2>Canales para verificar avisos</h2>' + list(supplemental.actualidad));
     continue;
   }
@@ -207,6 +216,8 @@ add(about, `${intro(about.title, about.description)}
 <p>OdontoUdeC es una comunidad estudiantil independiente. Reúne recursos de estudio, herramientas académicas y espacios de participación para estudiantes de Odontología y de otros programas en Cartagena.</p>
 <h2>Qué puedes encontrar</h2>
 <p>Consulta las <a href="/odontologia.html">guías de odontología</a>, explora la <a href="/academia.html">Academia interactiva</a> y revisa las <a href="/universidad.html">guías universitarias</a>. En <a href="/mi-espacio.html">Mi espacio</a> puedes acceder a las funciones de tu cuenta.</p>
+<h2>Por dónde empezar</h2>
+<p>Si necesitas preparar una materia, comienza por <a href="/herramientas.html">Herramientas estudiantiles</a>: puedes calcular una nota, organizar tus tareas o crear un horario. Si buscas una beca o convocatoria, revisa las <a href="/oportunidades.html">oportunidades</a> y entra a su fuente original antes de postularte. Para orientarte en la ciudad, las <a href="/cartagena.html">guías de Cartagena</a> reúnen transporte, presupuesto y servicios útiles para la vida estudiantil.</p>
 <h2>Canales oficiales</h2>
 <p>La <a href="https://www.unicartagena.edu.co/">Universidad de Cartagena</a> publica sus propios comunicados, fechas y requisitos. Para reportes del sitio, consulta la <a href="/politica-editorial.html">política editorial</a>.</p>
 </div>`);
@@ -275,7 +286,15 @@ Sitemap: ${origin}/sitemap.xml
 `);
 
 const home = read('index.html');
-const nav = `<!-- public-home-nav:start -->\n${navigationLinks('/', { home: true }).replace('href="/" aria-current="page"', 'href="/" class="current" aria-current="page"')}\n<!-- public-home-nav:end -->`;
+const homeLinks = [
+  '<a href="/" class="current" aria-current="page">Inicio</a>',
+  '<a href="#agenda">Calendario</a>',
+  '<a href="#biblioteca">Biblioteca</a>',
+  '<a href="/academia.html">Academia</a>',
+  '<a href="/comunidad.html">Comunidad</a>',
+  '<a href="/mi-espacio.html">Mi espacio</a>'
+];
+const nav = `<!-- public-home-nav:start -->\n${homeLinks.join('\n')}\n<!-- public-home-nav:end -->`;
 assert(home.includes('<!-- public-home-nav:start -->'), 'Falta el marcador del menú principal de portada');
 const mobileNav = `<!-- public-mobile-nav:start -->\n${navigationLinks('', { mobile: true })}\n<!-- public-mobile-nav:end -->`;
 assert(home.includes('<!-- public-mobile-nav:start -->'), 'Falta el marcador del menú móvil de portada');

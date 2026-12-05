@@ -17,22 +17,40 @@ class Page(HTMLParser):
         self.h1_count = 0
         self.robots = []
         self.canonicals = []
+        self.title = ''
+        self.description = ''
+        self.tool_forms = 0
+        self._in_title = False
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
+        if tag == 'title':
+            self._in_title = True
         if attrs.get('id'):
             self.ids.add(attrs['id'])
         if tag == 'h1':
             self.h1_count += 1
         if tag == 'meta' and attrs.get('name', '').lower() == 'robots':
             self.robots.append(attrs.get('content', ''))
+        if tag == 'meta' and attrs.get('name', '').lower() == 'description':
+            self.description = attrs.get('content', '')
         if tag == 'link' and attrs.get('rel') == 'canonical':
             self.canonicals.append(attrs.get('href'))
+        if tag == 'form' and attrs.get('data-tool'):
+            self.tool_forms += 1
         for key in {'a': ('href',), 'img': ('src',), 'script': ('src',),
                     'link': ('href',), 'form': ('action',)}.get(tag, ()):
             value = attrs.get(key)
             if value and not (tag == 'link' and attrs.get('rel') == 'canonical'):
                 self.links.append(value)
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title += data
+
+    def handle_endtag(self, tag):
+        if tag == 'title':
+            self._in_title = False
 
 
 def file_for(route):
@@ -64,6 +82,8 @@ def main():
         problems.append('Hay rutas públicas repetidas.')
     cache = {}
     destinations = set()
+    titles = {}
+    descriptions = {}
     for address in expected:
         source = file_for(address)
         if not source.is_file():
@@ -74,6 +94,16 @@ def main():
             problems.append(f'Canónica incorrecta: {address}')
         if html.h1_count != 1 or any('noindex' in rule.lower() for rule in html.robots):
             problems.append(f'Encabezado o indexación incorrecta: {address}')
+        for label, value, seen in (('título', html.title.strip(), titles),
+                                   ('descripción', html.description.strip(), descriptions)):
+            if not value:
+                problems.append(f'Falta {label}: {address}')
+            elif value in seen:
+                problems.append(f'{label.capitalize()} repetido: {seen[value]} y {address}')
+            else:
+                seen[value] = address
+        if '/herramientas/' in urlsplit(address).path and html.tool_forms != 1:
+            problems.append(f'Herramienta sin formulario funcional: {address}')
         for raw in html.links:
             resolved = urlsplit(urljoin(address, raw))
             if resolved.netloc not in ('odontoudec.online', 'www.odontoudec.online'):

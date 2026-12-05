@@ -1,23 +1,22 @@
 export const origin = 'https://odontoudec.online';
 export const crest = '/assets/download-removebg-preview%20(2).png';
 export const navigation = [
-  ['Inicio', '/'], ['Academia', '/academia.html'], ['Universidad', '/universidad.html'],
+  ['Inicio', '/'], ['Academia', '/academia.html'], ['Comunidad', '/comunidad.html'],
+  ['Mi espacio', '/mi-espacio.html'], ['Universidad', '/universidad.html'],
   ['Cartagena', '/cartagena.html'], ['Actualidad', '/actualidad.html'],
-  ['Comunidad', '/comunidad.html'], ['Oportunidades', '/oportunidades.html'],
-  ['Mi espacio', '/mi-espacio.html']
+  ['Oportunidades', '/oportunidades.html']
 ];
 
 export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
 
-export function navigationLinks(active = '', { mobile = false, home = false } = {}) {
+export function navigationLinks(active = '', { mobile = false } = {}) {
   const compact = new Set(['/', '/academia.html', '/comunidad.html', '/mi-espacio.html']);
   return navigation.filter(([, path]) => !mobile || !compact.has(path)).map(([label, path]) => {
     const attributes = [
       path === active && 'aria-current="page"',
-      home && !compact.has(path) && 'class="home-wide-link"',
-      mobile && 'class="mobile-more-link"'
+      mobile && 'class="more-section-link"'
     ].filter(Boolean).join(' ');
     return `<a href="${path}"${attributes ? ` ${attributes}` : ''}>${label}</a>`;
   }).join('\n');
@@ -66,6 +65,10 @@ ${head}
     <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec-128.webp" width="42" height="42" alt="">OdontoUdeC</a>
     <a class="public-search-link" href="/buscar.html">Buscar</a>
     <nav class="public-nav" aria-label="Navegación principal">${navigationLinks(area || path)}</nav>
+    <details class="public-nav-mobile">
+      <summary>Menú</summary>
+      <nav aria-label="Navegación principal">${navigationLinks(area || path)}</nav>
+    </details>
   </div>
 </header>
 <main id="contenido" class="public-wrap ${escape(mainClass)}">
