@@ -3,6 +3,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const SURVEY_KEY = "reconocimientos-2026";
 const MAX_TEXT = 500;
 const RESULTS_PAGE_SIZE = 25;
+const AGGREGATE_PAGE_SIZE = 500;
 const MAX_RESULTS_PAGE = Math.floor(2 ** 31 / RESULTS_PAGE_SIZE);
 const OPTIONS: Record<string, string[]> = {
   "ortodoncista": [
@@ -200,10 +201,39 @@ Deno.serve(async (req: Request) => {
       return reply(req,{ok:true,message:"Tu participación quedó registrada.",receipt:receipt(submission)},201);
     }
 
-    if (body.action === "admin_results") {
+    if (body.action === "admin_results" || body.action === "admin_aggregate") {
       const {data:role,error:roleError} = await admin.from("user_roles").select("role").eq("user_id",user.id).maybeSingle();
       if (roleError) throw roleError;
       if (role?.role !== "admin") return reply(req,{error:"No tienes permisos para consultar los resultados."},403);
+      if (body.action === "admin_aggregate") {
+        const snapshot = new Date().toISOString();
+        const {count:total,error:countError} = await admin.from("survey_submissions")
+          .select("id",{count:"exact",head:true}).eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot);
+        if (countError || total === null) throw countError || new Error("No se pudo contar las participaciones.");
+        const tallies = Object.fromEntries(Object.entries(OPTIONS).map(([key, values]) =>
+          [key, Object.fromEntries(values.map(value => [value, 0]))]));
+        for (let offset = 0; offset < total;) {
+          const {data:rows,error:readError} = await admin.from("survey_submissions")
+            .select("answers").eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot)
+            .order("submitted_at",{ascending:false}).order("id",{ascending:false})
+            .range(offset,Math.min(total,offset + AGGREGATE_PAGE_SIZE) - 1);
+          if (readError) throw readError;
+          if (!rows?.length) throw new Error("El recuento de respuestas cambió durante la consulta.");
+          for (const row of rows) {
+            for (const [key, choices] of Object.entries(tallies)) {
+              const choice = row.answers?.[key];
+              if (Object.hasOwn(choices,choice)) choices[choice]++;
+            }
+          }
+          offset += rows.length;
+        }
+        const categories = Object.entries(tallies).map(([key, counts]) => ({
+          id:key, answered:Object.values(counts).reduce((sum,count) => sum + count,0),
+          choices:Object.entries(counts).map(([label,count]) => ({label,count}))
+            .sort((a,b) => b.count - a.count || a.label.localeCompare(b.label,"es"))
+        }));
+        return reply(req,{ok:true,survey_key:SURVEY_KEY,total,captured_at:snapshot,categories});
+      }
       const page = body.page;
       if (page !== undefined && (!Number.isSafeInteger(page) || page < 1 || page > MAX_RESULTS_PAGE)) {
         return reply(req,{error:"La página solicitada no es válida."},400);

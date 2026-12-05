@@ -125,3 +125,28 @@ test("el total exacto y los resultados heredados superan el límite de filas de 
   assert.equal(new Set(data.results.map(row => row.id)).size, 56);
   assert.equal(data.results[0].answers.docente, "Respuesta histórica");
 });
+
+test("el resumen administrativo pagina todas las respuestas sin devolver identidad ni texto libre", async () => {
+  const choices = catalogue.ODONTOUDEC_SURVEY.categories.find(category => category.id === "ortodoncista").options;
+  const rows = Array.from({length: 56}, (_, index) => ({
+    id: String(index).padStart(3, "0"), user_id: `historical-${index}`,
+    survey_key: "reconocimientos-2026", submitted_at: "2026-11-15T12:00:00.000Z",
+    answers: {...answers, ortodoncista: index === 55 ? "Valor histórico desconocido" : choices[index % 2],
+      docente: `Texto privado ${index}`}
+  }));
+  const call = fixture(rows, 10);
+  assert.equal((await call({action: "admin_aggregate"})).status, 403);
+  const {status,data} = await call({action: "admin_aggregate"}, "admin");
+  assert.equal(status, 200);
+  assert.equal(data.survey_key, "reconocimientos-2026");
+  assert.equal(data.total, 56);
+  assert.equal(data.categories.length, 8);
+  assert.equal(data.categories.find(category => category.id === "ortodoncista").answered, 55);
+  assert.deepEqual(data.categories.find(category => category.id === "ortodoncista").choices
+    .filter(choice => choice.count).map(choice => choice.count), [28,27]);
+  assert.ok(!JSON.stringify(data).includes("Texto privado"));
+  assert.ok(!JSON.stringify(data).includes("historical-"));
+  const empty = await fixture()({action: "admin_aggregate"}, "admin");
+  assert.equal(empty.data.total, 0);
+  assert.ok(empty.data.categories.every(category => category.answered === 0));
+});
