@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Prueba aislada de las tres migraciones 20261203/20261204.
 # Ejecutar desde cualquier directorio: bash scripts/test-migrations-local.sh
-# Requisitos: Docker activo y la imagen postgres:16-alpine disponible localmente
-# (si falta, ejecutar una vez: docker pull postgres:16-alpine).
+# Requisitos: Docker activo y la imagen postgres:17-alpine disponible localmente
+# (si falta, ejecutar una vez: docker pull postgres:17-alpine).
 # Usa un contenedor temporal sin puertos ni red. No requiere credenciales ni
 # variables de Supabase y no modifica bases de datos externas.
 
@@ -10,7 +10,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CONTAINER="odontoudec-sql-$RANDOM-$$"
-IMAGE="postgres:16-alpine"
+IMAGE="postgres:17-alpine"
 
 if ! command -v docker >/dev/null 2>&1 || ! docker info >/dev/null 2>&1; then
   echo "Docker debe estar instalado y activo." >&2
