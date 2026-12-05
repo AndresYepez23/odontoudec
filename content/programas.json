@@ -38,7 +38,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-medicina",
+      "programa-enfermeria",
+      "programa-quimica-farmaceutica"
+    ]
   },
   {
     "slug": "programa-medicina",
@@ -79,7 +84,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-odontologia",
+      "programa-enfermeria",
+      "programa-quimica-farmaceutica"
+    ]
   },
   {
     "slug": "programa-enfermeria",
@@ -120,7 +130,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-medicina",
+      "programa-odontologia",
+      "programa-trabajo-social"
+    ]
   },
   {
     "slug": "programa-derecho",
@@ -161,7 +176,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-historia",
+      "programa-trabajo-social",
+      "programa-comunicacion-social"
+    ]
   },
   {
     "slug": "programa-ingenieria-de-sistemas",
@@ -202,7 +222,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-ingenieria-civil",
+      "programa-matematicas",
+      "programa-economia"
+    ]
   },
   {
     "slug": "programa-ingenieria-civil",
@@ -243,7 +268,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-ingenieria-de-sistemas",
+      "programa-ingenieria-de-alimentos",
+      "programa-matematicas"
+    ]
   },
   {
     "slug": "programa-administracion-de-empresas",
@@ -288,7 +318,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-contaduria-publica",
+      "programa-economia",
+      "programa-ingenieria-de-sistemas"
+    ]
   },
   {
     "slug": "programa-contaduria-publica",
@@ -329,7 +364,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-administracion-de-empresas",
+      "programa-economia",
+      "programa-derecho"
+    ]
   },
   {
     "slug": "programa-economia",
@@ -370,7 +410,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-administracion-de-empresas",
+      "programa-contaduria-publica",
+      "programa-matematicas"
+    ]
   },
   {
     "slug": "programa-trabajo-social",
@@ -411,7 +456,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-comunicacion-social",
+      "programa-derecho",
+      "programa-enfermeria"
+    ]
   },
   {
     "slug": "programa-comunicacion-social",
@@ -456,7 +506,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-trabajo-social",
+      "programa-historia",
+      "programa-derecho"
+    ]
   },
   {
     "slug": "programa-quimica-farmaceutica",
@@ -497,7 +552,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-biologia",
+      "programa-odontologia",
+      "programa-medicina"
+    ]
   },
   {
     "slug": "programa-biologia",
@@ -538,7 +598,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-04"
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "programa-quimica-farmaceutica",
+      "programa-ingenieria-de-alimentos",
+      "programa-medicina"
+    ]
   },
   {
     "slug": "programa-matematicas",
@@ -579,7 +644,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-economia",
+      "programa-ingenieria-de-sistemas",
+      "programa-ingenieria-civil"
+    ]
   },
   {
     "slug": "programa-ingenieria-de-alimentos",
@@ -620,7 +690,12 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-quimica-farmaceutica",
+      "programa-biologia",
+      "programa-ingenieria-civil"
+    ]
   },
   {
     "slug": "programa-historia",
@@ -661,6 +736,11 @@
         "url": "https://unicartagena.edu.co/pregrados"
       }
     ],
-    "reviewedAt": "2026-12-03"
+    "reviewedAt": "2026-12-03",
+    "related": [
+      "programa-derecho",
+      "programa-comunicacion-social",
+      "programa-trabajo-social"
+    ]
   }
 ]
