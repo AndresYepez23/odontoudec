@@ -47,7 +47,7 @@ test("static Worker serves the current release and a real HTML 404", async () =>
     assert.equal(home.status, 200);
     assert.match(await home.text(), /Nuevo inicio/);
     assert.match(home.headers.get("content-type"), /text\/html/);
-    assert.match(site.cacheKeys[0], /__odonto_release=expansion-2027-ab43daa/);
+    assert.match(site.cacheKeys[0], /__odonto_release=expansion-2027-fbdebe0/);
 
     const module = await site.request("/assets/module.mjs");
     assert.match(module.headers.get("content-type"), /text\/javascript/);
