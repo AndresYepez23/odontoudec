@@ -304,3 +304,16 @@ contents links, no horizontal overflow and no JavaScript page error.
 
 Rollback: deploy v14 `37c9ab70-10d4-4d99-a488-d02f5c9a248b` at 100%. Its
 overlay `ca734fb02bd540848282c28d7e0797b3` is intentionally retained.
+
+## Guide navigation and photographs
+
+Site commit `fbdebe0` groups 80 guides by topic, collapses the guide index
+on mobile, adds step lists to eight guides and credits the two new Commons
+photographs on Universidad and Cartagena.
+
+Worker commit `0c3eb58` uses overlay `77e44e960bac42a2adcc2f3078d3b15d`.
+All 221 asset hashes matched before activation. Deployment
+`a7af511a-1ee5-428b-890e-b9acfeb99423` directs 100% of traffic to v16
+(`76b13de0-4766-4ae4-aaee-ed1a6d0f052c`). Production health reports 342
+assets. All 220 sitemap routes and both photos matched the published files.
+For rollback, deploy v15 `32a1b419-06ea-434f-a465-bcecc2e6a868` at 100%.
