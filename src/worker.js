@@ -4,7 +4,7 @@ import { createPosthogHandler } from "./posthog-analytics.js";
 
 // Change this identifier for every static release. It keeps Cache API entries
 // from an older KV namespace out of a newly deployed Worker version.
-const ASSET_CACHE_VERSION = "expansion-2027-8457844";
+const ASSET_CACHE_VERSION = "expansion-2027-09dbd78";
 
 function toEvent(request, body = null) {
   const url = new URL(request.url);
@@ -78,6 +78,12 @@ function resolveAssetKeys(pathname) {
   return candidates;
 }
 
+async function getStaticAsset(env, key) {
+  const override = await env.ODO_OVERLAY?.getWithMetadata(key, { type: "arrayBuffer" });
+  if (override?.value != null) return override;
+  return env.ODO_ASSETS.getWithMetadata(key, { type: "arrayBuffer" });
+}
+
 async function serveStatic(request, env, ctx) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Method Not Allowed", {
@@ -106,7 +112,7 @@ async function serveStatic(request, env, ctx) {
 
   const candidates = resolveAssetKeys(url.pathname);
   for (const key of candidates) {
-    const asset = await env.ODO_ASSETS.getWithMetadata(key, { type: "arrayBuffer" });
+    const asset = await getStaticAsset(env, key);
     if (!asset || asset.value === null) continue;
 
     const headers = new Headers({
@@ -123,7 +129,7 @@ async function serveStatic(request, env, ctx) {
     return response;
   }
 
-  const notFound = await env.ODO_ASSETS.getWithMetadata("404.html", { type: "arrayBuffer" });
+  const notFound = await getStaticAsset(env, "404.html");
   return new Response(request.method === "HEAD" ? null : notFound?.value ?? "Not Found", {
     status: 404,
     headers: {
@@ -152,17 +158,18 @@ export default {
       ];
       const missingSecrets = requiredSecrets.filter((name) => !env[name]);
       const [homePage, guidesPage, release] = await Promise.all([
-        env.ODO_ASSETS.get("index.html", { type: "arrayBuffer" }),
-        env.ODO_ASSETS.get("guias/index.html", { type: "arrayBuffer" }),
-        env.ODO_ASSETS.get("_release.json", { type: "json" })
+        getStaticAsset(env, "index.html"),
+        getStaticAsset(env, "guias/index.html"),
+        getStaticAsset(env, "_release.json")
       ]);
-      const assetsReady = Boolean(homePage && guidesPage);
+      const releaseInfo = release?.value ? JSON.parse(new TextDecoder().decode(release.value)) : null;
+      const assetsReady = Boolean(homePage?.value && guidesPage?.value);
       return json({
         service: "OdontoUdeC",
         platform: "Cloudflare Workers",
         storage: "Cloudflare Workers KV",
         status: assetsReady && missingSecrets.length === 0 ? "ok" : "degraded",
-        assets: { homePage: Boolean(homePage), guidesPage: Boolean(guidesPage), totalUploaded: release?.assetCount ?? null },
+        assets: { homePage: Boolean(homePage?.value), guidesPage: Boolean(guidesPage?.value), totalUploaded: releaseInfo?.assetCount ?? null },
         configuredSecrets: requiredSecrets.length - missingSecrets.length,
         requiredSecrets: requiredSecrets.length,
         missingSecretCount: missingSecrets.length,

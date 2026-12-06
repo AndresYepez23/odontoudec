@@ -4,20 +4,21 @@ import worker from "../src/worker.js";
 
 const encoder = new TextEncoder();
 
-function setup(files) {
+function setup(files, overlays = {}) {
   const entries = new Map(Object.entries(files));
+  const overlayEntries = new Map(Object.entries(overlays));
   const cached = new Map();
   const cacheKeys = [];
-  const kv = {
+  const kv = (values) => ({
     async get(key) {
-      const body = entries.get(key)?.body;
+      const body = values.get(key)?.body;
       return key === "_release.json" && body ? JSON.parse(body) : body ?? null;
     },
     async getWithMetadata(key) {
-      const entry = entries.get(key);
+      const entry = values.get(key);
       return entry ? { value: encoder.encode(entry.body).buffer, metadata: entry.metadata ?? {} } : { value: null };
     },
-  };
+  });
   const previousCaches = globalThis.caches;
   globalThis.caches = { default: {
     async match(request) { cacheKeys.push(request.url); return cached.get(request.url)?.clone() ?? null; },
@@ -26,7 +27,7 @@ function setup(files) {
   async function request(path, method = "GET") {
     const promises = [];
     const response = await worker.fetch(new Request(`https://example.test${path}`, { method }),
-      { ODO_ASSETS: kv }, { waitUntil(promise) { promises.push(promise); } });
+      { ODO_ASSETS: kv(entries), ODO_OVERLAY: kv(overlayEntries) }, { waitUntil(promise) { promises.push(promise); } });
     await Promise.all(promises);
     return response;
   }
@@ -46,7 +47,7 @@ test("static Worker serves the current release and a real HTML 404", async () =>
     assert.equal(home.status, 200);
     assert.match(await home.text(), /Nuevo inicio/);
     assert.match(home.headers.get("content-type"), /text\/html/);
-    assert.match(site.cacheKeys[0], /__odonto_release=expansion-2027-8457844/);
+    assert.match(site.cacheKeys[0], /__odonto_release=expansion-2027-09dbd78/);
 
     const module = await site.request("/assets/module.mjs");
     assert.match(module.headers.get("content-type"), /text\/javascript/);
@@ -65,6 +66,19 @@ test("static Worker serves the current release and a real HTML 404", async () =>
     const api = await site.request("/.netlify/functions/desconocida");
     assert.equal(api.status, 404);
     assert.equal(site.cacheKeys.length, cachedBefore);
+  } finally {
+    site.restore();
+  }
+});
+
+test("overlay updates only selected pages and preserves existing assets", async () => {
+  const site = setup({
+    "index.html": { body: "<h1>Inicio anterior</h1>" },
+    "assets/encuesta-estudiantil-data.js": { body: "opciones existentes" }
+  }, { "index.html": { body: "<h1>Inicio revisado</h1>" } });
+  try {
+    assert.match(await (await site.request("/")).text(), /Inicio revisado/);
+    assert.equal(await (await site.request("/assets/encuesta-estudiantil-data.js")).text(), "opciones existentes");
   } finally {
     site.restore();
   }
