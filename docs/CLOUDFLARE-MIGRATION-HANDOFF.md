@@ -273,6 +273,34 @@ That version ignores the overlay and serves the prior static release.
 
 An incomplete, unbound upload namespace
 `ODONTOUDEC_STATIC_ASSETS_2027_09dbd78`
-(`72be7a7b9dbd41e99279957db51bb06b`) has 17 files from release staging.
-Automatic approval review rejected its deletion because it is irreversible
-and was not separately authorized. It has no production binding.
+(`72be7a7b9dbd41e99279957db51bb06b`) had 17 files from release staging.
+The owner explicitly authorized cleanup on 2026-12-06. After confirming v14
+did not bind that namespace, it was deleted. The earlier automatic review had
+rejected deletion before that authorization.
+
+## Illustrated guide release — 2026-12-06
+
+Site commit `ab43daa` adds eight original, decorative SVG illustrations and
+topic colors. The 177 generated guides now have an article-specific table of
+contents derived from their real section headings, source count and review
+date. The topic landing pages use readable cards. The text and cited sources
+remain specific to each guide; this release did not generate duplicate article
+prose or unsourced factual diagrams.
+
+Worker commit `db96f8b` sets cache release `expansion-2027-ab43daa` and binds
+the new overlay `ODONTOUDEC_VISUAL_OVERLAY_AB43DAA`
+(`7ed2f470b6e74dbe950f065bee8dd261`). It contains 219 changed public
+HTML/CSS/SVG assets plus `_release.json`, including every file from the v14
+overlay. The base namespace remains `e2010874a1034abf84372bfd93fe1626`;
+the separate survey-options file was not uploaded again. All 219 hashes and
+the exact 220-key set were verified before activation.
+
+Worker version 15 (`32a1b419-06ea-434f-a465-bcecc2e6a868`) retained all
+seven production secrets. Deployment `bf4217e4-2d99-49d8-91d6-48b869b6a24f`
+routes 100% of traffic to v15. Health reports `ok`, 340 assets and seven
+secrets. All 220 sitemap pages matched source bytes, H1 and canonical. Live
+Chromium checks at 390 and 1280 px found rendered SVG art, working table of
+contents links, no horizontal overflow and no JavaScript page error.
+
+Rollback: deploy v14 `37c9ab70-10d4-4d99-a488-d02f5c9a248b` at 100%. Its
+overlay `ca734fb02bd540848282c28d7e0797b3` is intentionally retained.
