@@ -4,7 +4,7 @@ import { createPosthogHandler } from "./posthog-analytics.js";
 
 // Change this identifier for every static release. It keeps Cache API entries
 // from an older KV namespace out of a newly deployed Worker version.
-const ASSET_CACHE_VERSION = "expansion-2027-09dbd78";
+const ASSET_CACHE_VERSION = "expansion-2027-ab43daa";
 
 function toEvent(request, body = null) {
   const url = new URL(request.url);
