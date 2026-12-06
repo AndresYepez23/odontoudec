@@ -48,7 +48,20 @@ function add(route, body, options = {}) {
   if (!options.robots?.includes('noindex')) routes.push(route);
 }
 
-const intro = (title, description) => `<header class="public-intro">
+const areaLabels = {
+  universidad: 'Universidad', cartagena: 'Cartagena', odontologia: 'Odontología',
+  oportunidades: 'Oportunidades', pacientes: 'Salud oral', comunidad: 'Comunidad',
+  biblioteca: 'Biblioteca', actualidad: 'Actualidad'
+};
+const areaIcon = (area, className) => `<svg class="${className}" aria-hidden="true" viewBox="0 0 128 128"><use href="/assets/public-editorial-icons.svg#${area}"></use></svg>`;
+const intro = (title, description, area, kind) => area ? `<header class="public-intro public-intro-illustrated">
+<div class="public-hero-copy">
+<span class="public-eyebrow">${areaIcon(area, 'public-eyebrow-icon')}${escape(kind || areaLabels[area])} · ${escape(areaLabels[area])}</span>
+<h1>${escape(title)}</h1>
+<p>${escape(description)}</p>
+</div>
+<div class="public-hero-illustration">${areaIcon(area, 'public-hero-icon')}</div>
+</header>` : `<header class="public-intro">
 <h1>${escape(title)}</h1>
 <p>${escape(description)}</p>
 </header>`;
@@ -116,17 +129,19 @@ const supplemental = {
 
 for (const [area, [title, description]] of Object.entries(areas)) {
   const items = [...guides.filter(guide => guide.area === area), ...(supplemental[area] || [])];
+  const landingClass = `public-landing public-area-${area}`;
   if (area === 'biblioteca') {
     const resources = JSON.parse(read('content/biblioteca/recursos.json'));
-    add(libraryRoute, intro(title, description) + libraryMarkup(resources, items), {
-      head: '<link rel="stylesheet" href="/assets/public-library.css">\n<script src="/assets/public-library.js" defer></script>'
+    add(libraryRoute, intro(title, description, area, 'Explora') + libraryMarkup(resources, items), {
+      head: '<link rel="stylesheet" href="/assets/public-library.css">\n<script src="/assets/public-library.js" defer></script>',
+      mainClass: landingClass
     });
     continue;
   }
   if (area === 'oportunidades') {
     add({ path: areaPath(area), title, description },
-      intro(title, description) + opportunityMarkup() + '<h2>Guías para postularte</h2>' + list(items, 'h3'),
-      { head: opportunityHead });
+      intro(title, description, area, 'Explora') + opportunityMarkup() + '<h2>Guías para postularte</h2>' + list(items, 'h3'),
+      { head: opportunityHead, mainClass: landingClass });
     continue;
   }
   if (area === 'actualidad') {
@@ -135,7 +150,7 @@ for (const [area, [title, description]] of Object.entries(areas)) {
       const entries = published.filter(guide => guide.category === key);
       return entries.length ? `<section><h3>${escape(label)}</h3>${list(entries, 'h4')}</section>` : '';
     }).join('');
-    add({ path: areaPath(area), title, description }, intro(title, description) +
+    add({ path: areaPath(area), title, description }, intro(title, description, area, 'Explora') +
       (published.length ? `<h2>Noticias publicadas</h2>${byCategory}` : '<p>Las noticias están en revisión editorial. Consulta los canales oficiales para información reciente.</p>') +
       `<section class="public-reading" aria-labelledby="verificar-aviso">
 <h2 id="verificar-aviso">Cómo comprobar un aviso antes de actuar</h2>
@@ -146,15 +161,15 @@ for (const [area, [title, description]] of Object.entries(areas)) {
 </ol>
 <p>Para fechas de clases y evaluaciones, contrasta la información con tu programa o docente. Si encuentras una discrepancia en OdontoUdeC, comparte el enlace y la fuente mediante el canal de <a href="/politica-editorial.html">correcciones editoriales</a>.</p>
 </section>` +
-      '<h2>Canales para verificar avisos</h2>' + list(supplemental.actualidad));
+      '<h2>Canales para verificar avisos</h2>' + list(supplemental.actualidad), { mainClass: landingClass });
     continue;
   }
   if (area === 'comunidad') {
     const communityGuides = guides.filter(guide => guide.area === area);
-    add({ path: areaPath(area), title, description }, intro(title, description) +
+    add({ path: areaPath(area), title, description }, intro(title, description, area, 'Explora') +
       '<p>Los espacios participativos pueden requerir una cuenta. Antes de compartir datos de otras personas, revisa las normas y la privacidad de cada módulo.</p>' +
       '<h2>Espacios de participación</h2>' + list(supplemental.comunidad) +
-      (communityGuides.length ? '<h2>Guías para participar con cuidado</h2>' + list(communityGuides) : ''));
+      (communityGuides.length ? '<h2>Guías para participar con cuidado</h2>' + list(communityGuides) : ''), { mainClass: landingClass });
     continue;
   }
   const programs = items.filter(item => item.slug?.startsWith('programa-'));
@@ -162,7 +177,8 @@ for (const [area, [title, description]] of Object.entries(areas)) {
   const titleMarkup = area === 'universidad' ? '<h2>Trámites y servicios</h2>' : '';
   const programMarkup = programs.length ? `<h2>Programas de pregrado</h2>${list(programs)}` : '';
   if (items.length) add({ path: areaPath(area), title, description },
-    intro(title, description) + titleMarkup + list(topics) + programMarkup);
+    intro(title, description, area, 'Explora') + titleMarkup + list(topics) + programMarkup,
+    { mainClass: landingClass });
 }
 
 for (const guide of guides) {
@@ -177,8 +193,15 @@ for (const guide of guides) {
   }) || candidates.slice(0, 3);
   assert(related.length <= 3 && new Set(related.map(item => item.slug)).size === related.length,
     `Lecturas relacionadas repetidas o excesivas: ${guide.slug}`);
-  const article = sections.map(section => `<section><h2>${escape(section.title)}</h2>
+  const article = sections.map((section, index) => `<section id="seccion-${index + 1}" class="public-article-section"><h2>${escape(section.title)}</h2>
 ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}</section>`).join('\n');
+  const toc = `<nav class="public-toc" aria-label="Contenido de la guía">
+<p class="public-toc-title">En esta guía</p>
+<ol>${sections.map((section, index) => `<li><a href="#seccion-${index + 1}">${escape(section.title)}</a></li>`).join('')}</ol>
+</nav>`;
+  const guideKind = guide.slug.startsWith('programa-') ? 'Programa de pregrado'
+    : area === 'actualidad' ? 'Noticia' : area === 'pacientes' ? 'Para pacientes'
+      : area === 'odontologia' ? 'Guía de estudio' : 'Guía práctica';
   const contextNotice = area === 'pacientes'
     ? '<aside class="public-context" aria-label="Alcance de esta guía">Información educativa general. No sustituye una valoración odontológica individual ni confirma disponibilidad de atención. Ante síntomas urgentes, utiliza los servicios de salud de tu localidad.</aside>\n'
     : area === 'odontologia'
@@ -187,19 +210,22 @@ ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}
   const share = new URL('https://wa.me/');
   share.searchParams.set('text', `${title} ${new URL(path, origin).href}`);
   add({ path, title, description, reviewedAt },
-    `${intro(title, description)}
-<article class="public-reading">
-<p>Actualizado el <time datetime="${reviewedAt}">${new Intl.DateTimeFormat('es-CO', {
+    `${intro(title, description, area, guideKind)}
+<article class="public-reading public-article-layout">
+${toc}
+<div class="public-article-body">
+<div class="public-article-meta"><span>Revisado el <time datetime="${reviewedAt}">${new Intl.DateTimeFormat('es-CO', {
   dateStyle: 'long', timeZone: 'UTC'
-}).format(new Date(reviewedAt))}</time>.</p>${area === 'actualidad' ? `
-<p>${escape(newsCategories[guide.category])} · Autoría: ${escape(guide.authorName)}</p>` : ''}
+}).format(new Date(reviewedAt))}</time></span><span>${sources.length} ${sources.length === 1 ? 'fuente' : 'fuentes'}</span>${area === 'actualidad' ? `<span>${escape(newsCategories[guide.category])} · ${escape(guide.authorName)}</span>` : ''}</div>
 ${contextNotice}${article}
 <section><h2>Fuentes</h2><ul>${sources.map(source =>
   `<li><a href="${escape(source.url)}">${escape(source.label)}</a></li>`).join('')}</ul></section>
 ${related.length ? `<section><h2>Lecturas relacionadas</h2><ul>${related.map(item =>
     `<li><a href="${item.path}">${escape(item.title)}</a></li>`).join('')}</ul></section>` : ''}
 <p class="public-share"><a href="${escape(share.href)}">Compartir por WhatsApp</a></p>
-</article>`, { crumbs: [[areas[area][0], areaPath(area)]], area: areaPath(area), type: 'article' });
+</div>
+</article>`, { crumbs: [[areas[area][0], areaPath(area)]], area: areaPath(area), type: 'article',
+      mainClass: `public-article public-area-${area}` });
 }
 
 add(marketRoute, marketMarkup, { head: marketHead, robots: 'noindex, follow' });
