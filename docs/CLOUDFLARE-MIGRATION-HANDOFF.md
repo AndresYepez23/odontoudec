@@ -242,3 +242,37 @@ Rollback: deploy version 12 `5519f354-72f8-4b0d-b43f-93c536419c6c` at
 `65c7a40b759a473891bb8c9fbba9b91c`. Check `/_cloudflare/health` for 85
 assets afterward. Do not delete either namespace until the later database
 activation is verified.
+
+## Navigation and content release — 2026-12-06
+
+Site commit `09dbd78` restores the pre-expansion student navigation order on
+Inicio. Newly added sections appear last in Más on mobile and desktop. The
+shared public-page header uses a compact, accessible mobile menu. Actualidad
+and Sobre OdontoUdeC gained practical guidance. The site validator now checks
+unique titles and descriptions and the presence of interactive tool forms.
+
+Worker commit `7b6ed56` serves a scoped KV overlay before the unchanged base
+namespace. The overlay `ODONTOUDEC_NAV_OVERLAY_09dbd78`
+(`ca734fb02bd540848282c28d7e0797b3`) contains 218 changed public HTML/CSS
+files plus `_release.json`. All 218 hashes and the exact set of 219 keys were
+verified. It excludes the existing survey-options asset, which stays only in
+the base namespace `e2010874a1034abf84372bfd93fe1626`. No Supabase data or
+schema was changed.
+
+Worker version 14 (`37c9ab70-10d4-4d99-a488-d02f5c9a248b`) inherited the
+seven production secrets and binds both KV namespaces. Deployment
+`7b160d21-5408-4c12-94e8-5643be9c2cf4` routes 100% of traffic to v14.
+Production health reports `ok`, 339 assets, seven secrets and
+`expansion-2027-09dbd78`. All 220 sitemap routes returned source-matching
+bytes, one H1 and the expected canonical. Chromium checked 390 and 1280 px:
+the mobile header is one row, the new sections are last in Más, and there is
+no horizontal overflow or JavaScript page error.
+
+Rollback: deploy v13 `78ff1a22-738b-4610-9841-53311fc45128` at 100%.
+That version ignores the overlay and serves the prior static release.
+
+An incomplete, unbound upload namespace
+`ODONTOUDEC_STATIC_ASSETS_2027_09dbd78`
+(`72be7a7b9dbd41e99279957db51bb06b`) has 17 files from release staging.
+Automatic approval review rejected its deletion because it is irreversible
+and was not separately authorized. It has no production binding.
