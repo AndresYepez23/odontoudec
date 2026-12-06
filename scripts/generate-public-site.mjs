@@ -7,6 +7,8 @@ import { libraryMarkup, libraryRoute } from './public-library.mjs';
 import { opportunityHead, opportunityMarkup } from './public-opportunities.mjs';
 import { communityLibraryBody, communityLibraryHead, communityLibraryRoute } from './community-library.mjs';
 import { marketRoute, marketMarkup, marketHead, marketAdminRoute, marketAdminMarkup, marketAdminHead } from './market-pages.mjs';
+import { guideGroups } from './public-guide-groups.mjs';
+import { guidePractice } from './public-guide-practice.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -48,19 +50,31 @@ function add(route, body, options = {}) {
   if (!options.robots?.includes('noindex')) routes.push(route);
 }
 
-const areaLabels = {
-  universidad: 'Universidad', cartagena: 'Cartagena', odontologia: 'Odontología',
-  oportunidades: 'Oportunidades', pacientes: 'Salud oral', comunidad: 'Comunidad',
-  biblioteca: 'Biblioteca', actualidad: 'Actualidad'
-};
 const areaIcon = (area, className) => `<svg class="${className}" aria-hidden="true" viewBox="0 0 128 128"><use href="/assets/public-editorial-icons.svg#${area}"></use></svg>`;
-const intro = (title, description, area, kind) => area ? `<header class="public-intro public-intro-illustrated">
+const landingPhotos = {
+  universidad: {
+    path: '/assets/editorial/universidad-cartagena.webp', width: 800, height: 600,
+    alt: 'Patio arbolado y galerías del claustro de la Universidad de Cartagena',
+    author: 'María Cristina Garzón Cifuentes',
+    source: 'https://commons.wikimedia.org/wiki/File:UNIVERSIDAD_DE_CARTAGENA.JPG'
+  },
+  cartagena: {
+    path: '/assets/editorial/torre-reloj-cartagena.webp', width: 800, height: 600,
+    alt: 'Torre del Reloj y entrada a la ciudad amurallada de Cartagena de Indias',
+    author: 'Jestrada17',
+    source: 'https://commons.wikimedia.org/wiki/File:Torre_del_Reloj_-_Cartagena_de_Indias.jpg'
+  }
+};
+const intro = (title, description, area, kind, photo) => area ? `<header class="public-intro public-intro-illustrated${photo ? ' public-intro-photo' : ''}">
 <div class="public-hero-copy">
-<span class="public-eyebrow">${areaIcon(area, 'public-eyebrow-icon')}${escape(kind || areaLabels[area])} · ${escape(areaLabels[area])}</span>
+${kind ? `<span class="public-eyebrow">${escape(kind)}</span>` : ''}
 <h1>${escape(title)}</h1>
 <p>${escape(description)}</p>
 </div>
-<div class="public-hero-illustration">${areaIcon(area, 'public-hero-icon')}</div>
+${photo ? `<figure class="public-hero-photo">
+<img src="${escape(photo.path)}" width="${photo.width}" height="${photo.height}" alt="${escape(photo.alt)}">
+<figcaption><a href="${escape(photo.source)}">Foto de ${escape(photo.author)}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y convertida a WebP</figcaption>
+</figure>` : `<div class="public-hero-illustration">${areaIcon(area, 'public-hero-icon')}</div>`}
 </header>` : `<header class="public-intro">
 <h1>${escape(title)}</h1>
 <p>${escape(description)}</p>
@@ -68,6 +82,29 @@ const intro = (title, description, area, kind) => area ? `<header class="public-
 const list = (items, heading = 'h2') => `<ul class="public-list">${items.map(item =>
   `<li><${heading}><a href="${escape(item.path)}">${escape(item.title)}</a></${heading}><p>${escape(item.description)}</p></li>`
 ).join('\n')}</ul>`;
+const jumps = (sections, label) => `<nav class="public-jumps" aria-label="${escape(label)}"><ul>${sections
+  .map(({ id, title }) => `<li><a href="#${escape(id)}">${escape(title)}</a></li>`).join('')}</ul></nav>`;
+const landingSection = ({ id, title, description, items }) => `<section class="public-topic" aria-labelledby="${id}">
+<h2 id="${id}">${escape(title)}</h2>
+${description ? `<p>${escape(description)}</p>` : ''}
+${list(items, 'h3')}
+</section>`;
+
+function groupedLandings(area, items) {
+  const remaining = new Map(items.filter(item => item.slug).map(item => [item.slug, item]));
+  const sections = guideGroups[area].map(({ id, title, description, slugs }) => ({
+    id, title, description, items: slugs.map(slug => {
+      const guide = remaining.get(slug);
+      assert(guide, `Guía fuera de área o repetida en ${id}: ${slug}`);
+      remaining.delete(slug);
+      return guide;
+    })
+  }));
+  if (remaining.size) sections.push({ id: 'otras-guias', title: 'Otras guías', items: [...remaining.values()] });
+  const resources = items.filter(item => !item.slug);
+  if (resources.length) sections.push({ id: 'recursos', title: 'Recursos para seguir estudiando', items: resources });
+  return jumps(sections, 'Temas de la sección') + sections.map(landingSection).join('\n');
+}
 
 const guides = [];
 for (const file of readdirSync(new URL('content/', root)).filter(file => file.endsWith('.json')).sort()) {
@@ -132,15 +169,23 @@ for (const [area, [title, description]] of Object.entries(areas)) {
   const landingClass = `public-landing public-area-${area}`;
   if (area === 'biblioteca') {
     const resources = JSON.parse(read('content/biblioteca/recursos.json'));
-    add(libraryRoute, intro(title, description, area, 'Explora') + libraryMarkup(resources, items), {
+    const sections = [
+      { id: 'recursos-titulo', title: 'Recursos seleccionados' },
+      { id: 'biblioteca-guias', title: 'Guías para investigar' },
+      { id: 'biblioteca-comunidad', title: 'Materiales de la comunidad' }
+    ];
+    add(libraryRoute, intro(title, description, area) + jumps(sections, 'En la biblioteca') + libraryMarkup(resources, items), {
       head: '<link rel="stylesheet" href="/assets/public-library.css">\n<script src="/assets/public-library.js" defer></script>',
       mainClass: landingClass
     });
     continue;
   }
   if (area === 'oportunidades') {
+    const guidesSection = { id: 'guias-postulacion', title: 'Guías para postularte', items };
     add({ path: areaPath(area), title, description },
-      intro(title, description, area, 'Explora') + opportunityMarkup() + '<h2>Guías para postularte</h2>' + list(items, 'h3'),
+      intro(title, description, area) + jumps([
+        { id: 'oportunidades-catalogo', title: 'Convocatorias y canales' }, guidesSection
+      ], 'Explorar oportunidades') + opportunityMarkup() + landingSection(guidesSection),
       { head: opportunityHead, mainClass: landingClass });
     continue;
   }
@@ -150,7 +195,7 @@ for (const [area, [title, description]] of Object.entries(areas)) {
       const entries = published.filter(guide => guide.category === key);
       return entries.length ? `<section><h3>${escape(label)}</h3>${list(entries, 'h4')}</section>` : '';
     }).join('');
-    add({ path: areaPath(area), title, description }, intro(title, description, area, 'Explora') +
+    add({ path: areaPath(area), title, description }, intro(title, description, area) +
       (published.length ? `<h2>Noticias publicadas</h2>${byCategory}` : '<p>Las noticias están en revisión editorial. Consulta los canales oficiales para información reciente.</p>') +
       `<section class="public-reading" aria-labelledby="verificar-aviso">
 <h2 id="verificar-aviso">Cómo comprobar un aviso antes de actuar</h2>
@@ -166,19 +211,27 @@ for (const [area, [title, description]] of Object.entries(areas)) {
   }
   if (area === 'comunidad') {
     const communityGuides = guides.filter(guide => guide.area === area);
-    add({ path: areaPath(area), title, description }, intro(title, description, area, 'Explora') +
+    add({ path: areaPath(area), title, description }, intro(title, description, area) +
       '<p>Los espacios participativos pueden requerir una cuenta. Antes de compartir datos de otras personas, revisa las normas y la privacidad de cada módulo.</p>' +
       '<h2>Espacios de participación</h2>' + list(supplemental.comunidad) +
       (communityGuides.length ? '<h2>Guías para participar con cuidado</h2>' + list(communityGuides) : ''), { mainClass: landingClass });
     continue;
   }
-  const programs = items.filter(item => item.slug?.startsWith('programa-'));
-  const topics = items.filter(item => !item.slug?.startsWith('programa-'));
-  const titleMarkup = area === 'universidad' ? '<h2>Trámites y servicios</h2>' : '';
-  const programMarkup = programs.length ? `<h2>Programas de pregrado</h2>${list(programs)}` : '';
+  const photo = landingPhotos[area];
+  let catalogue;
+  if (area === 'universidad') {
+    const sections = [
+      { id: 'tramites', title: 'Trámites y servicios', items: items.filter(item => !item.slug?.startsWith('programa-')) },
+      { id: 'programas', title: 'Programas de pregrado', items: items.filter(item => item.slug?.startsWith('programa-')) }
+    ];
+    catalogue = jumps(sections, 'Universidad de Cartagena') + sections.map(landingSection).join('\n');
+  } else if (Object.hasOwn(guideGroups, area)) {
+    catalogue = groupedLandings(area, items);
+  } else {
+    catalogue = landingSection({ id: 'guias', title: 'Guías para preparar tu consulta', items });
+  }
   if (items.length) add({ path: areaPath(area), title, description },
-    intro(title, description, area, 'Explora') + titleMarkup + list(topics) + programMarkup,
-    { mainClass: landingClass });
+    intro(title, description, area, null, photo) + catalogue, { mainClass: landingClass });
 }
 
 for (const guide of guides) {
@@ -195,13 +248,23 @@ for (const guide of guides) {
     `Lecturas relacionadas repetidas o excesivas: ${guide.slug}`);
   const article = sections.map((section, index) => `<section id="seccion-${index + 1}" class="public-article-section"><h2>${escape(section.title)}</h2>
 ${section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('\n')}</section>`).join('\n');
+  const practice = guidePractice[guide.slug];
+  const tocItems = `<ol>${sections.map((section, index) =>
+    `<li><a href="#seccion-${index + 1}">${escape(section.title)}</a></li>`).join('')}
+<li><a href="#fuentes">Fuentes</a></li></ol>`;
   const toc = `<nav class="public-toc" aria-label="Contenido de la guía">
-<p class="public-toc-title">En esta guía</p>
-<ol>${sections.map((section, index) => `<li><a href="#seccion-${index + 1}">${escape(section.title)}</a></li>`).join('')}</ol>
-</nav>`;
-  const guideKind = guide.slug.startsWith('programa-') ? 'Programa de pregrado'
-    : area === 'actualidad' ? 'Noticia' : area === 'pacientes' ? 'Para pacientes'
-      : area === 'odontologia' ? 'Guía de estudio' : 'Guía práctica';
+<p class="public-toc-title">En esta guía</p>${tocItems}
+</nav>
+<details class="public-toc-mobile">
+<summary>Ir a un apartado</summary>
+<nav aria-label="Contenido de la guía">${tocItems}</nav>
+</details>`;
+  const guideKind = guide.slug.startsWith('programa-') ? 'Programa de pregrado' : null;
+  const practicePanel = practice ? `<section class="public-practice" aria-labelledby="pasos-titulo">
+<h2 id="pasos-titulo">${escape(practice.title)}</h2>
+<ol>${practice.steps.map(({ label, text }) => `<li><strong>${escape(label)}</strong> ${escape(text)}</li>`).join('')}</ol>
+${practice.link ? `<a href="${escape(practice.link.path)}">${escape(practice.link.label)}</a>` : ''}
+</section>` : '';
   const contextNotice = area === 'pacientes'
     ? '<aside class="public-context" aria-label="Alcance de esta guía">Información educativa general. No sustituye una valoración odontológica individual ni confirma disponibilidad de atención. Ante síntomas urgentes, utiliza los servicios de salud de tu localidad.</aside>\n'
     : area === 'odontologia'
@@ -216,9 +279,9 @@ ${toc}
 <div class="public-article-body">
 <div class="public-article-meta"><span>Revisado el <time datetime="${reviewedAt}">${new Intl.DateTimeFormat('es-CO', {
   dateStyle: 'long', timeZone: 'UTC'
-}).format(new Date(reviewedAt))}</time></span><span>${sources.length} ${sources.length === 1 ? 'fuente' : 'fuentes'}</span>${area === 'actualidad' ? `<span>${escape(newsCategories[guide.category])} · ${escape(guide.authorName)}</span>` : ''}</div>
-${contextNotice}${article}
-<section><h2>Fuentes</h2><ul>${sources.map(source =>
+}).format(new Date(reviewedAt))}</time></span><a href="#fuentes">Ver ${sources.length === 1 ? 'la fuente' : `las ${sources.length} fuentes`}</a>${area === 'actualidad' ? `<span>${escape(newsCategories[guide.category])} · ${escape(guide.authorName)}</span>` : ''}</div>
+${contextNotice}${practicePanel}${article}
+<section id="fuentes"><h2>Fuentes</h2><ul>${sources.map(source =>
   `<li><a href="${escape(source.url)}">${escape(source.label)}</a></li>`).join('')}</ul></section>
 ${related.length ? `<section><h2>Lecturas relacionadas</h2><ul>${related.map(item =>
     `<li><a href="${item.path}">${escape(item.title)}</a></li>`).join('')}</ul></section>` : ''}

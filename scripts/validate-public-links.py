@@ -39,7 +39,7 @@ class Page(HTMLParser):
         if tag == 'form' and attrs.get('data-tool'):
             self.tool_forms += 1
         for key in {'a': ('href',), 'img': ('src',), 'script': ('src',),
-                    'link': ('href',), 'form': ('action',)}.get(tag, ()):
+                    'link': ('href',), 'form': ('action',), 'use': ('href',)}.get(tag, ()):
             value = attrs.get(key)
             if value and not (tag == 'link' and attrs.get('rel') == 'canonical'):
                 self.links.append(value)
@@ -81,6 +81,7 @@ def main():
     if len(expected) != len(set(expected)):
         problems.append('Hay rutas públicas repetidas.')
     cache = {}
+    svg_ids = {}
     destinations = set()
     titles = {}
     descriptions = {}
@@ -118,6 +119,11 @@ def main():
                 problems.append(f'Enlace local sin destino: {address} → {raw}')
             elif fragment and target.suffix == '.html' and fragment not in parsed(target, cache).ids:
                 problems.append(f'Ancla sin destino: {address} → {raw}')
+            elif fragment and target.suffix == '.svg':
+                if target not in svg_ids:
+                    svg_ids[target] = {element.get('id') for element in ElementTree.parse(target).iter()}
+                if fragment not in svg_ids[target]:
+                    problems.append(f'Ilustración sin destino: {address} → {raw}')
     if problems:
         raise SystemExit('\n'.join(problems))
     print(f'{len(expected)} páginas públicas y {len(destinations)} destinos internos válidos.')

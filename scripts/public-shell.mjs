@@ -11,11 +11,11 @@ export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
 
-export function navigationLinks(active = '', { mobile = false } = {}) {
+export function navigationLinks(active = '', { mobile = false, currentKind = 'page' } = {}) {
   const compact = new Set(['/', '/academia.html', '/comunidad.html', '/mi-espacio.html']);
   return navigation.filter(([, path]) => !mobile || !compact.has(path)).map(([label, path]) => {
     const attributes = [
-      path === active && 'aria-current="page"',
+      path === active && `aria-current="${currentKind}"`,
       mobile && 'class="more-section-link"'
     ].filter(Boolean).join(' ');
     return `<a href="${path}"${attributes ? ` ${attributes}` : ''}>${label}</a>`;
@@ -39,6 +39,7 @@ export function metadata({ path, title, description, robots, type = 'website' })
 
 export function page({ path, title, description, body, crumbs = [], area, robots, type, head = '', mainClass = '' }) {
   const entries = [['Inicio', '/'], ...crumbs, [title, path]];
+  const navLinks = navigationLinks(area || path, { currentKind: area && area !== path ? 'location' : 'page' });
   const breadcrumbData = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: entries.map(([name, url], index) => ({
@@ -64,10 +65,10 @@ ${head}
   <div class="public-wrap public-header-row">
     <a class="public-brand" href="/"><img src="/assets/escudo-odontoudec-128.webp" width="42" height="42" alt="">OdontoUdeC</a>
     <a class="public-search-link" href="/buscar.html">Buscar</a>
-    <nav class="public-nav" aria-label="Navegación principal">${navigationLinks(area || path)}</nav>
+    <nav class="public-nav" aria-label="Navegación principal">${navLinks}</nav>
     <details class="public-nav-mobile">
       <summary>Menú</summary>
-      <nav aria-label="Navegación principal">${navigationLinks(area || path)}</nav>
+      <nav aria-label="Navegación principal">${navLinks}</nav>
     </details>
   </div>
 </header>
