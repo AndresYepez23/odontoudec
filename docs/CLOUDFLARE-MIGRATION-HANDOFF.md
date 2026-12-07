@@ -140,3 +140,180 @@ Keep all mail/authentication records DNS-only. Before nameserver cutover, audit 
 - Resend DKIM TXT, DMARC TXT, and two sending CNAMEs are DNS-only.
 - A live HTTP smoke test from the execution environment was blocked by outbound-domain restrictions. Cloudflare API confirms deployment, routing source, assets, secrets, custom domains, and active zone; user should still test critical browser flows.
 - Netlify remains intact as rollback until end-to-end verification is complete.
+
+## Editorial API synchronization prepared — 2026-12-05
+
+The `integration/editorial-worker-sync` branch prepares the Cloudflare Worker for the
+editorial actions added to `netlify/functions/admin-api.js` on
+`expansion/odontoudec-2027`. **This branch has not been deployed.** The active
+`odontoudec-staging` deployment remains `b185d11b-cde7-462f-bf86-7489a6bf9dbb`
+(version `5519f354-72f8-4b0d-b43f-93c536419c6c`, 100% traffic), as confirmed
+through the Cloudflare API on 2026-12-05. Its `admin-api.js` has no editorial actions.
+
+Commit `7cf27f8` deleted the four `src/` files while adding the production
+verification note. This branch restores them from `1fdd872`, the last commit
+containing the full Worker source. The restored `src/admin-api.js` matched the
+current Cloudflare module before the editorial additions. It preserves the
+`createAdminHandler(env)` adapter, the Fetch router in `src/worker.js`, the three
+existing function routes, and the `ODO_ASSETS` KV binding. The new administrative
+actions are `editorial`, `editorial-item`, `editorial-history`, `editorial-export`,
+`editorial-save`, and `editorial-status`.
+
+Run the local Worker integration checks with:
+
+```sh
+node --test scripts/test-worker-editorial.mjs
+git diff --check
+```
+
+Do not use a direct `PUT /workers/scripts/odontoudec-staging`: that endpoint
+activates code immediately. The release uses the Versions endpoint without
+traffic, followed by a separate deployment. The current deployed KV namespace
+contains 85 keys and remains the rollback target. The new version must retain
+all seven secrets through explicit `inherit` bindings from the deployed version.
+
+## Static-first release prepared on 2026-12-05
+
+Supabase is on the Free plan with no verified database backup, so the three
+new SQL migrations remain unapplied. `survey-submissions` v6 and
+`patient-bank-intake` v8 are deployed and backward compatible with the present
+schema. Market and editorial UI stay unpublished until the schema and access
+tests are ready.
+
+`scripts/build-kv-release.mjs` builds a reviewable KV package from the clean
+expansion checkout. In `static-first` mode it preserves seven current pages or
+scripts that depend on backend rollout, and includes the other 331 public files.
+The package contains 338 values (about 6.84 MB) plus `_release.json`: 339 keys
+total. `scripts/verify-kv-release.mjs` checked the 220 sitemap routes, hashes,
+MIME types, exclusion list and 6,108 HTML/CSS/PWA links. Browser checks at 390
+and 1280 px loaded the mixed site without JavaScript errors, missing local
+assets or horizontal overflow. The Worker tests passed 9/9.
+
+The package was built from expansion commit `8457844`; Worker cache and release
+marker use `expansion-2027-8457844`. A new KV namespace must receive all 339
+keys; never overwrite the current namespace. Stage the Worker as a new version
+with `ODO_ASSETS` bound to that namespace, inherited secrets from version
+`5519f354-72f8-4b0d-b43f-93c536419c6c`, and zero production traffic.
+Check its health, index, sitemap, version URL, functions, 404, and critical
+mobile routes. Only then deploy it to the domain. Rollback deploys the old
+Worker version, which still binds the untouched old KV namespace. Database
+changes and their data require a separate backup and rollback plan.
+
+### Remote staging result
+
+The isolated namespace `ODONTOUDEC_STATIC_ASSETS_2027_8457844`
+(`e2010874a1034abf84372bfd93fe1626`) now contains all 339 expected keys.
+Cloudflare listed 339 keys and returned the correct release marker. SHA-256
+matches were checked after upload for `index.html`, `404.html`, `sitemap.xml`,
+the large PDF worker, and the preserved survey and admin script. The previous
+namespace `65c7a40b759a473891bb8c9fbba9b91c` was not modified.
+
+Worker version 13 (`78ff1a22-738b-4610-9841-53311fc45128`) was uploaded
+without a deployment. Its `ODO_ASSETS` binding points to the isolated namespace
+and all seven `secret_text` bindings were inherited from the preceding version.
+Cloudflare's Versions API accepted only `version_id: "latest"` for inheritance;
+the uploader checked that `latest` was exactly the deployed version
+`5519f354-72f8-4b0d-b43f-93c536419c6c` immediately before upload.
+The deployment list still shows that old version at 100% traffic.
+
+Version URLs remained disabled. Automatic approval review rejected enabling
+them because they would add a public URL for a Worker with production bindings.
+The owner subsequently requested direct publication. The Worker version was
+therefore deployed to the existing domain, with the old version and KV kept for
+rollback.
+
+### Production activation
+
+Deployment `0892134d-66bc-4b6e-97a3-b4bedd9a24f3` now assigns 100% of
+`odontoudec-staging` traffic to version 13
+(`78ff1a22-738b-4610-9841-53311fc45128`). The domain health response is
+`ok`, reports 339 assets, seven configured secrets and release
+`expansion-2027-8457844`. A `curl` crawl checked all 220 indexable routes for
+HTTP 200, H1 and canonical, with no failures. Chromium loaded eight key routes
+at 390 and 1280 px without JavaScript errors or horizontal overflow. The
+SDK asset serves as JavaScript, `sitemap.xml` as XML, and missing routes return
+`404.html` with HTTP 404. Unauthenticated requests to the three server
+functions returned HTTP 401. No authenticated or database write flow was
+tested during activation. The market and editorial SQL migrations remain
+unapplied; their UI is still held from this release.
+
+Rollback: deploy version 12 `5519f354-72f8-4b0d-b43f-93c536419c6c` at
+100% to rebind the untouched original KV namespace
+`65c7a40b759a473891bb8c9fbba9b91c`. Check `/_cloudflare/health` for 85
+assets afterward. Do not delete either namespace until the later database
+activation is verified.
+
+## Navigation and content release — 2026-12-06
+
+Site commit `09dbd78` restores the pre-expansion student navigation order on
+Inicio. Newly added sections appear last in Más on mobile and desktop. The
+shared public-page header uses a compact, accessible mobile menu. Actualidad
+and Sobre OdontoUdeC gained practical guidance. The site validator now checks
+unique titles and descriptions and the presence of interactive tool forms.
+
+Worker commit `7b6ed56` serves a scoped KV overlay before the unchanged base
+namespace. The overlay `ODONTOUDEC_NAV_OVERLAY_09dbd78`
+(`ca734fb02bd540848282c28d7e0797b3`) contains 218 changed public HTML/CSS
+files plus `_release.json`. All 218 hashes and the exact set of 219 keys were
+verified. It excludes the existing survey-options asset, which stays only in
+the base namespace `e2010874a1034abf84372bfd93fe1626`. No Supabase data or
+schema was changed.
+
+Worker version 14 (`37c9ab70-10d4-4d99-a488-d02f5c9a248b`) inherited the
+seven production secrets and binds both KV namespaces. Deployment
+`7b160d21-5408-4c12-94e8-5643be9c2cf4` routes 100% of traffic to v14.
+Production health reports `ok`, 339 assets, seven secrets and
+`expansion-2027-09dbd78`. All 220 sitemap routes returned source-matching
+bytes, one H1 and the expected canonical. Chromium checked 390 and 1280 px:
+the mobile header is one row, the new sections are last in Más, and there is
+no horizontal overflow or JavaScript page error.
+
+Rollback: deploy v13 `78ff1a22-738b-4610-9841-53311fc45128` at 100%.
+That version ignores the overlay and serves the prior static release.
+
+An incomplete, unbound upload namespace
+`ODONTOUDEC_STATIC_ASSETS_2027_09dbd78`
+(`72be7a7b9dbd41e99279957db51bb06b`) had 17 files from release staging.
+The owner explicitly authorized cleanup on 2026-12-06. After confirming v14
+did not bind that namespace, it was deleted. The earlier automatic review had
+rejected deletion before that authorization.
+
+## Illustrated guide release — 2026-12-06
+
+Site commit `ab43daa` adds eight original, decorative SVG illustrations and
+topic colors. The 177 generated guides now have an article-specific table of
+contents derived from their real section headings, source count and review
+date. The topic landing pages use readable cards. The text and cited sources
+remain specific to each guide; this release did not generate duplicate article
+prose or unsourced factual diagrams.
+
+Worker commit `db96f8b` sets cache release `expansion-2027-ab43daa` and binds
+the new overlay `ODONTOUDEC_VISUAL_OVERLAY_AB43DAA`
+(`7ed2f470b6e74dbe950f065bee8dd261`). It contains 219 changed public
+HTML/CSS/SVG assets plus `_release.json`, including every file from the v14
+overlay. The base namespace remains `e2010874a1034abf84372bfd93fe1626`;
+the separate survey-options file was not uploaded again. All 219 hashes and
+the exact 220-key set were verified before activation.
+
+Worker version 15 (`32a1b419-06ea-434f-a465-bcecc2e6a868`) retained all
+seven production secrets. Deployment `bf4217e4-2d99-49d8-91d6-48b869b6a24f`
+routes 100% of traffic to v15. Health reports `ok`, 340 assets and seven
+secrets. All 220 sitemap pages matched source bytes, H1 and canonical. Live
+Chromium checks at 390 and 1280 px found rendered SVG art, working table of
+contents links, no horizontal overflow and no JavaScript page error.
+
+Rollback: deploy v14 `37c9ab70-10d4-4d99-a488-d02f5c9a248b` at 100%. Its
+overlay `ca734fb02bd540848282c28d7e0797b3` is intentionally retained.
+
+## Guide navigation and photographs
+
+Site commit `fbdebe0` groups 80 guides by topic, collapses the guide index
+on mobile, adds step lists to eight guides and credits the two new Commons
+photographs on Universidad and Cartagena.
+
+Worker commit `0c3eb58` uses overlay `77e44e960bac42a2adcc2f3078d3b15d`.
+All 221 asset hashes matched before activation. Deployment
+`a7af511a-1ee5-428b-890e-b9acfeb99423` directs 100% of traffic to v16
+(`76b13de0-4766-4ae4-aaee-ed1a6d0f052c`). Production health reports 342
+assets. All 220 sitemap routes and both photos matched the published files.
+For rollback, deploy v15 `32a1b419-06ea-434f-a465-bcecc2e6a868` at 100%.
