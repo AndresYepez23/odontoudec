@@ -1,0 +1,54 @@
+#community-library-filters label {
+  min-width: 0;
+}
+#community-library-account {
+  color: #60566c;
+}
+.community-library-results {
+  display: grid;
+  gap: .8rem;
+}
+.community-library-item {
+  border-top: 1px solid #ded6e7;
+  padding: .8rem 0;
+}
+.community-library-item h2,
+.community-library-item p {
+  margin: 0 0 .4rem;
+}
+.community-library-item h2 {
+  color: #32105f;
+  font-size: 1.2rem;
+}
+.community-library-item p {
+  max-width: 70ch;
+  overflow-wrap: anywhere;
+}
+.community-library-item .community-library-meta {
+  font-size: .9rem;
+  color: #60566c;
+}
+.community-library-item button,
+.community-library-pages button {
+  min-height: 2.75rem;
+  border: 1px solid #54218b;
+  border-radius: .4rem;
+  background: white;
+  color: #32105f;
+  font: inherit;
+  font-weight: 700;
+  padding: .4rem .75rem;
+  cursor: pointer;
+}
+.community-library-item button:disabled,
+.community-library-pages button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+.community-library-pages {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-block: 1.3rem;
+}

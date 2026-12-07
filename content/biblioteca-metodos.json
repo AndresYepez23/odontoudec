@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "leer-registro-ensayo-clinico",
+    "area": "biblioteca",
+    "title": "Cómo leer el registro de un ensayo clínico",
+    "description": "Ubica objetivo, estado, criterios, resultados y fechas en ClinicalTrials.gov sin confundir registro con eficacia.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Empieza por la pregunta y el estado", "paragraphs": [
+        "Busca el identificador NCT y comprueba que el título, la afección y la intervención coincidan con el estudio que quieres revisar. ClinicalTrials.gov distingue estudios intervencionales y observacionales. Lee la descripción breve y el desenlace principal antes de extraer una conclusión. Una intervención registrada puede estar aún en reclutamiento, terminada o detenida; ninguno de esos estados equivale por sí solo a un resultado favorable.",
+        "Revisa la fecha de actualización del registro y el historial de cambios cuando el detalle importe. Contrasta las fechas de inicio, finalización y publicación de resultados. Un registro puede modificarse durante el proyecto; anota qué versión consultaste. Si estás preparando una revisión, guarda el identificador junto con el enlace para evitar contar varias veces el mismo estudio." ]},
+      {"title": "Lee diseño y población", "paragraphs": [
+        "En las secciones de diseño identifica asignación, grupos comparados y medidas de resultado. Después examina los criterios de inclusión y exclusión: delimitan a quiénes se pretendía estudiar. Pregunta si esa población se parece a la de tu pregunta académica y si el resultado medido es clínicamente relevante. No extrapoles un estudio sobre una población específica a todos los pacientes odontológicos.",
+        "En la ficha también pueden figurar patrocinador, colaboradores y sitios. Estos datos sirven para reconocer quién organiza el trabajo y dónde se realiza; no son una medida automática de calidad. Si una cita académica afirma que el ensayo demostró un efecto, busca además resultados y una publicación revisada. Distingue el protocolo previsto de los datos observados." ]},
+      {"title": "Contrasta resultados y publicación", "paragraphs": [
+        "La pestaña de resultados, cuando existe, presenta medidas y eventos adversos con su propia estructura. Lee denominadores, grupos y periodo de seguimiento antes de comparar porcentajes. Comprueba si el registro enlaza artículos y si el artículo corresponde al mismo NCT. Si no aparecen resultados, escribe «sin resultados publicados en el registro consultado», no «sin efecto». Esta guía ayuda a leer registros; la evaluación crítica del estudio requiere revisar métodos, sesgos y evidencia relacionada." ]}
+    ],
+    "sources": [
+      {"label": "ClinicalTrials.gov · Cómo leer un registro", "url": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"},
+      {"label": "ClinicalTrials.gov · Cómo leer resultados", "url": "https://clinicaltrials.gov/study-basics/how-to-read-study-results"}
+    ],
+    "related": ["leer-criticamente-un-articulo", "usar-prisma-revision-sistematica"]
+  },
+  {
+    "slug": "distinguir-preprint-articulo-revisado",
+    "area": "biblioteca",
+    "title": "Cómo distinguir un preprint de un artículo revisado",
+    "description": "Comprueba versión, revisión por pares y publicación posterior antes de citar un hallazgo de salud.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Reconoce la etapa del documento", "paragraphs": [
+        "Un preprint difunde un manuscrito antes de que complete la revisión por pares de una revista. Puede ayudar a conocer trabajo reciente, pero sus métodos y conclusiones todavía pueden cambiar. La Biblioteca Nacional de Medicina de Estados Unidos señala que el estado de revisión es la distinción clave entre un preprint y un manuscrito aceptado o artículo publicado. Busca una marca visible de preprint, la plataforma que lo aloja y la fecha de esa versión.",
+        "Que un registro aparezca en PubMed o PubMed Central no significa por sí solo que haya sido revisado por pares: el programa piloto de preprints de NIH permite descubrir algunos manuscritos en esas bases. Consulta el tipo de documento y la nota del registro. Si una noticia o una guía omite esa diferencia, vuelve al documento original antes de repetir la afirmación." ]},
+      {"title": "Busca versiones posteriores", "paragraphs": [
+        "Revisa si la página del preprint enlaza una publicación de revista, un DOI adicional o una versión revisada. Compara título, autores, población, desenlaces y resultados: un cambio pequeño en el resumen puede ocultar una modificación relevante en el análisis. Guarda los dos enlaces cuando expliques la evolución de un hallazgo, indicando qué versión usaste para cada cifra.",
+        "No supongas que toda publicación posterior confirma el texto inicial. Tampoco descartes automáticamente un preprint para una pregunta de investigación: puede describir trabajo en curso, siempre que señales su condición y límites. Para decisiones clínicas, contrasta con revisiones y guías pertinentes y solicita la valoración de un profesional competente." ]},
+      {"title": "Cita con transparencia", "paragraphs": [
+        "Al redactar, identifica el servidor, año y estado de revisión, y evita presentar una conclusión provisional como consenso. Si el trabajo ya fue publicado, comprueba cuál versión exige citar tu institución o revista. Registra la fecha de consulta porque la página del preprint puede actualizarse. La utilidad de una fuente depende de su pertinencia y de cómo se evaluó, no solo del lugar donde apareció en una búsqueda." ]}
+    ],
+    "sources": [
+      {"label": "PMC · Programa piloto de preprints de NIH", "url": "https://pmc.ncbi.nlm.nih.gov/about/nihpreprints/"},
+      {"label": "PubMed · Ayuda y tipos de publicaciones", "url": "https://pubmed.ncbi.nlm.nih.gov/help/"}
+    ],
+    "related": ["evaluar-revista-antes-de-enviar-articulo", "leer-criticamente-un-articulo"]
+  },
+  {
+    "slug": "interpretar-certeza-evidencia-grade",
+    "area": "biblioteca",
+    "title": "Cómo interpretar la certeza de la evidencia con GRADE",
+    "description": "Lee una tabla de hallazgos y separa certeza de magnitud del efecto y de recomendaciones.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Identifica el resultado evaluado", "paragraphs": [
+        "Una revisión puede atribuir distinta certeza a cada desenlace: por ejemplo, dolor, función y efectos no deseados. Al abrir una tabla de hallazgos, localiza primero población, intervención, comparación, resultado y tiempo de seguimiento. Lee el número de estudios y participantes para ese resultado concreto. No traslades la etiqueta de certeza de un desenlace a toda la intervención ni sustituyas la descripción del efecto por una sola palabra.",
+        "GRADE es un marco para valorar cuánta confianza merece una estimación y hacer explícitas las razones. Su clasificación suele expresarse como alta, moderada, baja o muy baja. La categoría no dice cuánto beneficio existe: un efecto grande puede apoyarse en evidencia incierta, y un efecto pequeño puede estar estimado con mayor confianza." ]},
+      {"title": "Revisa por qué cambió la certeza", "paragraphs": [
+        "Busca las notas al pie de la tabla y las explicaciones de los autores. Riesgo de sesgo, resultados inconsistentes, aplicabilidad indirecta, imprecisión y sesgo de publicación pueden reducir la confianza. Una muestra pequeña no es la única causa posible de imprecisión: observa el intervalo de confianza y si abarca resultados que llevarían a decisiones distintas. Comprueba que los autores expliquen sus juicios en vez de limitarte al símbolo de una tabla.",
+        "Compara el efecto absoluto con el relativo y revisa la unidad utilizada. Un cambio porcentual llamativo puede corresponder a una diferencia absoluta pequeña. Si una revisión agrupa contextos muy diferentes, pregunta si sus pacientes, procedimientos y seguimiento se parecen a la situación que estudias. La certeza se interpreta en relación con una pregunta definida." ]},
+      {"title": "Separa evidencia y decisión", "paragraphs": [
+        "Una recomendación considera además beneficios, daños, preferencias, recursos y contexto. Por eso la certeza de un resultado no equivale automáticamente a una orden clínica. Al resumir una revisión, escribe el efecto estimado, su incertidumbre, el desenlace y las razones de la calificación. Si la revisión es antigua, verifica si existe actualización. Esta guía sirve para lectura académica, no para decidir un tratamiento individual." ]}
+    ],
+    "sources": [
+      {"label": "GRADE Working Group · Panorama del enfoque GRADE", "url": "https://book.gradepro.org/guideline/overview-of-the-grade-approach"},
+      {"label": "Cochrane · Qué son las revisiones sistemáticas", "url": "https://www.cochrane.org/evidence/what-are-systematic-reviews"}
+    ],
+    "related": ["usar-prisma-revision-sistematica", "leer-criticamente-un-articulo"]
+  }
+]

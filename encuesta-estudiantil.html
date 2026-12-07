@@ -15,6 +15,8 @@ main{width:min(100% - 32px,820px);margin:38px auto 70px}.intro{padding:clamp(23p
 .kicker{color:#9a7416;text-transform:uppercase;letter-spacing:.13em;font-size:.72rem;font-weight:900}.intro h1{margin:9px 0 10px;color:var(--purple);font-size:clamp(2rem,5vw,3rem);line-height:1.08;letter-spacing:-.045em}.intro p{max-width:650px;color:#665b70;margin:0}.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:19px}.pill{padding:6px 11px;border:1px solid #e7dcef;border-radius:99px;background:#fff;color:#63447e;font-size:.78rem;font-weight:750}
 #status{margin:18px 0;padding:17px 19px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--muted)}#status strong{color:var(--purple)}
 .auth-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 17px;border-radius:12px;background:var(--purple);color:#fff;text-decoration:none;font-weight:800;border:1px solid var(--purple)}.btn.alt{background:#fff;color:var(--purple);border-color:#dfd1eb}
+#resultPagination[hidden]{display:none}
+.aggregate-list{display:grid;gap:10px;margin-top:12px}.aggregate-group{border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px}.aggregate-group summary{cursor:pointer;font-weight:750;color:var(--purple)}.aggregate-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(80px,1fr) auto;align-items:center;gap:10px;margin-top:10px;font-size:.87rem}.aggregate-row span{overflow-wrap:anywhere}.aggregate-row progress{width:100%;height:12px;accent-color:var(--purple2)}
 #survey{display:grid;gap:15px;margin-top:20px}#questions{display:grid;gap:15px}.question{padding:21px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 5px 18px #32105f06}.q-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.q-num{flex:0 0 32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#f2eafa;color:var(--purple);font-weight:900}.question h2{margin:2px 0 0;color:var(--purple);font-size:1.05rem}.hint{font-size:.83rem;color:var(--muted);margin:5px 0 0}
 .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.option{display:flex;align-items:flex-start;gap:9px;padding:11px 12px;border:1px solid #eee8f2;border-radius:11px;background:#fdfcfe;cursor:pointer;font-size:.91rem}.option:hover{border-color:#cbb5dd;background:#faf6fd}.option input{accent-color:var(--purple);margin:4px 0 0;flex:0 0 auto}.question textarea{width:100%;min-height:105px;resize:vertical;padding:12px 13px;border:1px solid #ddd2e8;border-radius:11px;font:inherit;outline-color:var(--purple2)}.question textarea:focus,.option:focus-within{border-color:var(--purple2);box-shadow:0 0 0 3px #54218b14}
 .notice{padding:16px 18px;border:1px solid #f0dfae;border-radius:14px;background:#fff9e9;color:#69521c;font-size:.9rem;margin-top:20px}.notice strong{display:block;margin-bottom:3px}.hidden{display:none!important}
@@ -30,8 +32,8 @@ main{width:min(100% - 32px,820px);margin:38px auto 70px}.intro{padding:clamp(23p
 .explore-link .arrow{margin-left:auto;color:var(--purple2);font-weight:900}
 .explore-cta{margin-top:17px}
 @media(max-width:600px){.explore-links{grid-template-columns:1fr}}
-footer{text-align:center;padding:25px;color:#82778b;font-size:.8rem}
-@media(max-width:600px){main{margin-top:20px}.options{grid-template-columns:1fr}.question{padding:17px}.nav{padding:12px 16px}}
+footer{text-align:center;padding:25px;color:#665a74;font-size:.8rem}
+@media(max-width:600px){main{margin-top:20px}.options{grid-template-columns:1fr}.question{padding:17px}.nav{padding:12px 16px}.aggregate-row{grid-template-columns:minmax(0,1fr) 70px}.aggregate-row progress{grid-column:1 / -1;grid-row:2}}
 .brand-mark{background:transparent;padding:0;overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
 </style>
   <link rel="stylesheet" href="/assets/site-shell.css?v=20261110-1">
@@ -53,7 +55,8 @@ footer{text-align:center;padding:25px;color:#82778b;font-size:.8rem}
 <p>Un espacio para reconocer a quienes hacen parte de nuestra formación y comunidad. Responde con respeto y desde tu experiencia.</p>
 <div class="meta"><span class="pill">15 categorías</span><span class="pill">Una respuesta por categoría</span><span class="pill">Participación con cuenta</span></div>
 </section>
-<div id="status" role="status" aria-live="polite"><strong>Comprobando tu acceso…</strong></div>
+<div id="status" role="status" aria-live="polite" tabindex="-1"><strong>Comprobando tu acceso…</strong></div>
+<p id="surveyReceipt" class="hint hidden"></p>
 <div id="guest" class="question hidden">
 <strong style="color:var(--purple)">Para participar debes iniciar sesión.</strong>
 <p class="hint">Puedes consultar esta invitación sin cuenta. Para responder, necesitas una cuenta de estudiante en OdontoUdeC.</p>
@@ -64,6 +67,7 @@ footer{text-align:center;padding:25px;color:#82778b;font-size:.8rem}
 </div>
 
 <form id="survey" class="hidden" autocomplete="off">
+<p class="hint">Tu participación queda vinculada a tu cuenta. Solo el equipo administrador puede consultar las respuestas individuales.</p>
 <div id="questions"></div>
 <div class="auth-actions"><button class="btn" id="submitSurvey" type="submit">Enviar mi participación</button></div>
 </form>
@@ -79,17 +83,46 @@ footer{text-align:center;padding:25px;color:#82778b;font-size:.8rem}
   </div>
   <div class="auth-actions explore-cta"><a class="btn" href="/#inicio">Explorar OdontoUdeC</a><a class="btn alt" href="/#comunidad">Ir a la comunidad</a></div>
 </section>
-<section id="adminPanel" class="question hidden" style="margin-top:18px"><div class="q-head"><span class="q-num">A</span><div><h2>Resultados administrativos</h2><p class="hint">Acceso restringido a administradores. Cada respuesta está asociada a la identidad del estudiante.</p></div></div><button class="btn alt" id="refreshResults" type="button">Actualizar resultados</button><p id="adminSummary" class="hint" aria-live="polite"></p><div id="adminResults"></div></section>
+<section id="adminPanel" class="question hidden" style="margin-top:18px">
+  <div class="q-head"><div><h2>Resultados administrativos</h2><p class="hint">Acceso restringido a administradores. Cada respuesta está asociada a la identidad del estudiante.</p></div></div>
+  <button class="btn alt" id="refreshResults" type="button">Actualizar resultados</button>
+  <p id="adminSummary" class="hint" aria-live="polite"></p>
+  <section aria-labelledby="aggregateTitle">
+    <h3 id="aggregateTitle">Resumen agregado de la encuesta</h3>
+    <p class="hint">Muestra recuentos de las ocho categorías con opciones. Las respuestas escritas y la identidad no se incluyen en este resumen. Acceso exclusivo de administración.</p>
+    <button class="btn alt" id="loadAggregate" type="button">Calcular resumen agregado</button>
+    <button class="btn alt" id="downloadAggregate" type="button" hidden>Descargar resumen JSON</button>
+    <p id="aggregateStatus" class="hint" role="status"></p>
+    <div id="aggregateResults" class="aggregate-list"></div>
+  </section>
+  <div id="adminResults"></div>
+  <nav id="resultPagination" class="auth-actions" aria-label="Páginas de resultados" hidden>
+    <button class="btn alt" id="previousResults" type="button">Anterior</button>
+    <button class="btn alt" id="nextResults" type="button">Siguiente</button>
+  </nav>
+</section>
 
 </main>
 <footer>OdontoUdeC · Comunidad estudiantil de Odontología</footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/assets/vendor/supabase-js-2.120.0.js"></script>
 <script src="assets/encuesta-estudiantil-data.js"></script>
 <script>
 const SUPABASE_URL="https://jqbrheonqqsiijrprsqs.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY="sb_publishable_bXfNGlIlersAhrUNR99wlA_golwgRC8";
 const client=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
 const statusEl=document.getElementById("status");
+const adminPanel=document.getElementById("adminPanel");
+const adminSummary=document.getElementById("adminSummary");
+const refreshResults=document.getElementById("refreshResults");
+const previousResults=document.getElementById("previousResults");
+const nextResults=document.getElementById("nextResults");
+const aggregateButton=document.getElementById("loadAggregate");
+const aggregateDownload=document.getElementById("downloadAggregate");
+const aggregateStatus=document.getElementById("aggregateStatus");
+const aggregateResults=document.getElementById("aggregateResults");
+let aggregateExport=null;
+let adminPage=1;
+let adminPageCount=1;
 const safeReturn="/encuesta-estudiantil.html";
 const authUrl="/?returnTo="+encodeURIComponent(safeReturn)+"#acceso";
 document.getElementById("registerLink").href=authUrl;
@@ -100,7 +133,7 @@ function renderQuestions(){
  host.innerHTML=window.ODONTOUDEC_SURVEY.categories.map((category,index)=>{
   const head='<div class="q-head"><span class="q-num">'+(index+1)+'</span><div><h2>'+esc(category.title)+'</h2><p class="hint">'+(category.type==="free_text"?"Escribe el nombre o tu respuesta.":"Selecciona una sola opción.")+'</p></div></div>';
   if(category.type==="free_text"){
-   return '<section class="question">'+head+'<textarea name="'+esc(category.id)+'" maxlength="500" required placeholder="Escribe tu respuesta…" aria-label="'+esc(category.title)+'"></textarea></section>';
+   return '<section class="question">'+head+'<textarea name="'+esc(category.id)+'" minlength="2" maxlength="500" required placeholder="Escribe tu respuesta…" aria-label="'+esc(category.title)+'"></textarea></section>';
   }
   return '<fieldset class="question" style="border:1px solid var(--line);min-width:0"><legend class="hidden">'+esc(category.title)+'</legend>'+head+'<div class="options">'+category.options.map((option,i)=>'<label class="option"><input type="radio" name="'+esc(category.id)+'" value="'+esc(option)+'" required><span>'+esc(option)+'</span></label>').join("")+'</div></fieldset>';
  }).join("");
@@ -114,16 +147,56 @@ function collectAnswers(){
  }
  return answers;
 }
-function renderAdminResults(rows){
+function renderAdminResults({results:rows,total,page,page_size:pageSize}){
  const host=document.getElementById("adminResults");
- const summary=document.getElementById("adminSummary");
- summary.textContent="Participaciones registradas: "+rows.length;
- if(!rows.length){host.innerHTML='<p class="hint">Aún no hay participaciones.</p>';return;}
- host.innerHTML=rows.map((row,index)=>{
+ adminPage=page;
+ adminPageCount=Math.max(1,Math.ceil(total/pageSize));
+ adminSummary.textContent="Participaciones registradas: "+total+(adminPageCount>1?" · Página "+page+" de "+adminPageCount:"");
+ document.getElementById("resultPagination").hidden=adminPageCount<=1;
+ if(!total){host.innerHTML='<p class="hint">Aún no hay participaciones.</p>';return;}
+ host.innerHTML=rows.map(row=>{
   const student=row.student||{};
   const answers=Object.entries(row.answers||{}).map(([key,value])=>'<p><strong>'+esc(window.ODONTOUDEC_SURVEY.categories.find(c=>c.id===key)?.title||key)+':</strong> '+esc(value)+'</p>').join("");
   return '<details class="question"><summary><strong>'+esc(student.display_name||"Estudiante")+'</strong> · '+esc(student.public_id||row.user_id)+' · '+esc(student.semester?student.semester+" semestre":"Semestre no registrado")+' · '+esc(new Date(row.submitted_at).toLocaleString("es-CO"))+'</summary><div style="padding-top:12px">'+answers+'</div></details>';
  }).join("");
+}
+function renderAggregate(data){
+ const choiceCategories=window.ODONTOUDEC_SURVEY.categories.filter(category=>category.type!=="free_text");
+ if(!data?.ok||data.survey_key!=="reconocimientos-2026"||!Number.isFinite(Date.parse(data.captured_at))||
+    !Number.isSafeInteger(data.total)||data.total<0||
+    !Array.isArray(data.categories)||data.categories.length!==choiceCategories.length) throw new Error("Resumen incompleto.");
+ const byId=new Map(choiceCategories.map(category=>[category.id,category]));
+ const ids=new Set();
+ const groups=[];
+ for(const result of data.categories){
+  const category=byId.get(result.id);
+  if(!category||ids.has(result.id)||!Number.isSafeInteger(result.answered)||result.answered<0||result.answered>data.total||
+     !Array.isArray(result.choices)||result.choices.length!==category.options.length) throw new Error("Resumen incompleto.");
+  ids.add(result.id);
+  const seen=new Set();
+  let sum=0;
+  const group=document.createElement("details");group.className="aggregate-group";
+  const heading=document.createElement("summary");heading.textContent=category.title+" · "+result.answered+" respuestas válidas";
+  group.append(heading);
+  for(const choice of result.choices){
+   if(!category.options.includes(choice.label)||seen.has(choice.label)||!Number.isSafeInteger(choice.count)||choice.count<0||choice.count>result.answered) throw new Error("Resumen incompleto.");
+   seen.add(choice.label);sum+=choice.count;
+   const row=document.createElement("div");row.className="aggregate-row";
+   const label=document.createElement("span");label.textContent=choice.label;
+   const bar=document.createElement("progress");bar.max=Math.max(1,result.answered);bar.value=choice.count;
+   bar.setAttribute("aria-label",choice.label+": "+choice.count+" de "+result.answered);
+   const count=document.createElement("strong");count.textContent=String(choice.count);
+   row.append(label,bar,count);group.append(row);
+  }
+  if(sum!==result.answered) throw new Error("Resumen incompleto.");
+  groups.push(group);
+ }
+ aggregateResults.replaceChildren(...groups);
+ aggregateExport={survey_key:data.survey_key,total:data.total,captured_at:data.captured_at,
+  categories:data.categories.map(category=>({id:category.id,answered:category.answered,
+   choices:category.choices.map(choice=>({label:choice.label,count:choice.count}))}))};
+ aggregateDownload.hidden=false;
+ aggregateStatus.textContent="Participaciones: "+data.total+" · Solo categorías de selección. Consultado: "+new Date(data.captured_at).toLocaleString("es-CO");
 }
 async function functionErrorMessage(error,fallback){
  if(error?.context&&typeof error.context.json==="function"){
@@ -131,48 +204,110 @@ async function functionErrorMessage(error,fallback){
  }
  return fallback;
 }
-function showCompleted(){
- const form=document.getElementById("survey");
- form.classList.add("hidden");
+function validReceipt(receipt){
+ return typeof receipt?.id==="string"&&receipt.id.length>0&&
+  typeof receipt.submitted_at==="string"&&Number.isFinite(Date.parse(receipt.submitted_at));
+}
+function showCompleted(receipt){
+ document.getElementById("survey").classList.add("hidden");
  document.getElementById("guest").classList.add("hidden");
- statusEl.innerHTML='<strong>✓ Encuesta completada.</strong> Tu participación ya está registrada. Gracias por aportar a OdontoUdeC.';
+ statusEl.textContent="Encuesta completada. Tu participación está registrada.";
+ const receiptEl=document.getElementById("surveyReceipt");
+ receiptEl.textContent="Constancia "+receipt.id+" · "+new Date(receipt.submitted_at).toLocaleString("es-CO");
+ receiptEl.classList.remove("hidden");
  document.getElementById("exploreMore").classList.remove("hidden");
 }
 async function checkParticipation(){
  const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"status"}});
- if(error||!data?.ok) throw error||new Error("No se pudo comprobar tu participación.");
+ if(error||!data?.ok||typeof data.submitted!=="boolean"||(data.submitted&&!validReceipt(data.receipt))){
+  throw error||new Error("No se pudo comprobar tu participación.");
+ }
  return data;
 }
-async function loadAdminResults(){
- const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"admin_results"}});
- if(!error&&data?.ok){
-  document.getElementById("adminPanel").classList.remove("hidden");
-  renderAdminResults(data.results||[]);
-  return true;
+async function loadAdminResults(page=1){
+ if(refreshResults.disabled) return;
+ adminPanel.classList.remove("hidden");
+ refreshResults.disabled=previousResults.disabled=nextResults.disabled=true;
+ adminSummary.textContent="Consultando participaciones…";
+ try{
+  const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"admin_results",page}});
+  if(error) throw error;
+  if(!data?.ok||!Array.isArray(data.results)||!Number.isSafeInteger(data.total)||data.total<0||
+     !Number.isSafeInteger(data.page)||data.page<1||data.page>page||
+     !Number.isSafeInteger(data.page_size)||data.page_size<1) throw new Error("Resultados incompletos.");
+  renderAdminResults(data);
+ }catch(error){
+  document.getElementById("adminResults").replaceChildren();
+  document.getElementById("resultPagination").hidden=true;
+  if(error?.context?.status===403) adminPanel.classList.add("hidden");
+  adminSummary.textContent=await functionErrorMessage(error,"No se pudieron cargar los resultados. Inténtalo nuevamente.");
+ }finally{
+  refreshResults.disabled=false;
+  previousResults.disabled=adminPage<=1;
+  nextResults.disabled=adminPage>=adminPageCount;
  }
- if(error&&error.context?.status!==403){
-  document.getElementById("adminSummary").textContent=await functionErrorMessage(error,"No se pudieron cargar los resultados. Inténtalo nuevamente.");
- }
- return false;
+}
+async function loadAdminAggregate(){
+ if(aggregateButton.disabled) return;
+ aggregateButton.disabled=true;
+ aggregateStatus.textContent="Calculando resumen…";
+ try{
+  const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"admin_aggregate"}});
+  if(error) throw error;
+  renderAggregate(data);
+ }catch(error){
+  aggregateResults.replaceChildren();
+  aggregateExport=null;aggregateDownload.hidden=true;
+  if(error?.context?.status===403) adminPanel.classList.add("hidden");
+  aggregateStatus.textContent=await functionErrorMessage(error,"No se pudo calcular el resumen. Inténtalo nuevamente.");
+ }finally{aggregateButton.disabled=false;}
 }
 document.getElementById("survey").addEventListener("submit",async event=>{
  event.preventDefault();
  const form=event.currentTarget,button=document.getElementById("submitSurvey");
- if(!form.reportValidity()) return;
+ if(button.disabled||!form.reportValidity()) return;
  button.disabled=true;button.textContent="Enviando…";
  statusEl.textContent="Validando y registrando tu participación…";
- const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"submit",answers:collectAnswers()}});
- if(error||!data?.ok){
-  if(error?.context?.status===409){showCompleted();document.getElementById("exploreMore").scrollIntoView({behavior:"smooth",block:"center"});return;}
-  statusEl.textContent=data?.error||await functionErrorMessage(error,"No pudimos registrar tu respuesta. Inténtalo nuevamente.");
+ let receipt;
+ try{
+  const {data,error}=await client.functions.invoke("survey-submissions",{body:{action:"submit",answers:collectAnswers()}});
+  if(error) throw error;
+  if(data?.ok&&validReceipt(data.receipt)) receipt=data.receipt;
+ }catch(error){
+  const status=error?.context?.status;
+  if(status===400||status===401||status===403){
+   statusEl.textContent=await functionErrorMessage(error,"Revisa tu sesión y los datos del formulario.");
+   button.disabled=false;button.textContent="Enviar mi participación";
+   return;
+  }
+ }
+ if(!receipt){
+  try{
+   const participation=await checkParticipation();
+   if(participation.submitted) receipt=participation.receipt;
+  }catch{}
+ }
+ if(!receipt){
+  statusEl.textContent="No pudimos confirmar el registro. Puedes volver a intentar con las mismas respuestas.";
   button.disabled=false;button.textContent="Enviar mi participación";
   return;
  }
  form.querySelectorAll("input,textarea,button").forEach(el=>el.disabled=true);
- button.textContent="Encuesta completada ✓";
- showCompleted();document.getElementById("exploreMore").scrollIntoView({behavior:"smooth",block:"center"});
+ showCompleted(receipt);
+ statusEl.focus();
+ if(!adminPanel.classList.contains("hidden")) await loadAdminResults();
 });
-document.getElementById("refreshResults").addEventListener("click",loadAdminResults);
+refreshResults.addEventListener("click",()=>loadAdminResults());
+aggregateButton.addEventListener("click",loadAdminAggregate);
+aggregateDownload.addEventListener("click",()=>{
+ if(!aggregateExport) return;
+ const url=URL.createObjectURL(new Blob([JSON.stringify(aggregateExport,null,2)+"\n"],{type:"application/json"}));
+ const link=document.createElement("a");link.href=url;
+ link.download="encuesta-"+aggregateExport.survey_key+"-resumen-"+aggregateExport.captured_at.slice(0,10)+".json";
+ link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+previousResults.addEventListener("click",()=>loadAdminResults(adminPage-1));
+nextResults.addEventListener("click",()=>loadAdminResults(adminPage+1));
 async function init(){
  renderQuestions();
  const {data,error}=await client.auth.getSession();
@@ -180,7 +315,7 @@ async function init(){
  if(data.session?.user){
   let participation;
   try{participation=await checkParticipation();}catch(error){statusEl.innerHTML="<strong>No pudimos comprobar tu participación.</strong> Recarga la página o inténtalo nuevamente.";return;}
-  if(participation.submitted){showCompleted();if(participation.is_admin)await loadAdminResults();return;}
+  if(participation.submitted){showCompleted(participation.receipt);if(participation.is_admin)await loadAdminResults();return;}
   statusEl.innerHTML="<strong>Sesión iniciada.</strong> Ya puedes completar las categorías de la encuesta.";
   document.getElementById("survey").classList.remove("hidden");
   if(participation.is_admin)await loadAdminResults();

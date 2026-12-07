@@ -2,6 +2,9 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const SURVEY_KEY = "reconocimientos-2026";
 const MAX_TEXT = 500;
+const RESULTS_PAGE_SIZE = 25;
+const AGGREGATE_PAGE_SIZE = 500;
+const MAX_RESULTS_PAGE = Math.floor(2 ** 31 / RESULTS_PAGE_SIZE);
 const OPTIONS: Record<string, string[]> = {
   "ortodoncista": [
     "INSIGNARES ARANA INGRID MARIA",
@@ -117,6 +120,10 @@ const cors = (req: Request) => {
 const reply = (req: Request, body: Record<string, unknown>, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors(req), "Content-Type": "application/json", "Cache-Control": "no-store" } });
 
+function receipt(submission: { id: string; submitted_at: string } | null) {
+  return submission ? { id: submission.id, submitted_at: submission.submitted_at } : null;
+}
+
 function validateAnswers(input: unknown): { ok: true; answers: Record<string,string> } | { ok: false; error: string } {
   if (!input || typeof input !== "object" || Array.isArray(input)) return { ok:false, error:"Respuestas inválidas." };
   const source = input as Record<string, unknown>;
@@ -161,14 +168,17 @@ Deno.serve(async (req: Request) => {
     const body = await req.json().catch(()=>null);
     if (!body || typeof body !== "object" || Array.isArray(body)) return reply(req,{error:"Solicitud inválida."},400);
 
+    const findSubmission = () => admin.from("survey_submissions").select("id,submitted_at")
+      .eq("survey_key",SURVEY_KEY).eq("user_id",user.id).maybeSingle();
+
     if (body.action === "status") {
       const [{data:submission,error:submissionError},{data:role,error:roleError}] = await Promise.all([
-        admin.from("survey_submissions").select("id").eq("survey_key",SURVEY_KEY).eq("user_id",user.id).maybeSingle(),
+        findSubmission(),
         admin.from("user_roles").select("role").eq("user_id",user.id).maybeSingle()
       ]);
       if (submissionError) throw submissionError;
       if (roleError) throw roleError;
-      return reply(req,{ok:true,submitted:!!submission,is_admin:role?.role === "admin"});
+      return reply(req,{ok:true,submitted:!!submission,receipt:receipt(submission),is_admin:role?.role === "admin"});
     }
 
     if (body.action === "submit") {
@@ -178,37 +188,90 @@ Deno.serve(async (req: Request) => {
       if (profileError) throw profileError;
       if (!profile) return reply(req,{error:"Completa primero tu perfil de estudiante para participar."},403);
 
-      const {error:insertError} = await admin.from("survey_submissions").insert({
+      const {data:submission,error:insertError} = await admin.from("survey_submissions").insert({
         survey_key:SURVEY_KEY,user_id:user.id,answers:checked.answers
-      });
-      if (insertError?.code === "23505") return reply(req,{error:"Tu cuenta ya registró una respuesta en esta encuesta."},409);
+      }).select("id,submitted_at").single();
+      if (insertError?.code === "23505") {
+        const {data:existing,error:readError} = await findSubmission();
+        if (readError || !existing) throw readError || insertError;
+        return reply(req,{error:"Tu cuenta ya registró una respuesta en esta encuesta.",receipt:receipt(existing)},409);
+      }
       if (insertError) throw insertError;
-      return reply(req,{ok:true,message:"Tu participación quedó registrada."},201);
+      if (!submission) throw new Error("La base de datos no devolvió constancia del registro.");
+      return reply(req,{ok:true,message:"Tu participación quedó registrada.",receipt:receipt(submission)},201);
     }
 
-    if (body.action === "admin_results") {
+    if (body.action === "admin_results" || body.action === "admin_aggregate") {
       const {data:role,error:roleError} = await admin.from("user_roles").select("role").eq("user_id",user.id).maybeSingle();
       if (roleError) throw roleError;
       if (role?.role !== "admin") return reply(req,{error:"No tienes permisos para consultar los resultados."},403);
-      const {data:rows,error:readError} = await admin.from("survey_submissions")
-        .select("id,user_id,answers,submitted_at").eq("survey_key",SURVEY_KEY)
-        .order("submitted_at",{ascending:false}).limit(5000);
-      if (readError) throw readError;
-      const ids = [...new Set((rows || []).map(row => row.user_id))];
-      const {data:profiles,error:profilesError} = ids.length
-        ? await admin.from("profiles").select("id,display_name,semester,public_id").in("id",ids)
-        : {data:[],error:null};
-      if (profilesError) throw profilesError;
-      const byId = new Map((profiles || []).map(profile => [profile.id,profile]));
-      const results = (rows || []).map(row => ({
-        ...row,
-        student: byId.get(row.user_id) || {display_name:"Perfil no disponible",semester:null,public_id:null}
-      }));
-      return reply(req,{ok:true,results});
+      if (body.action === "admin_aggregate") {
+        const snapshot = new Date().toISOString();
+        const {count:total,error:countError} = await admin.from("survey_submissions")
+          .select("id",{count:"exact",head:true}).eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot);
+        if (countError || total === null) throw countError || new Error("No se pudo contar las participaciones.");
+        const tallies = Object.fromEntries(Object.entries(OPTIONS).map(([key, values]) =>
+          [key, Object.fromEntries(values.map(value => [value, 0]))]));
+        for (let offset = 0; offset < total;) {
+          const {data:rows,error:readError} = await admin.from("survey_submissions")
+            .select("answers").eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot)
+            .order("submitted_at",{ascending:false}).order("id",{ascending:false})
+            .range(offset,Math.min(total,offset + AGGREGATE_PAGE_SIZE) - 1);
+          if (readError) throw readError;
+          if (!rows?.length) throw new Error("El recuento de respuestas cambió durante la consulta.");
+          for (const row of rows) {
+            for (const [key, choices] of Object.entries(tallies)) {
+              const choice = row.answers?.[key];
+              if (Object.hasOwn(choices,choice)) choices[choice]++;
+            }
+          }
+          offset += rows.length;
+        }
+        const categories = Object.entries(tallies).map(([key, counts]) => ({
+          id:key, answered:Object.values(counts).reduce((sum,count) => sum + count,0),
+          choices:Object.entries(counts).map(([label,count]) => ({label,count}))
+            .sort((a,b) => b.count - a.count || a.label.localeCompare(b.label,"es"))
+        }));
+        return reply(req,{ok:true,survey_key:SURVEY_KEY,total,captured_at:snapshot,categories});
+      }
+      const page = body.page;
+      if (page !== undefined && (!Number.isSafeInteger(page) || page < 1 || page > MAX_RESULTS_PAGE)) {
+        return reply(req,{error:"La página solicitada no es válida."},400);
+      }
+
+      // Existing website and MCP clients omit the page parameter.
+      const snapshot = new Date().toISOString();
+      const {count:total,error:countError} = await admin.from("survey_submissions")
+        .select("id",{count:"exact",head:true}).eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot);
+      if (countError || total === null) throw countError || new Error("No se pudo contar las participaciones.");
+      const effectivePage = page === undefined ? null : Math.min(page,Math.max(1,Math.ceil(total / RESULTS_PAGE_SIZE)));
+      let offset = effectivePage === null ? 0 : (effectivePage - 1) * RESULTS_PAGE_SIZE;
+      const results = [];
+      const end = effectivePage === null ? total : Math.min(total,offset + RESULTS_PAGE_SIZE);
+      while (offset < end) {
+        const {data:rows,error:readError} = await admin.from("survey_submissions")
+          .select("id,user_id,answers,submitted_at").eq("survey_key",SURVEY_KEY).lte("submitted_at",snapshot)
+          .order("submitted_at",{ascending:false}).order("id",{ascending:false})
+          .range(offset,Math.min(end,offset + RESULTS_PAGE_SIZE) - 1);
+        if (readError) throw readError;
+        if (!rows?.length) throw new Error("El recuento de respuestas cambió durante la consulta.");
+        const ids = [...new Set(rows.map(row => row.user_id))];
+        const {data:profiles,error:profilesError} = await admin.from("profiles")
+          .select("id,display_name,semester,public_id").in("id",ids);
+        if (profilesError) throw profilesError;
+        const byId = new Map((profiles || []).map(profile => [profile.id,profile]));
+        results.push(...rows.map(row => ({
+          ...row,
+          student: byId.get(row.user_id) || {display_name:"Perfil no disponible",semester:null,public_id:null}
+        })));
+        offset += rows.length;
+      }
+      return reply(req,{ok:true,results,total,page:effectivePage,page_size:RESULTS_PAGE_SIZE});
     }
     return reply(req,{error:"Acción no reconocida."},400);
   } catch (error) {
-    console.error("survey-submissions:",error);
+    const code = typeof error === "object" && error !== null && "code" in error ? error.code : null;
+    console.error("survey-submissions:",typeof code === "string" && /^[A-Z0-9]{5,8}$/.test(code) ? code : "INTERNAL");
     return reply(req,{error:"No pudimos procesar la solicitud. Inténtalo nuevamente."},500);
   }
 });

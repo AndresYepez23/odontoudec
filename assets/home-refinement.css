@@ -74,3 +74,4 @@
 #installPwaButton .pwa-platform-icon svg{display:block;width:20px;height:20px;fill:currentColor}
 #installPwaButton:hover{background:#f0e6fa;border-color:#bd9dd5}
 #pwaInstallHelp:not([hidden]){display:block;max-width:570px;margin-top:11px;padding:11px 13px;border:1px solid #e8dcef;border-radius:11px;background:#fff;color:#584a64;font-size:.83rem;line-height:1.5}
+#resourceStatus,#eventStatus{color:#665a74}

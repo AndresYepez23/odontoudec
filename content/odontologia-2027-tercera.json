@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "teleodontologia-alcances-limitaciones",
+    "area": "odontologia",
+    "title": "Teleodontología: alcance y límites de una consulta a distancia",
+    "description": "Estudia modalidades de atención remota, documentación y continuidad sin asumir que una imagen sustituye el examen presencial",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Define el tipo de interacción",
+        "paragraphs": [
+          "La teleodontología puede incluir comunicación entre profesional y paciente, intercambio de información entre profesionales y seguimiento a distancia. La política de la ADA enfatiza que estas modalidades deben mantener estándares de atención, privacidad y responsabilidad profesional. Al estudiar un caso, escribe qué pregunta intenta resolver la interacción remota y qué datos están disponibles. Una videollamada, una fotografía y una historia clínica compartida aportan información diferente.",
+          "Una imagen enviada por teléfono puede omitir zonas, profundidad, palpación o contexto de síntomas. Por eso una consulta a distancia no convierte automáticamente una fotografía en diagnóstico suficiente. En un ejercicio de aula, identifica qué partes de la evaluación pueden explicarse con la información recibida y cuáles quedarían pendientes. Declara la incertidumbre de forma comprensible en vez de completar los datos ausentes por intuición."
+        ]
+      },
+      {
+        "title": "Relaciona acceso y continuidad",
+        "paragraphs": [
+          "La atención remota puede ayudar a orientar, coordinar o dar seguimiento cuando el desplazamiento es difícil, pero debe conectarse con una ruta de atención adecuada si se necesita examen o intervención presencial. Pregunta cómo se identifican profesional y paciente, cómo se informa el alcance del servicio y cómo queda registrada la comunicación. La ADA trata la teleodontología como una forma de prestar atención con obligaciones profesionales, no como una aplicación aislada.",
+          "La privacidad es parte del diseño. Fotografías de la boca pueden contener rasgos identificables y deben circular por canales autorizados, con acceso limitado y documentación pertinente. No uses chats de clase para revisar casos reales sin permiso institucional. Un consentimiento para atención no autoriza automáticamente publicar la imagen con fines docentes."
+        ]
+      },
+      {
+        "title": "Ejercicio de decisión comunicativa",
+        "paragraphs": [
+          "Plantea una consulta ficticia con imagen borrosa y una pregunta sobre dolor. Redacta una respuesta que explicite qué se sabe, qué no puede evaluarse a distancia y cuál sería el siguiente canal de valoración, sin diagnosticar ni prescribir. Contrasta el texto con la política ADA y con las reglas locales de la clínica. Esta guía estudia límites de la modalidad; no establece un protocolo de teleconsulta."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Política de teleodontología",
+        "url": "https://www.ada.org/about/governance/current-policies/ada-policy-on-teledentistry"
+      }
+    ],
+    "related": [
+      "odontologia-digital-escaneo-intraoral",
+      "patologia-oral-describir-lesiones"
+    ]
+  },
+  {
+    "slug": "inteligencia-artificial-odontologia-validacion",
+    "area": "odontologia",
+    "title": "IA en odontología: validación antes de confiar en una imagen",
+    "description": "Relaciona datos de entrenamiento, prueba independiente, sesgos y supervisión profesional al evaluar herramientas de IA dental",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Comienza por la tarea",
+        "paragraphs": [
+          "La ADA reúne estándares y documentos sobre inteligencia artificial aplicada a odontología, incluida la validación de sistemas que analizan imágenes dentales. Un modelo que marca una región en una radiografía responde a una tarea concreta; no reemplaza la historia ni el juicio clínico completo. Define entrada, salida y decisión que podría verse influida antes de hablar de precisión. Sin esa definición, una demostración visual puede parecer más amplia de lo que es.",
+          "Los datos usados para entrenar un sistema no deben confundirse con datos independientes de validación. Si las imágenes proceden de una sola población, equipo o contexto, el rendimiento puede cambiar al usarlo en otro lugar. En una ficha de lectura registra quién anotó los hallazgos, cómo se resolvieron desacuerdos y si se evaluaron subgrupos relevantes. Un porcentaje global oculta errores que podrían concentrarse en ciertos casos."
+        ]
+      },
+      {
+        "title": "Evalúa errores y responsabilidad",
+        "paragraphs": [
+          "Busca sensibilidad, especificidad y tipo de referencia clínica, pero no interpretes una cifra sin conocer prevalencia y consecuencias de falsos positivos o negativos. Pregunta si el sistema puede abstenerse ante una imagen de mala calidad y cómo se documenta una corrección humana. La página de estándares ADA destaca seguridad, eficacia, transparencia y equidad como criterios de evaluación.",
+          "La supervisión del odontólogo sigue siendo central. Una salida algorítmica es información adicional que necesita contexto, explicación y revisión; no concede competencia clínica a quien la usa. Las imágenes y metadatos de pacientes requieren autorización y protección incluso cuando una herramienta se presenta como educativa. Evita subir casos reales a servicios externos sin base institucional y permiso correspondiente."
+        ]
+      },
+      {
+        "title": "Crea una lista de preguntas",
+        "paragraphs": [
+          "Para comparar dos herramientas ficticias anota tarea, población de validación, estándar de referencia, errores, posibilidad de auditoría y manejo de datos. Señala tres respuestas que necesitarías antes de usar cualquiera en un entorno docente o clínico. Esta guía no recomienda una marca ni permite emitir diagnósticos con IA; enseña a comprobar el alcance de la evidencia."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Inteligencia artificial en odontología",
+        "url": "https://www.ada.org/resources/practice/dental-standards/artificial-intelligence-in-dentistry"
+      },
+      {
+        "label": "ADA · Estándares dentales",
+        "url": "https://www.ada.org/resources/practice/dental-standards"
+      }
+    ],
+    "related": [
+      "radiografia-dental-calidad-imagen-estudio",
+      "odontologia-digital-escaneo-intraoral"
+    ]
+  },
+  {
+    "slug": "impresion-3d-dental-flujo-calidad",
+    "area": "odontologia",
+    "title": "Impresión 3D dental: del archivo a la verificación",
+    "description": "Ordena diseño, material, fabricación y control de calidad como etapas diferentes de un flujo digital",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Sigue la cadena digital",
+        "paragraphs": [
+          "La impresión 3D transforma un diseño digital en un objeto físico mediante una tecnología y material concretos. La ADA ofrece una guía de impresión y recursos de odontología digital. Para estudiar, dibuja una cadena desde adquisición de datos, diseño y preparación del archivo hasta fabricación, posprocesado y comprobación del resultado. Cada transición puede introducir errores; un escaneo preciso no garantiza por sí solo una pieza final adecuada.",
+          "Distingue el propósito del objeto: un modelo de estudio, una guía de trabajo y un dispositivo para uso clínico tienen requisitos distintos. No supongas que una impresora puede fabricar cualquier indicación porque acepte un archivo. Pregunta qué material está autorizado para el uso previsto y qué documentación del fabricante o regulación aplica en el entorno donde se emplearía."
+        ]
+      },
+      {
+        "title": "Piensa en calidad y trazabilidad",
+        "paragraphs": [
+          "La orientación ADA sobre elegir una impresora comienza por definir qué se intenta lograr dentro del flujo existente. En una tabla anota resolución nominal, compatibilidad de materiales, mantenimiento, repetibilidad y posibilidad de registrar lotes. Una especificación comercial aislada no mide ajuste clínico. La comparación requiere criterios ligados al objeto y métodos de verificación adecuados.",
+          "El posprocesado y las condiciones de uso pueden afectar las propiedades de una pieza. Como estudiante, identifica quién debe aprobar el diseño, verificar la fabricación y conservar registros. Esta guía no ofrece parámetros de curado, impresión o uso intraoral: esas decisiones dependen del sistema validado, el fabricante y el equipo profesional. Tampoco sustituye la revisión de seguridad de materiales."
+        ]
+      },
+      {
+        "title": "Actividad de aula",
+        "paragraphs": [
+          "Compara dos escenarios ficticios: imprimir un modelo de demostración e imprimir un dispositivo que tocaría tejidos. Enumera los controles adicionales que exige el segundo y las preguntas sin respuesta. Explica por qué el archivo y el objeto son evidencias distintas. Relaciona el ejercicio con el escaneo intraoral para comprender el flujo completo sin ejecutar un procedimiento clínico."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Guía de impresión 3D dental",
+        "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/practice/3d_printing_guide__ddti_2023_final.pdf"
+      },
+      {
+        "label": "ADA · Cómo elegir una impresora 3D",
+        "url": "https://www.ada.org/resources/practice/practice-management/how-to-choose-a-3d-printer"
+      }
+    ],
+    "related": [
+      "odontologia-digital-escaneo-intraoral",
+      "materiales-restauradores-comparacion"
+    ]
+  }
+]

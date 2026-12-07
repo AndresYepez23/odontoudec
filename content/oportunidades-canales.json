@@ -1,0 +1,91 @@
+[
+  {
+    "slug": "explorar-maestrias-erasmus-mundus",
+    "area": "oportunidades",
+    "title": "Cómo explorar maestrías conjuntas Erasmus Mundus",
+    "description": "Compara programas del catálogo y comprueba en cada universidad requisitos, beca y calendario propio.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Distingue programa y postulación", "paragraphs": [
+        "Erasmus Mundus reúne maestrías conjuntas diseñadas por varias instituciones de educación superior. La página para estudiantes remite a un catálogo de programas, pero cada maestría publica su plan, requisitos y pasos de solicitud en su propio sitio. Empieza por el área de estudio y abre la ficha del programa; no tomes la fecha de una convocatoria general para organizaciones como plazo de postulación individual.",
+        "Comprueba que el programa siga en el catálogo vigente, en qué países se cursa y qué título ofrece. Anota el idioma de enseñanza y los documentos de admisión. Si aún estudias pregrado, pregunta en la oficina correspondiente qué certificados puedes preparar con anticipación, pero confirma con el programa cuándo debe estar finalizado el grado." ]},
+      {"title": "Revisa la beca del programa concreto", "paragraphs": [
+        "La página europea indica que los sitios de cada maestría explican el proceso con y sin beca. Verifica si la edición a la que quieres aplicar ofrece apoyo, qué gastos cubre y qué condiciones de elegibilidad tiene. No deduzcas de otra maestría el idioma, la movilidad obligatoria o la financiación de la tuya. Construye una tabla con requisitos y enlaces directos para dos o tres opciones realmente afines.",
+        "Prepara con tiempo un resumen académico, certificados, referencias y una explicación de tus intereses, siempre según la lista oficial de cada programa. Evita subir documentos a portales que solo replican una oferta. Los calendarios cambian por cohorte; guarda la fecha en que consultaste la ficha y vuelve a verificarla antes de enviar." ]},
+      {"title": "Cierra la búsqueda con decisiones verificables", "paragraphs": [
+        "Para cada opción escribe quién recibe la solicitud, el cierre confirmado por el programa y qué parte del presupuesto queda por cubrir. Si falta un dato, consulta al contacto oficial en vez de completarlo por estimación. Guarda el comprobante de envío. Esta guía explica un canal permanente de exploración y no anuncia una beca abierta para todas las maestrías." ]}
+    ],
+    "sources": [
+      {"label": "Comisión Europea · Erasmus Mundus para estudiantes", "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"},
+      {"label": "Comisión Europea · Oportunidades individuales", "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals"}
+    ],
+    "related": ["consultar-becas-daad-colombia", "explorar-programas-fulbright-colombia"]
+  },
+  {
+    "slug": "comparar-programa-credito-beca-colfuturo",
+    "area": "oportunidades",
+    "title": "Cómo comparar el programa Crédito Beca de COLFUTURO",
+    "description": "Lee el reglamento de tu promoción y separa crédito, condonación, costos y obligaciones antes de aplicar.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Ubica la convocatoria y el reglamento correctos", "paragraphs": [
+        "COLFUTURO presenta su apoyo para estudios de posgrado en el exterior como un programa de crédito beca. La palabra beca no significa que todo el dinero sea una subvención. Abre la página de la convocatoria a la que piensas postularte y descarga el reglamento correspondiente a esa promoción. Las condiciones pueden variar por año; no uses una tabla o noticia de una cohorte anterior como contrato de la siguiente.",
+        "Comprueba el nivel de estudio admitido, las condiciones del programa de interés y los documentos exigidos. Separa la solicitud al posgrado de la solicitud de financiación: pueden tener responsables y tiempos diferentes. Si todavía no existe la convocatoria de tu cohorte, marca el caso como preparación, no como postulación abierta." ]},
+      {"title": "Haz un presupuesto completo", "paragraphs": [
+        "En una hoja anota matrícula, manutención, transporte, seguro, documentos y otros gastos necesarios según el destino. Después identifica qué conceptos financia el programa, qué parte es crédito y bajo qué condiciones podría convertirse en beca. Incluye intereses, moneda, desembolsos y obligaciones de regreso o permanencia si aparecen en el reglamento aplicable. Pide aclaración escrita sobre cualquier término que no comprendas antes de comprometerte.",
+        "Compara el costo total con otras fuentes de apoyo y con tus recursos disponibles. No calcules una condonación como si ya estuviera concedida: depende del cumplimiento de condiciones futuras. La página de reglamentos permite localizar textos por promoción; archiva la versión que consultaste junto con tus cálculos." ]},
+      {"title": "Documenta la decisión", "paragraphs": [
+        "Antes de enviar, revisa que el portal oficial muestre el periodo y condiciones actuales. Guarda el formulario, soportes y comprobante de radicación en una carpeta privada. Si te seleccionan, vuelve a leer el contrato y resuelve dudas con COLFUTURO o un asesor financiero independiente. Esta guía no recomienda contratar deuda ni ofrece una simulación de cuotas: cada decisión depende de términos vigentes y circunstancias personales." ]}
+    ],
+    "sources": [
+      {"label": "COLFUTURO · Información general del Crédito Beca", "url": "https://www.colfuturo.org/programas/credito-beca/informacion-general"},
+      {"label": "COLFUTURO · Reglamentos por promoción", "url": "https://www.colfuturo.org/reglamentos"},
+      {"label": "COLFUTURO · Convocatoria", "url": "https://www.colfuturo.org/programas/credito-beca/convocatoria"}
+    ],
+    "related": ["becas-icetex-en-el-exterior", "explorar-programas-fulbright-colombia"]
+  },
+  {
+    "slug": "consultar-becas-oea-programa",
+    "area": "oportunidades",
+    "title": "Cómo consultar becas y alianzas educativas de la OEA",
+    "description": "Distingue programas académicos de alianzas y confirma elegibilidad, cobertura y canal del país.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Encuentra el programa específico", "paragraphs": [
+        "El portal de la Organización de los Estados Americanos reúne becas académicas y oportunidades ofrecidas mediante alianzas educativas. No todas comparten nivel de estudios, institución, país de destino o requisitos. Abre la ficha de una oportunidad y anota su nombre completo, entidad asociada, país elegible y edición. Si la página muestra una convocatoria de un año anterior, úsala para entender la estructura, pero busca una publicación vigente antes de planificar una solicitud.",
+        "Para estudiantes de Colombia es especialmente importante comprobar si la postulación pasa por una oficina nacional de enlace, por la OEA o por la institución asociada. No envíes el mismo paquete por un canal distinto al que indiquen las bases. Guarda enlaces directos al documento de requisitos y al formulario oficial." ]},
+      {"title": "Calcula lo que no cubre", "paragraphs": [
+        "La OEA advierte que sus becas académicas pueden ser complementarias y no cubrir todos los gastos. Compara matrícula, viaje, alojamiento, seguro y manutención con los rubros expresamente incluidos en la edición que revisas. Un descuento de matrícula de una alianza tampoco equivale a cobertura total. Marca las condiciones que aún necesitas confirmar con la entidad organizadora.",
+        "Revisa idioma, modalidad, admisión previa y restricciones de nacionalidad o residencia. Si una oferta está dirigida a posgraduados, no la presentes como beca para cualquier semestre de pregrado. Lleva una lista de documentos que requieren terceros, como cartas o certificados, y calcula tiempo de preparación sin inventar una fecha de apertura." ]},
+      {"title": "Registra el resultado de tu consulta", "paragraphs": [
+        "Anota fecha de revisión, edición, enlace y estado: abierta, cerrada o sin fecha confirmada. Revisa las preguntas frecuentes y avisos oficiales por si cambian los términos. Si te postulas, conserva el comprobante y evita publicar documentos personales en grupos para pedir una revisión informal. Esta lectura es una guía de búsqueda, no un anuncio de convocatoria activa." ]}
+    ],
+    "sources": [
+      {"label": "OEA · Portal de becas", "url": "https://www.oas.org/es/becas/"},
+      {"label": "OEA · Programas de educación y becas", "url": "https://www.oas.org/ext/es/desarrollo/becas"}
+    ],
+    "related": ["becas-icetex-en-el-exterior", "explorar-maestrias-erasmus-mundus"]
+  },
+  {
+    "slug": "usar-agencia-publica-empleo-sena",
+    "area": "oportunidades",
+    "title": "Cómo usar la Agencia Pública de Empleo del SENA",
+    "description": "Busca vacantes por perfil, verifica al empleador y sigue los cambios del portal oficial sin pagar intermediarios.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Llega desde el canal oficial", "paragraphs": [
+        "El SENA describe la Agencia Pública de Empleo como un servicio para relacionar personas que buscan trabajo y empleadores. Su portal puede cambiar durante una actualización; entra desde la página institucional «Busque Empleo» y comprueba las instrucciones vigentes antes de crear o recuperar una cuenta. Si la plataforma anuncia atención en oficinas mientras se renueva, revisa el canal y la sede oficial que corresponda a tu caso.",
+        "No pagues a una persona que prometa acelerar la intermediación ni compartas claves de acceso. Una oferta que usa el nombre del SENA fuera del portal merece verificación directa. Guarda el enlace de origen, fecha y nombre de la vacante para poder preguntar por ella si desaparece o cambia." ]},
+      {"title": "Compara la vacante con tu semestre", "paragraphs": [
+        "Filtra por ciudad, modalidad, funciones y requisitos reales. Distingue experiencia obligatoria de habilidades que puedes demostrar con proyectos de clase o práctica. Revisa jornada, ubicación y proceso de selección antes de enviar la postulación. Si el horario interfiere con una clínica, laboratorio o examen, calcula el tiempo de traslado y pregunta por las condiciones sin asumir flexibilidad no publicada.",
+        "Adapta tu hoja de vida a las tareas del cargo con información comprobable. No incluyas datos clínicos de pacientes, imágenes de compañeros ni trabajos confidenciales para demostrar experiencia. Si una vacante exige un título o habilitación profesional que todavía no tienes, no la presentes como oportunidad apropiada para estudiantes sin esa condición." ]},
+      {"title": "Haz seguimiento seguro", "paragraphs": [
+        "Registra fecha, estado y contacto oficial de cada solicitud. Atiende las comunicaciones desde los canales que el empleador y la Agencia publiquen; confirma cualquier petición de pago o documento sensible antes de actuar. Si no quedas seleccionado, anota qué requisito te faltó para orientar formación futura. Esta guía indica cómo explorar el servicio; no garantiza empleo ni que una vacante concreta permanezca abierta." ]}
+    ],
+    "sources": [
+      {"label": "SENA · Busque Empleo", "url": "https://www.sena.edu.co/empleabilidad/busque-empleo"},
+      {"label": "SENA · Empleabilidad", "url": "https://www.sena.edu.co/empleabilidad"}
+    ],
+    "related": ["cursos-cortos-sena", "preparar-convocatoria-minciencias"]
+  }
+]

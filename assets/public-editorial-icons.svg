@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <symbol id="universidad" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 45 64 19l50 26H14ZM20 108h88M27 100V51m23 49V51m28 49V51m23 49V51M13 113h102"/>
+      <path d="M56 38h16M64 30v16"/>
+    </g>
+  </symbol>
+  <symbol id="cartagena" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 88V53h20v10h14V43h22v20h12V33h20v30h12v25H14ZM13 99c10-6 19-6 29 0s19 6 29 0 19-6 29 0 18 6 28 0"/>
+      <path d="M22 76h10m24-20h10m24-11h5M21 46V33m69-11V12"/>
+    </g>
+  </symbol>
+  <symbol id="odontologia" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M33 22c-16 3-21 19-16 39 3 13 11 21 14 35 2 9 4 19 12 19 7 0 8-13 11-24 2-9 5-13 10-13s8 4 10 13c3 11 4 24 11 24 8 0 10-10 12-19 3-14 11-22 14-35 5-20 0-36-16-39-11-2-20 6-31 6s-20-8-31-6Z"/>
+      <path d="M52 50h24m-12-12v24"/>
+    </g>
+  </symbol>
+  <symbol id="oportunidades" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m11 46 53-24 53 24-53 24-53-24ZM32 57v23c18 17 46 17 64 0V57M117 46v31"/>
+      <path d="m64 83 4 9 10 1-8 7 2 10-8-5-8 5 2-10-8-7 10-1 4-9Z"/>
+    </g>
+  </symbol>
+  <symbol id="pacientes" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M64 14 108 31v30c0 26-17 43-44 54C37 104 20 87 20 61V31l44-17Z"/>
+      <path d="M47 43c-8 2-12 10-10 20 1 7 6 12 8 20 1 5 3 10 7 10s5-8 7-14c1-5 2-7 5-7s4 2 5 7c2 6 3 14 7 14s6-5 7-10c2-8 7-13 8-20 2-10-2-18-10-20-6-1-11 3-17 3s-11-4-17-3Z"/>
+    </g>
+  </symbol>
+  <symbol id="comunidad" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="64" cy="42" r="13"/><path d="M36 95c1-18 11-29 28-29s27 11 28 29H36Z"/>
+      <circle cx="27" cy="51" r="9"/><path d="M9 91c0-14 6-23 19-23h4M101 51a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM96 68h4c13 0 19 9 19 23"/>
+      <path d="M46 111h36"/>
+    </g>
+  </symbol>
+  <symbol id="biblioteca" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 21h21v77H15V21Zm25 11h21v66H40V32Zm29-13 20 4-13 75-20-4 13-75ZM13 106h90"/>
+      <path d="M22 37h7m18 10h7m17-10 8 2"/>
+      <circle cx="97" cy="87" r="17"/><path d="m109 99 12 13"/>
+    </g>
+  </symbol>
+  <symbol id="actualidad" viewBox="0 0 128 128">
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="15" y="21" width="98" height="87" rx="9"/><path d="M15 45h98M35 14v16m58-16v16M31 62h28v29H31V62Zm40 2h26M71 78h26M71 92h19"/>
+    </g>
+  </symbol>
+</svg>

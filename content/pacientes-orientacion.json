@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "diabetes-y-consulta-odontologica-preguntas",
+    "area": "pacientes",
+    "title": "Diabetes y consulta odontológica: información que conviene compartir",
+    "description": "Prepara una conversación sobre encías, medicamentos, cuidado diario y coordinación con tu equipo de salud.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Explica tu situación de salud", "paragraphs": [
+        "La diabetes puede influir en la salud de las encías y la boca. En la valoración odontológica comunica que vives con diabetes, qué tratamiento sigues y si has notado sequedad, sangrado, dolor o cambios al comer. Lleva una lista actualizada de medicamentos y menciona otros problemas de salud. Esta información ayuda al profesional a interpretar los hallazgos y a coordinar la atención cuando sea necesario.",
+        "No hace falta publicar resultados de laboratorio ni datos clínicos en un grupo para conseguir una cita. Comparte esos documentos únicamente con el servicio que te atiende, mediante sus canales seguros. Si te solicitan un dato que no recuerdas, pregunta para qué se necesita y cómo puedes confirmarlo con tu equipo médico. La valoración odontológica no sustituye el seguimiento de la diabetes." ]},
+      {"title": "Pregunta por encías y prevención", "paragraphs": [
+        "Pide que te expliquen el estado de las encías, si observan placa o inflamación y qué limpieza interdental se adapta mejor a tu boca. El NIDCR explica que las personas con diabetes tienen mayor probabilidad de enfermedad periodontal. Una recomendación concreta debe partir del examen y de tus circunstancias, no de una frecuencia de limpieza idéntica para todas las personas.",
+        "Si tienes una prótesis que lastima o una boca persistentemente seca, dilo durante la cita. Pregunta qué señales ameritan volver antes del próximo control y cómo mantener una higiene diaria que puedas realizar. Evita iniciar por tu cuenta antibióticos o enjuagues de prescripción basándote en una publicación general: su indicación depende de una valoración profesional." ]},
+      {"title": "Coordina el siguiente paso", "paragraphs": [
+        "Antes de salir, anota el diagnóstico que te comunicaron, el plan acordado y la fecha de revisión. Si se propone un procedimiento, pregunta qué información requiere el odontólogo de tu equipo tratante y quién hará ese contacto. Conserva las instrucciones por escrito cuando sea posible. Esta guía organiza preguntas para la consulta; no establece si un tratamiento específico es apropiado para ti." ]}
+    ],
+    "sources": [
+      {"label": "NIDCR · La diabetes y la salud oral", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-diabetes-y-la-salud-oral"},
+      {"label": "NIDCR · La enfermedad periodontal", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias"}
+    ],
+    "related": ["limpieza-dental-profesional-que-preguntar", "encias-y-sangrado"]
+  },
+  {
+    "slug": "salud-oral-personas-mayores-cuidados",
+    "area": "pacientes",
+    "title": "Salud oral en personas mayores: preparar cuidados y consultas",
+    "description": "Revisa dificultades de higiene, prótesis, sequedad y apoyo cotidiano sin atribuir todo a la edad.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Observa cambios concretos", "paragraphs": [
+        "Envejecer no convierte la boca seca, el dolor o el sangrado en molestias inevitables. Antes de una consulta, anota cuándo empezaron los síntomas, qué alimentos o actividades los agravan y si han cambiado los medicamentos. Si se usa una prótesis, comunica si se mueve, produce rozaduras o dificulta comer. La persona que recibe atención debe poder explicar con sus palabras qué le preocupa y participar en las decisiones.",
+        "El NIDCR recuerda que los dientes naturales pueden conservarse durante toda la vida y que los problemas de encías, caries y sequedad merecen atención. Lleva una lista de productos de higiene y medicamentos para que el profesional valore posibles relaciones. No suspendas un medicamento por una sospecha de boca seca sin hablar con quien lo prescribió." ]},
+      {"title": "Adapta la rutina con ayuda profesional", "paragraphs": [
+        "Si sostener un cepillo o limpiar entre dientes resulta difícil, pide una demostración de dispositivos que la persona pueda manejar. La necesidad puede deberse a movilidad, visión, destreza o cansancio; no se resuelve con una instrucción genérica. Pregunta cómo limpiar una prótesis concreta y cuándo debe revisarse su ajuste. Una prótesis incómoda no debe tratarse como normal solo porque se haya usado durante años.",
+        "Cuando un familiar o cuidador ayuda, acuerden con la persona qué apoyo desea y cómo preservar su comodidad y privacidad. Registren cambios observables, como una llaga persistente, dificultad para masticar o rechazo a la higiene por dolor, y comuníquenlos al servicio. No compartan fotografías de la boca ni datos médicos en canales abiertos para pedir diagnósticos." ]},
+      {"title": "Planifica controles individualizados", "paragraphs": [
+        "Pregunta al odontólogo qué problemas detectó, qué puede hacer la persona en casa y cuándo debe regresar. Si la consulta requiere derivación o atención de otra especialidad, pide el motivo y el canal de seguimiento. Esta orientación no prescribe productos ni una periodicidad universal: el examen y las condiciones de salud determinan el plan." ]}
+    ],
+    "sources": [
+      {"label": "NIDCR · La salud oral y las personas mayores", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-salud-oral-y-las-personas-mayores"},
+      {"label": "NIDCR · La boca seca", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-boca-seca"}
+    ],
+    "related": ["boca-seca-y-saliva", "protesis-removible-preguntas-consulta"]
+  },
+  {
+    "slug": "cambios-boca-cuando-consultar",
+    "area": "pacientes",
+    "title": "Cambios en la boca: cómo describirlos y cuándo consultar",
+    "description": "Organiza información sobre una lesión o molestia oral para buscar valoración sin autodiagnosticarte.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Describe lo que observas", "paragraphs": [
+        "Una llaga, una zona roja o blanca, un bulto o una dificultad al tragar pueden tener causas diferentes. Apunta en qué lugar de la boca apareció el cambio, desde cuándo está presente, si ha variado y qué molestias lo acompañan. También comunica tabaco, alcohol, medicamentos y antecedentes relevantes durante la valoración. Una fotografía tomada en distintas fechas puede ayudarte a recordar la evolución, pero debe compartirse solo por el canal clínico indicado.",
+        "El NIDCR describe señales que merecen examen profesional, entre ellas lesiones que no curan, cambios de color y dificultad para mover la lengua o la mandíbula. Una lista de señales no diagnostica cáncer ni permite descartarlo. Si el cambio persiste, se agrava o interfiere con funciones habituales, pide una valoración en vez de esperar a que una búsqueda en internet dé una respuesta definitiva." ]},
+      {"title": "Prepara la conversación clínica", "paragraphs": [
+        "Lleva una lista breve de síntomas, fechas y factores que crees relacionados. Explica si una prótesis o un borde dental roza el área, pero evita concluir por tu cuenta que esa es toda la causa. Pregunta qué vio el profesional, qué otras posibilidades considera y qué examen o seguimiento propone para aclararlo. Si recomienda derivación, anota a dónde acudir y en qué plazo.",
+        "No apliques sustancias irritantes ni tomes medicamentos de otra persona para ocultar una lesión antes del examen. Si existe dificultad importante para respirar o tragar, busca atención urgente por el canal de emergencias de tu localidad. Para los demás cambios, el servicio de salud puede orientar la prioridad de la consulta según tus síntomas concretos." ]},
+      {"title": "No pierdas el seguimiento", "paragraphs": [
+        "Conserva el informe, la indicación de control y un contacto para comunicar que el cambio continúa. Si no entiendes un resultado o no recibes la cita de remisión, vuelve a preguntar al servicio responsable. Esta guía ayuda a preparar información y preguntas; la exploración y el diagnóstico corresponden a profesionales de salud." ]}
+    ],
+    "sources": [
+      {"label": "NIDCR · El cáncer oral", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/cancer-oral"},
+      {"label": "NIDCR · Información de salud oral", "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud"}
+    ],
+    "related": ["preparar-una-consulta-dental", "salud-oral-personas-mayores-cuidados"]
+  }
+]

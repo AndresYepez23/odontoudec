@@ -22,7 +22,7 @@ button, input, select { font: inherit; }
 .nav-wrap { width: min(1180px, calc(100% - 40px)); min-height: 72px; margin: auto; display: flex; align-items: center; gap: 20px; }
 .brand { display: flex; flex-direction: column; text-decoration: none; line-height: 1.15; min-width: max-content; }
 .brand-mark { color: var(--purple); font-size: 1.15rem; font-weight: 900; letter-spacing: -.045em; }
-.brand-mark span { color: #b88912; }
+.brand-mark span { color: #75570c; }
 .brand-subtitle { margin-top: 3px; color: var(--muted); font-size: .66rem; letter-spacing: .04em; }
 .nav-links { display: flex; align-items: center; gap: 3px; margin-left: auto; }
 .nav-links a { padding: 9px 10px; border-radius: 9px; color: #554b61; text-decoration: none; font-size: .86rem; white-space: nowrap; }
@@ -50,7 +50,7 @@ button, input, select { font: inherit; }
 .hero-card-footer { position: relative; z-index: 1; display: flex; align-items: center; gap: 10px; margin-top: 22px; padding-top: 15px; border-top: 1px solid #ffffff2b; color: #f5e9c0; font-size: .78rem; }
 .search-section { padding: 54px 0 58px; }
 .section-heading, .results-toolbar { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
-.kicker { color: #a47a12; font-size: .73rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+.kicker { color: #75570c; font-size: .73rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
 .section-heading h2, .results-toolbar h2 { margin: 5px 0 0; color: var(--purple); font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; line-height: 1.15; }
 .section-heading p { max-width: 670px; margin: 8px 0 0; color: var(--muted); font-size: .94rem; }
 .plain-link { color: var(--purple-2); font-size: .86rem; font-weight: 850; text-decoration: none; white-space: nowrap; }

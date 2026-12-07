@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "usar-carpeta-cartagena-tramites",
+    "area": "cartagena",
+    "title": "Cómo buscar un trámite en La Carpeta Cartagena",
+    "description": "Explora el catálogo digital distrital y distingue información, solicitud y seguimiento de un trámite.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Busca por necesidad, no por un enlace reenviado", "paragraphs": ["La Alcaldía presenta La Carpeta Cartagena como un punto de entrada a sus trámites y servicios digitales. Puedes explorar el catálogo sin iniciar sesión, buscar por nombre y filtrar por categoría. Describe primero qué necesitas obtener y para qué lo usarás; por ejemplo, si te piden acreditar residencia, confirma con la entidad receptora qué certificado admite. La existencia de un trámite en la portada no demuestra que sea el documento adecuado para todos los casos.", "Abre la ficha desde el sitio de la Alcaldía. Revisa la entidad responsable, requisitos, canal de solicitud y si el proceso exige entrar a un espacio personal. Algunos botones llevan a otro dominio distrital. Antes de ingresar datos, comprueba la dirección en el navegador y vuelve al portal oficial si llegaste mediante un mensaje inesperado."]},
+      {"title": "Prepara y presenta una solicitud", "paragraphs": ["Reúne solo los soportes que la ficha vigente enumere. Comprueba formato, legibilidad y tamaño antes de cargarlos. Si el servicio requiere cuenta, usa credenciales propias y evita dejar una sesión abierta en un computador compartido. No subas documentos personales a una página que no puedas relacionar con el trámite oficial. Anota la fecha de envío y conserva el comprobante sin difundirlo en grupos.", "La plataforma explica que, en los trámites que lo permiten, se puede consultar el estado con un número de radicado. Guarda ese número y revisa la opción de seguimiento indicada en tu trámite; no todos los servicios tienen el mismo flujo. Si el formulario falla después de enviar, consulta el estado antes de duplicar la solicitud."]},
+      {"title": "Cierra el trámite con una comprobación", "paragraphs": ["Cuando recibas respuesta o documento, verifica nombre, fechas, finalidad y medio de validación. Si falta información, contacta a la dependencia responsable usando el canal de la ficha y referencia el radicado. El catálogo cambia con los servicios habilitados, así que esta guía no fija requisitos, tarifas ni tiempos de respuesta para un trámite específico."]}
+    ],
+    "sources": [{"label": "Alcaldía de Cartagena · La Carpeta Cartagena", "url": "https://cartagena.gov.co/carpeta-cartagena"}],
+    "related": ["peticion-servicio-distrital-cartagena", "ubicar-barrio-cartagena-tramites"]
+  },
+  {
+    "slug": "agendar-atencion-distrital-cartagena",
+    "area": "cartagena",
+    "title": "Cómo agendar atención distrital en Cartagena",
+    "description": "Selecciona dependencia, sede y servicio en el agendamiento oficial y comprueba la confirmación de tu cita.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Distingue cita y trámite", "paragraphs": ["Antes de reservar, revisa si tu necesidad se resuelve en línea o requiere atención con una dependencia. La página de agendamientos de la Alcaldía enlaza a CatalinaOS y muestra los servicios disponibles. Allí se eligen dependencia, sede, tipo de atención y servicio. La oferta puede ampliarse o cambiar, por lo que una cita para un área no sirve automáticamente para otro trámite.", "Prepara una frase que describa lo que necesitas y los documentos que ya tienes. Si buscas orientación general, comprueba si la VUAC ofrece una modalidad adecuada. Si tu asunto corresponde a tránsito o hacienda, identifica la opción específica en el catálogo. Evita escoger una categoría aproximada solo porque tiene una fecha libre: una selección incorrecta puede impedir que te atiendan."]},
+      {"title": "Confirma antes de desplazarte", "paragraphs": ["Entra a CatalinaOS desde el enlace de la página oficial. La Alcaldía indica que el sistema puede pedir verificación de identidad o confirmación por celular. Revisa sede, dirección, modalidad, fecha y hora antes de terminar. Introduce un teléfono al que tengas acceso, ya que el sistema comunica la confirmación por WhatsApp.", "Conserva el código de confirmación y los detalles de la cita en un lugar privado. Si no llega el mensaje, consulta primero en el sistema si la reserva quedó registrada antes de volver a agendar. No compartas códigos ni documentos con quien se presente por un canal no verificado. Planifica el transporte con margen, sobre todo si la sede queda lejos de tu campus."]},
+      {"title": "Llega con el requisito correcto", "paragraphs": ["Revisa en la ficha del trámite qué soporte debes llevar y si la atención será presencial o virtual. Una cita confirma un turno, pero no reemplaza los requisitos del procedimiento ni garantiza su aprobación. Si cambia tu disponibilidad, usa las opciones vigentes de la plataforma para revisar la reserva. Esta guía no promete cupos, sedes ni horarios permanentes."]}
+    ],
+    "sources": [{"label": "Alcaldía de Cartagena · Agendamientos CatalinaOS", "url": "https://cartagena.gov.co/agendamientos"}],
+    "related": ["usar-carpeta-cartagena-tramites", "peticion-servicio-distrital-cartagena"]
+  },
+  {
+    "slug": "encontrar-talleres-bibliotecas-cartagena",
+    "area": "cartagena",
+    "title": "Cómo encontrar talleres en bibliotecas de Cartagena",
+    "description": "Distingue servicios de lectura y procesos de formación artística, y confirma inscripción en cada sede.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Elige qué quieres aprender", "paragraphs": ["Las bibliotecas distritales pueden ser espacios de estudio y también de formación. La Alcaldía describió el programa «Formar para transformar» del IPCC en bibliotecas públicas, comunitarias y centros culturales, con procesos artísticos para distintas edades. Esa noticia documenta actividades en un momento concreto; no asegura que cada taller siga abierto o que todas las sedes ofrezcan la misma disciplina.", "Piensa si buscas una sesión ocasional, un curso con continuidad o un lugar tranquilo para leer. Anota edad de la persona interesada, barrio, tiempo disponible y facilidad para llegar. Con esos datos será más fácil preguntar a una sede por la oferta real. No confundas un evento de agenda con una inscripción permanente a un proceso formativo."]},
+      {"title": "Verifica la sede y la convocatoria", "paragraphs": ["Consulta los canales del IPCC o la biblioteca distrital de tu zona para confirmar taller, fechas, cupos, materiales y procedimiento de inscripción. La noticia institucional mencionó teatro, música, danza, yoga y artes plásticas en varias sedes durante 2026, pero la programación puede rotar. Solicita la información actual de la sede específica y guarda el enlace o mensaje de respuesta.", "Antes de compartir documentos, pregunta qué datos son necesarios y para qué serán usados. Si el taller es para menores, comprueba las reglas de acompañamiento directamente con la organización. Revisa accesibilidad del espacio y ruta de transporte si una actividad termina tarde. Calcula el tiempo de regreso tanto como el de ida."]},
+      {"title": "Participa y aprovecha el espacio", "paragraphs": ["Llega con lo que la sede indique y confirma si la actividad requiere asistencia regular. Pregunta por normas de préstamo o uso del espacio si también necesitas estudiar allí. Si no hay cupos, solicita el calendario de nuevas aperturas o actividades abiertas; evita asumir que otra biblioteca tiene el mismo taller. Esta guía orienta la búsqueda y no anuncia inscripciones vigentes."]}
+    ],
+    "sources": [{"label": "Alcaldía de Cartagena · Formación artística en bibliotecas", "url": "https://cartagena.gov.co/noticias/bibliotecas-que-transforman-avanza-formacion-artistica-comunidades-cartagena"}],
+    "related": ["bibliotecas-publicas-para-estudiar", "agenda-cultural-cartagena-estudiantes"]
+  }
+]

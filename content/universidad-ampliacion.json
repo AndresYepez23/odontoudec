@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "usar-sima-aulas-virtuales-unicartagena",
+    "area": "universidad",
+    "title": "Cómo organizar tus cursos en SIMA de Unicartagena",
+    "description": "Ubica asignaturas, actividades y materiales en el aula virtual y prepara un reporte claro si algo falla.",
+    "sections": [
+      {
+        "title": "Entra por el enlace institucional",
+        "paragraphs": [
+          "SIMA es una plataforma de apoyo a cursos de la Universidad de Cartagena. Entra desde el portal institucional o el enlace que entregue tu docente, y comprueba el dominio antes de escribir tu contraseña. La página de SIMA Modelo reúne tutoriales para estudiantes; la unidad CTEV también publica instructivos. La disponibilidad de un curso en pantalla depende de la configuración y de la matrícula correspondiente.",
+          "Al comenzar el semestre, prepara una lista de asignaturas que deberías ver y contrástala con tu matrícula académica. Si falta una, pregunta primero al docente o a la coordinación si el espacio ya fue abierto y si tu inscripción está registrada. No compartas la contraseña con compañeros para comprobarlo."
+        ]
+      },
+      {
+        "title": "Convierte el aula en una agenda de trabajo",
+        "paragraphs": [
+          "En cada curso revisa anuncios, programa, recursos y actividades evaluables. Anota la fecha límite de una tarea con el nombre exacto de la asignatura y el tipo de entrega. Descarga solo los archivos que tienes permiso de conservar, y utiliza nombres que indiquen tema y versión para no enviar un borrador por error.",
+          "Antes de una entrega, abre la actividad y comprueba formato, tamaño y confirmación final. Si el sistema muestra un comprobante, consérvalo junto con el archivo enviado. Una captura de la pantalla previa al envío no confirma que el docente haya recibido la tarea. Si la fecha visible difiere de la anunciada en clase, pregunta por el canal oficial antes del vencimiento."
+        ]
+      },
+      {
+        "title": "Reporta un problema con datos útiles",
+        "paragraphs": [
+          "La mesa de ayuda de CTEV orienta a estudiantes y docentes sobre navegación y uso de SIMA. Al solicitar apoyo indica nombre del curso, actividad, fecha, navegador y mensaje de error. Describe qué paso intentaste y si el fallo se repite. No envíes tu contraseña, códigos de verificación ni archivos con información sensible en una captura.",
+          "Como ejercicio de inicio de semestre, abre dos cursos y construye una tabla con recursos, próxima entrega y persona responsable de resolver dudas. Actualízala una vez por semana. Si una tarea no aparece, deja constancia de la consulta al docente y del reporte técnico cuando corresponda, en vez de asumir que no existe."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CTEV · Instructivos SIMA para estudiantes",
+        "url": "https://ctev.unicartagena.edu.co/instructivo/"
+      },
+      {
+        "label": "CTEV · Mesa de ayuda SIMA",
+        "url": "https://ctev.unicartagena.edu.co/mesa-de-ayuda-2/"
+      },
+      {
+        "label": "Universidad de Cartagena · SIMA Modelo",
+        "url": "https://simamodelo.unicartagena.edu.co/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "calendario-academico-2027-1",
+      "explorar-formacion-virtual-simaextension",
+      "matricula-y-admisiones"
+    ]
+  },
+  {
+    "slug": "explorar-formacion-virtual-simaextension",
+    "area": "universidad",
+    "title": "Cómo evaluar un curso virtual de SIMA Extensión",
+    "description": "Compara objetivos, requisitos y reconocimiento de un curso antes de incorporarlo a tu plan de estudio.",
+    "sections": [
+      {
+        "title": "Distingue formación complementaria y asignatura",
+        "paragraphs": [
+          "SIMA Extensión presenta formaciones virtuales de la Universidad de Cartagena y cursos institucionales dirigidos a públicos definidos. Entra a la ficha de cada curso para leer objetivo, destinatarios, fechas y condiciones que aparezcan publicadas. No supongas que un curso breve equivale a una asignatura de tu programa o que otorga créditos académicos: la coordinación debe confirmar cualquier reconocimiento.",
+          "Anota tres motivos para cursarlo, como una habilidad que necesitas en una práctica o un tema que complementa una lectura. Después comprueba que el temario cubra realmente esos objetivos. Una descripción atractiva no sustituye la lectura de los requisitos, el horario y la forma de evaluación."
+        ]
+      },
+      {
+        "title": "Revisa tiempo y acceso antes de inscribirte",
+        "paragraphs": [
+          "Compara las actividades previstas con tus clases, desplazamientos y entregas del semestre. Si el curso tiene sesiones sincrónicas, verifica la zona horaria y la posibilidad de asistir. Consulta si el acceso requiere una cuenta institucional, si existen cupos, costos o una fecha de cierre, y confirma esos datos en la ficha actual del curso. No uses valores o plazos de una captura antigua.",
+          "Si se ofrece un certificado, lee qué requisitos se deben completar para obtenerlo y quién lo expide. Guarda la página de la oferta y el comprobante de inscripción en una carpeta privada. Evita registrar información adicional en formularios enviados por terceros que no puedas vincular con el dominio institucional."
+        ]
+      },
+      {
+        "title": "Evalúa el aprendizaje logrado",
+        "paragraphs": [
+          "Antes de iniciar, escribe una tarea pequeña que quieras poder realizar al final. Por ejemplo, explicar un concepto de investigación con una fuente o construir una tabla de seguimiento. Al concluir compara tu producto con el objetivo inicial y conserva solo los materiales cuya licencia permita guardarlos. Esta comprobación es más útil que acumular certificados sin relación con tus metas.",
+          "Si necesitas presentar el curso para una monitoría, práctica o trámite académico, pregunta a la dependencia receptora qué evidencia acepta. El portal muestra la oferta, pero la validez para un requisito específico depende del proceso que la solicite. Registra la respuesta junto con el nombre del curso y el periodo para evitar confusiones futuras."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad de Cartagena · SIMA Extensión",
+        "url": "https://simaextension.unicartagena.edu.co/"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "usar-sima-aulas-virtuales-unicartagena",
+      "orientarse-bienestar-universitario-cartagena",
+      "calendario-academico-2027-1"
+    ]
+  },
+  {
+    "slug": "orientarse-bienestar-universitario-cartagena",
+    "area": "universidad",
+    "title": "Cómo orientarte en Bienestar Universitario de Unicartagena",
+    "description": "Identifica el tipo de apoyo que buscas y prepara una consulta breve a la dependencia adecuada.",
+    "sections": [
+      {
+        "title": "Define la necesidad antes de buscar un canal",
+        "paragraphs": [
+          "La Universidad de Cartagena describe espacios de bienestar relacionados con acompañamiento, cultura, deporte y otros aspectos de la vida universitaria. Si necesitas orientación, empieza por escribir qué deseas resolver: conocer una actividad, solicitar información sobre un servicio o pedir una cita. Ese objetivo ayuda a dirigir la consulta a la dependencia correcta sin compartir detalles personales en un canal público.",
+          "Revisa la publicación institucional y confirma en el canal vigente cuáles servicios están disponibles para tu sede y modalidad. Una noticia anterior muestra la existencia de programas, pero no garantiza cupos, horarios o condiciones de acceso para 2027. Pregunta por esos datos antes de desplazarte o asumir una inscripción automática."
+        ]
+      },
+      {
+        "title": "Prepara una solicitud que se pueda responder",
+        "paragraphs": [
+          "Indica que eres estudiante, tu programa o sede cuando sea necesario y el servicio que te interesa. Formula una pregunta concreta: dónde se solicita una cita, cómo inscribirse en una actividad o qué documento se requiere. Utiliza el canal institucional indicado para la dependencia; no publiques diagnósticos, historias personales ni números de documento en comentarios o grupos abiertos.",
+          "Si la primera respuesta remite a otra sección, anota el nombre de la dependencia y el siguiente paso. Conserva la fecha y el medio de contacto para dar seguimiento sin repetir toda la historia. Cuando se trate de una necesidad de salud o bienestar personal, el equipo que te atienda podrá indicarte el alcance de su servicio y la ruta apropiada."
+        ]
+      },
+      {
+        "title": "Integra actividades a tu semestre",
+        "paragraphs": [
+          "Las actividades culturales y deportivas también requieren tiempo de traslado y preparación. Compara su calendario con clases y compromisos antes de registrarte. Si participas en un grupo, confirma si la actividad pertenece a tu sede o si exige inscripción previa. Mantén una agenda con la fecha, el lugar verificado y el contacto institucional.",
+          "Como ejercicio, elige una actividad de interés y una necesidad de orientación. Busca el canal actualizado para cada caso, escribe dos preguntas y verifica si la información encontrada responde a ambas. Si no, envía la consulta pertinente. La guía te ayuda a preparar la búsqueda; no sustituye las indicaciones de Bienestar Universitario."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universo U · Bienestar Universitario y formación integral",
+        "url": "https://www.universounicartagena.co/2025/06/bienestar-universitario-compromiso-con-formacion-integral-y-sentido-de-pertenencia.html"
+      },
+      {
+        "label": "Universo U · Atención al estudiantado",
+        "url": "https://www.universounicartagena.co/2024/07/unicartagena-y-bienestar-universitario-de-la-mano-de-sus-estudiantes.html"
+      }
+    ],
+    "reviewedAt": "2026-12-04",
+    "related": [
+      "explorar-formacion-virtual-simaextension",
+      "calendario-academico-2027-1",
+      "solicitudes-academicas"
+    ]
+  }
+]

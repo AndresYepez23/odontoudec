@@ -1,0 +1,211 @@
+[
+  {
+    "id": "biblioteca-unicartagena",
+    "title": "Biblioteca de la Universidad de Cartagena",
+    "description": "Punto de entrada a los servicios bibliotecarios, al catálogo y a las colecciones digitales de la Universidad. Úsalo para ubicar el canal adecuado según necesites un libro, una base de datos o un documento institucional.",
+    "provider": "Universidad de Cartagena",
+    "topic": "universidad",
+    "type": "guia",
+    "access": "abierto",
+    "language": "es",
+    "url": "https://unicartagena.edu.co/biblioteca"
+  },
+  {
+    "id": "bases-unicartagena",
+    "title": "Bases de datos de Unicartagena",
+    "description": "Menú institucional de bases de datos. Si conoces el título o DOI de un artículo y la revista solicita acceso, busca primero la base que la reúne y sigue las instrucciones de autenticación de la Biblioteca.",
+    "provider": "Universidad de Cartagena",
+    "topic": "universidad",
+    "type": "buscador",
+    "access": "institucional",
+    "language": "multiple",
+    "url": "https://bdmenu.unicartagenaproxy.elogim.com/"
+  },
+  {
+    "id": "adaggio-unicartagena",
+    "title": "Portal de ciencia, tecnología e innovación ADAGGIO",
+    "description": "Consulta el portal de investigación de Unicartagena para ubicar información institucional de ciencia, tecnología e innovación antes de contactar una dependencia.",
+    "provider": "Universidad de Cartagena",
+    "topic": "universidad",
+    "type": "guia",
+    "access": "abierto",
+    "language": "es",
+    "url": "https://adaggio.unicartagena.edu.co/"
+  },
+  {
+    "id": "pubmed",
+    "title": "PubMed",
+    "description": "Busca referencias y resúmenes biomédicos por autor, título o tema. El buscador es público. El texto completo depende de la disponibilidad indicada en cada registro.",
+    "provider": "Biblioteca Nacional de Medicina de Estados Unidos",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/"
+  },
+  {
+    "id": "ayuda-pubmed",
+    "title": "Ayuda oficial de PubMed",
+    "description": "Aprende a combinar términos, revisar cómo interpretó PubMed tu consulta y configurar filtros. Anota la consulta y la fecha si necesitas repetir tu búsqueda.",
+    "provider": "Biblioteca Nacional de Medicina de Estados Unidos",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+  },
+  {
+    "id": "pubmed-central",
+    "title": "PubMed Central",
+    "description": "Archivo de textos completos en biomedicina y ciencias de la vida. Úsalo para leer el artículo disponible y verifica la licencia del documento si planeas reutilizar figuras o material suplementario.",
+    "provider": "Biblioteca Nacional de Medicina de Estados Unidos",
+    "topic": "investigacion",
+    "type": "repositorio",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://pmc.ncbi.nlm.nih.gov/"
+  },
+  {
+    "id": "scielo",
+    "title": "Red SciELO",
+    "description": "Explora colecciones de revistas de acceso abierto por país y temática. Es un buen punto de partida para contrastar estudios latinoamericanos con resultados de otras bases.",
+    "provider": "SciELO",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://www.scielo.org/es/"
+  },
+  {
+    "id": "redalyc",
+    "title": "Redalyc",
+    "description": "Consulta artículos de revistas científicas de acceso abierto. Las colecciones regionales permiten buscar literatura en español sobre educación, salud pública y ciencias sociales.",
+    "provider": "Universidad Autónoma del Estado de México",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://www.redalyc.org/"
+  },
+  {
+    "id": "decs",
+    "title": "Descriptores en Ciencias de la Salud (DeCS)",
+    "description": "Busca términos normalizados y equivalencias entre idiomas para mejorar una estrategia bibliográfica. Combina los descriptores seleccionados con sinónimos en lenguaje libre.",
+    "provider": "BIREME / Organización Panamericana de la Salud",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://decs.bvsalud.org/es/"
+  },
+  {
+    "id": "equator",
+    "title": "Guías de reporte EQUATOR",
+    "description": "Identifica una guía de reporte según el diseño del estudio. Utilízala para comprobar qué información debe describir un manuscrito y consulta la versión correspondiente a tu proyecto.",
+    "provider": "EQUATOR Network",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://equator-network.org/"
+  },
+  {
+    "id": "acta-odontologica-colombiana",
+    "title": "Acta Odontológica Colombiana",
+    "description": "Revista académica de la Facultad de Odontología de la Universidad Nacional de Colombia. Revisa el tipo de artículo y la población estudiada antes de extrapolar resultados a un contexto distinto.",
+    "provider": "Universidad Nacional de Colombia",
+    "topic": "odontologia",
+    "type": "revista",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://revistas.unal.edu.co/index.php/actaodontocol"
+  },
+  {
+    "id": "revista-odontologica-mexicana",
+    "title": "Revista Odontológica Mexicana",
+    "description": "Publicación de la Facultad de Odontología de la UNAM. Explora sus números para practicar la lectura crítica de artículos y distinguir estudios originales de reportes clínicos.",
+    "provider": "Universidad Nacional Autónoma de México",
+    "topic": "odontologia",
+    "type": "revista",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://www.revistas.unam.mx/index.php/rom"
+  },
+  {
+    "id": "openstax-anatomia-bucal",
+    "title": "Boca, faringe y esófago en OpenStax",
+    "description": "Capítulo de anatomía y fisiología con figuras y descripciones de la cavidad oral, los dientes, la lengua y las glándulas salivales. Sirve como repaso antes de consultar bibliografía especializada.",
+    "provider": "OpenStax / Rice University",
+    "topic": "odontologia",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+  },
+  {
+    "id": "oms-salud-bucodental",
+    "title": "Salud bucodental según la OMS",
+    "description": "Ficha para estudiar el impacto de las enfermedades bucodentales y sus factores de riesgo. Consulta las fuentes y la fecha de actualización antes de citar cifras en un trabajo.",
+    "provider": "Organización Mundial de la Salud",
+    "topic": "odontologia",
+    "type": "guia",
+    "access": "abierto",
+    "language": "es",
+    "url": "https://www.who.int/es/news-room/fact-sheets/detail/oral-health"
+  },
+  {
+    "id": "nidcr-temas-salud",
+    "title": "Recursos de salud oral del NIDCR",
+    "description": "Índice de materiales en español sobre dientes, encías y otras condiciones orales. Úsalo para practicar cómo explicar conceptos técnicos con lenguaje comprensible.",
+    "provider": "Instituto Nacional de Investigación Dental y Craneofacial de Estados Unidos",
+    "topic": "odontologia",
+    "type": "guia",
+    "access": "abierto",
+    "language": "es",
+    "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud"
+  },
+  {
+    "id": "openalex",
+    "title": "OpenAlex",
+    "description": "Explora metadatos de trabajos académicos, autores, fuentes e instituciones. Comprueba en la publicación original la versión, afiliación y acceso antes de citar.",
+    "provider": "OpenAlex",
+    "topic": "investigacion",
+    "type": "buscador",
+    "access": "abierto",
+    "language": "multiple",
+    "url": "https://openalex.org/"
+  },
+  {
+    "id": "creative-commons-reutilizacion",
+    "title": "Guía de reutilización Creative Commons",
+    "description": "Consulta cómo comprobar una licencia y atribuir una obra antes de incluir imágenes o textos ajenos en material académico.",
+    "provider": "Creative Commons",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://creativecommons.org/reusing-cc-licensed-content/"
+  },
+  {
+    "id": "think-check-submit",
+    "title": "Lista para evaluar revistas Think. Check. Submit.",
+    "description": "Revisa alcance, revisión por pares, políticas y costos de una revista antes de elegir dónde enviar un manuscrito.",
+    "provider": "Think. Check. Submit.",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://thinkchecksubmit.org/journals/"
+  },
+  {
+    "id": "doaj-criterios",
+    "title": "Criterios del directorio DOAJ",
+    "description": "Conoce qué condiciones de acceso abierto, transparencia y publicación pide DOAJ a las revistas que solicitan ser incluidas.",
+    "provider": "Directory of Open Access Journals",
+    "topic": "investigacion",
+    "type": "guia",
+    "access": "abierto",
+    "language": "en",
+    "url": "https://doaj.org/apply/guide/"
+  }
+]

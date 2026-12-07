@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "salud-oral-embarazo-lectura-clinica",
+    "area": "odontologia",
+    "title": "Salud oral y embarazo: preguntas para estudiar",
+    "description": "Relaciona cambios bucales, historia médica y comunicación interdisciplinaria sin extrapolar decisiones para una gestante concreta",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Ubica el contexto de atención",
+        "paragraphs": [
+          "El embarazo modifica la situación de salud de una persona y puede coincidir con cambios en encías, náuseas, dieta y hábitos de cuidado. La ADA reúne información sobre condiciones orales y atención odontológica durante esta etapa. Al estudiar, separa los cambios fisiológicos generales de un hallazgo clínico concreto: la presencia de sangrado, dolor o erosión requiere evaluación, no una explicación automática atribuida al embarazo.",
+          "Organiza una historia de aula en tres columnas: motivo odontológico, antecedentes médicos relevantes y preguntas que deberían aclararse con la paciente y su equipo de salud. Una condición obstétrica no convierte a todos los procedimientos en prohibidos, pero tampoco autoriza decisiones sin valorar la situación individual. Lee la recomendación completa antes de afirmar que una intervención es apropiada para cualquier momento o persona."
+        ]
+      },
+      {
+        "title": "Evita inferencias de causalidad",
+        "paragraphs": [
+          "La página de ADA comenta relaciones entre salud oral, embarazo y resultados de salud. Distingue asociación de causa: que dos condiciones aparezcan juntas no demuestra que tratar una cambie necesariamente la otra. En un artículo, revisa diseño, población y factores de confusión antes de presentar una cifra. Si el estudio mide inflamación gingival, no lo describas como prueba de un desenlace obstétrico diferente.",
+          "La coordinación entre odontología y atención prenatal importa cuando existen dudas sobre historia médica, medicamentos o necesidades de seguimiento. Como estudiante, practica redactar una pregunta clínica clara sin pedir datos personales en un foro abierto. El consejo individual, la indicación de radiografías y cualquier intervención corresponden a profesionales con información completa y protocolos vigentes."
+        ]
+      },
+      {
+        "title": "Cierra con una síntesis prudente",
+        "paragraphs": [
+          "Escribe un resumen que responda qué problemas orales podrían discutirse, qué datos faltan y qué fuente oficial respalda cada afirmación. Evita listas absolutas de procedimientos «permitidos» o «prohibidos» fuera de contexto. La guía de ADA es una fuente para estudiar el tema, mientras que la decisión real requiere conversación con la paciente y el equipo tratante."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Embarazo y salud oral",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy"
+      }
+    ],
+    "related": [
+      "periodoncia-tejidos-soporte",
+      "erosion-dental-frente-a-caries-estudio"
+    ]
+  },
+  {
+    "slug": "tabaco-vapeo-salud-oral-evidencia",
+    "area": "odontologia",
+    "title": "Tabaco y vapeo: cómo leer la evidencia de salud oral",
+    "description": "Separa riesgos establecidos del tabaco combustible, preguntas abiertas sobre vapeo y comunicación de salud pública",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Define exposición y desenlace",
+        "paragraphs": [
+          "La ADA agrupa tabaco combustible, productos sin combustión y sistemas electrónicos de administración de nicotina en su revisión de uso y cesación. No son una sola exposición: composición, patrones de uso y tiempo pueden diferir. En un cuadro de estudio anota producto, vía de exposición, población, duración y desenlace oral medido. Una comparación sin esos datos puede crear la impresión errónea de que todos los productos tienen el mismo perfil de riesgo.",
+          "Para tabaco combustible existe evidencia amplia de daño bucal y sistémico. Para cigarrillos electrónicos, la ADA describe evidencia emergente e incertidumbres: algunos estudios sugieren inflamación gingival, pero los efectos a largo plazo requieren investigación. Evita convertir incertidumbre en seguridad. También evita afirmar que un resultado de laboratorio demuestra por sí mismo la magnitud del riesgo en seres humanos."
+        ]
+      },
+      {
+        "title": "Interpreta mensajes de prevención",
+        "paragraphs": [
+          "Un mensaje útil distingue dejar de fumar de sustituir un producto por otro. Si una fuente compara vapeo con cigarrillos combustibles, revisa cuál era el comparador y si evaluó dejar de usar nicotina. El menor riesgo relativo en un desenlace no significa ausencia de daño. En una actividad académica, practica explicar la diferencia sin juzgar a la persona ni ocultar límites de la evidencia.",
+          "La atención odontológica puede detectar señales que motivan una conversación y una derivación a apoyo apropiado, pero no corresponde al estudiante prometer resultados de cesación. Registra qué material educativo proviene de la ADA y cuál es una interpretación propia. No recomiendes productos, fármacos ni esquemas de tratamiento desde esta lectura general."
+        ]
+      },
+      {
+        "title": "Comprueba la calidad de una afirmación",
+        "paragraphs": [
+          "Escoge un titular sobre vapeo y salud oral. Pregunta si describe un estudio humano, experimental o una revisión, y verifica si distingue asociación de causalidad. Reescribe la frase con población y grado de certeza. El objetivo es comunicar riesgos y preguntas abiertas con precisión, no hacer un diagnóstico individual ni declarar seguro un dispositivo."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Uso de tabaco y cesación",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/tobacco-use-and-cessation"
+      }
+    ],
+    "related": [
+      "guia-cancer-oral-ada-lectura-critica",
+      "periodoncia-tejidos-soporte"
+    ]
+  },
+  {
+    "slug": "xerostomia-hiposalivacion-estudio",
+    "area": "odontologia",
+    "title": "Xerostomía e hiposalivación: no son términos idénticos",
+    "description": "Distingue sensación de boca seca, función salival y factores asociados para organizar una entrevista de estudio",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Diferencia experiencia y medición",
+        "paragraphs": [
+          "Xerostomía es la sensación subjetiva de boca seca; una reducción objetiva del flujo salival es otra pregunta. Pueden coincidir, pero no deben tratarse como sinónimos en un informe. La ADA describe causas posibles y consecuencias funcionales de la boca seca. Para estudiar, construye dos columnas: lo que cuenta la persona y lo que podría observar o medir un profesional. Ninguna columna por sí sola explica siempre la causa.",
+          "La saliva interviene en lubricación, protección de tejidos y alimentación. Una persona puede referir dificultad para hablar, comer o dormir, y el impacto cotidiano merece atención aunque una imagen de la boca no parezca dramática. Evita usar una sola sensación para atribuir deshidratación o un medicamento específico sin revisar historia completa y otras posibilidades."
+        ]
+      },
+      {
+        "title": "Organiza factores y consecuencias",
+        "paragraphs": [
+          "La revisión ADA menciona medicamentos, enfermedades, deshidratación y tratamientos médicos entre posibles factores asociados. Enuméralos como hipótesis que requieren comprobación, no como diagnósticos. En un caso de aula, ordena inicio del síntoma, variación a lo largo del día, tratamientos actuales y cambios en la alimentación. Marca qué datos son sensibles y cómo se protegerían al presentarlos en una clase.",
+          "Una alteración salival puede influir en caries, mucosa y calidad de vida. Distingue asociación del mecanismo propuesto: no todas las lesiones en una persona con boca seca tienen una sola explicación. El profesional puede valorar causas y opciones de manejo según el caso; esta guía no indica productos, dosis ni suspensión de medicamentos."
+        ]
+      },
+      {
+        "title": "Repaso crítico",
+        "paragraphs": [
+          "Escribe dos preguntas que ayuden a comprender la experiencia de sequedad y dos que permitan identificar información clínica faltante. Después explica por qué «boca seca» no basta como resultado de un examen de glándulas salivales. Contrasta la descripción con la fuente ADA y con tu guía de fisiología salival, evitando compartir respuestas personales de pacientes reales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Xerostomía y boca seca",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/xerostomia"
+      }
+    ],
+    "related": [
+      "saliva-y-funciones-orales",
+      "riesgo-caries-factores-protectores"
+    ]
+  },
+  {
+    "slug": "piercing-oral-riesgos-comunicacion",
+    "area": "odontologia",
+    "title": "Piercings orales: riesgos y comunicación sin prejuicios",
+    "description": "Estudia lesiones posibles y practica una conversación respetuosa basada en la política de la ADA",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Reconoce el tema clínico",
+        "paragraphs": [
+          "La ADA desaconseja el piercing cosmético intraoral o perioral y la división de lengua por los riesgos documentados. Su revisión menciona complicaciones que pueden afectar dientes, tejidos blandos y función. En una guía de estudio, separa el lugar del adorno, el tipo de contacto y el cambio observado. No presupongas que todo hallazgo en una persona con piercing fue causado por el accesorio.",
+          "Los problemas agudos y los cambios que aparecen con el tiempo requieren preguntas diferentes. Un informe académico debe distinguir fractura, desgaste, recesión gingival, inflamación y otras observaciones sin diagnosticar mediante una foto. Compara lo descrito por la ADA con la historia de uso y la evaluación profesional del caso. Evita explicar riesgos con afirmaciones alarmistas que no aparecen en la fuente."
+        ]
+      },
+      {
+        "title": "Practica una conversación útil",
+        "paragraphs": [
+          "Preguntar por un piercing forma parte de entender hábitos y exposiciones, no de juzgar identidad o apariencia. En una simulación de consulta, pide permiso para conversar sobre el accesorio, pregunta por molestias y explica el riesgo con palabras claras. Escucha si la persona ya recibió indicaciones profesionales. Una recomendación se comunica mejor cuando distingue evidencia, incertidumbre y alternativas, sin prometer resultados.",
+          "Si una persona refiere dolor, sangrado o daño dental, corresponde a un odontólogo valorar la situación. Esta lectura no enseña a retirar piezas ni a tratar complicaciones. Como estudiante, registra el motivo de consulta y transmite la información relevante al supervisor sin publicar fotografías identificables o comentarios sobre la persona."
+        ]
+      },
+      {
+        "title": "Ejercicio de evaluación de fuentes",
+        "paragraphs": [
+          "Busca una afirmación comercial sobre la seguridad de joyería dental y compárala con la política oficial ADA. Identifica el tipo de evidencia que la respaldaría y qué conflicto de interés podría existir. Redacta una explicación de dos frases que reconozca la autonomía de la persona y sea precisa sobre posibles daños, sin convertir la guía en un sermón."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Piercing y joyería oral",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-piercing-jewelry"
+      }
+    ],
+    "related": [
+      "patologia-oral-describir-lesiones",
+      "periodoncia-tejidos-soporte"
+    ]
+  },
+  {
+    "slug": "materiales-laboratorio-dental-bioseguridad",
+    "area": "odontologia",
+    "title": "Materiales que viajan al laboratorio dental: pensar la bioseguridad",
+    "description": "Ubica la comunicación entre clínica y laboratorio al manejar impresiones, registros y prótesis",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Sigue el recorrido del material",
+        "paragraphs": [
+          "Una impresión o prótesis puede pasar de la boca al equipo clínico y después a un laboratorio interno o externo. Los CDC incluyen estos materiales en sus recomendaciones de control de infecciones. Dibuja el recorrido y marca los puntos en que una persona diferente recibirá el objeto. El riesgo no desaparece porque el trabajo ya no ocurra junto al sillón dental.",
+          "Antes de hablar de desinfección, identifica qué material es, si se usó intraoralmente y qué información necesita el siguiente equipo. No confundir un dispositivo reutilizable con un material de impresión de un solo uso. La compatibilidad con los procedimientos de limpieza depende de las indicaciones del fabricante; un resumen de clase no permite escoger un agente químico universal."
+        ]
+      },
+      {
+        "title": "La comunicación también protege",
+        "paragraphs": [
+          "Los CDC describen la necesidad de comunicar por escrito el procesamiento realizado cuando un caso se envía a un laboratorio externo. Sin esa información, el receptor puede ignorar si el material llegó limpio o qué procedimiento se aplicó. Como ejercicio, diseña campos de un registro: identificación del caso sin datos innecesarios, tipo de material, estado de procesamiento y responsable. No incluyas nombres reales en el ejemplo.",
+          "La separación entre áreas limpias y contaminadas, la protección del personal y el almacenamiento forman parte del sistema. La guía histórica CDC sigue siendo una referencia citada por su resumen actual, pero cada clínica debe contar con protocolos y equipos vigentes. Si una práctica observada parece insegura, consulta al supervisor y a la persona responsable del control de infecciones."
+        ]
+      },
+      {
+        "title": "Caso para discusión",
+        "paragraphs": [
+          "Supón que llega una prótesis sin registro de procesamiento. Enumera qué preguntas deben aclararse antes de manipularla y a quién corresponde decidir el siguiente paso. Explica por qué «parece limpia» no es una constancia. Esta página enseña a razonar sobre transferencia y trazabilidad; no da tiempos, concentraciones ni instrucciones operativas de desinfección."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC · Guía de control de infecciones odontológicas",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5217a1.htm"
+      },
+      {
+        "label": "CDC · Resumen de prevención odontológica",
+        "url": "https://www.cdc.gov/dental-infection-control/hcp/summary/"
+      }
+    ],
+    "related": [
+      "bioseguridad-atencion-odontologica",
+      "esterilizacion-odontologica-monitoreo-conceptos"
+    ]
+  },
+  {
+    "slug": "superficies-clinica-odontologica-riesgo",
+    "area": "odontologia",
+    "title": "Superficies de la clínica dental: contacto y riesgo de contaminación",
+    "description": "Distingue superficies de contacto clínico, limpieza y desinfección como conceptos de prevención",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Clasifica antes de elegir una medida",
+        "paragraphs": [
+          "En una clínica dental se tocan lámparas, interruptores, bandejas y equipos informáticos mientras se atiende. Los CDC distinguen superficies de contacto clínico y superficies generales del entorno para orientar la prevención. En un plano de aula, marca qué objetos tocan manos o guantes durante la atención y cuáles se usan fuera de ese flujo. La clasificación depende del uso real, no solo del material visible.",
+          "Una superficie aparentemente limpia puede haber recibido contacto durante la atención. A la vez, no todas las superficies tienen la misma probabilidad de transferir microorganismos. Describir un riesgo no equivale a indicar un producto concreto. Para una evaluación académica, pregunta qué equipo se usa, qué barreras son compatibles y quién mantiene el registro de limpieza según la política del servicio."
+        ]
+      },
+      {
+        "title": "Distingue limpieza y desinfección",
+        "paragraphs": [
+          "La página de CDC explica que retirar suciedad y aplicar un desinfectante son pasos conceptualmente diferentes; materia orgánica puede afectar el resultado de la desinfección. La indicación exacta depende del tipo de superficie, nivel de contaminación, fabricante y reglas locales. No extrapoles el reprocesamiento de instrumentos a un teclado o a una pared como si fueran equivalentes.",
+          "Las barreras de superficie pueden formar parte de una estrategia cuando el objeto es difícil de limpiar, pero su uso requiere cambio y verificación apropiados. Un estudiante debe seguir las instrucciones del servicio y comunicar dudas antes de intervenir. La falta de insumos o de tiempo de proceso es un problema organizativo que debe registrarse y corregirse, no ocultarse en una lista firmada."
+        ]
+      },
+      {
+        "title": "Repasa con un mapa de trayectorias",
+        "paragraphs": [
+          "Elige tres superficies de una clínica ficticia y dibuja cómo podrían conectarse por manos, guantes o equipos. Para cada una señala la información que falta antes de definir una medida. Contrasta tus categorías con el CDC. El objetivo es entender prevención ambiental, no autorizar limpieza clínica por cuenta propia ni declarar segura una sala a partir de una inspección visual."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC · Prevención en superficies ambientales dentales",
+        "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/cleaning-disinfecting-environmental-surface.html"
+      }
+    ],
+    "related": [
+      "bioseguridad-atencion-odontologica",
+      "higiene-manos-guantes-atencion-dental"
+    ]
+  },
+  {
+    "slug": "dentifricos-ingredientes-afirmaciones",
+    "area": "odontologia",
+    "title": "Dentífricos: leer ingredientes y afirmaciones de producto",
+    "description": "Diferencia función anticaries, control de sensibilidad, abrasividad y efectos cosméticos en una ficha de estudio",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Un producto puede hacer varias promesas",
+        "paragraphs": [
+          "La ADA explica que los dentífricos contienen componentes con funciones distintas, como prevención de caries, reducción de sensibilidad o efectos cosméticos. Para estudiar una etiqueta, copia la afirmación exacta y pregunta qué ingrediente activo la respalda y a quién se dirige. La presencia de una palabra familiar no demuestra que el producto tenga el mismo efecto que otro de distinta formulación.",
+          "Distingue propósito terapéutico de preferencia sensorial. Un sabor, color o sensación de espuma puede influir en aceptación, pero no prueba eficacia anticaries. Tampoco conviertas «natural» o «blanqueador» en sinónimo de inocuidad o resultado clínico. Consulta la información de ADA sobre ingredientes y evaluación del Sello antes de resumir una marca o categoría."
+        ]
+      },
+      {
+        "title": "Interpreta abrasividad con cuidado",
+        "paragraphs": [
+          "La abrasividad relativa de dentina, RDA, es una escala estandarizada que la ADA describe para comparar propiedades de dentífricos. Una cifra aislada no predice por sí sola el desgaste de una persona: técnica de cepillado, exposición ácida y condición dental también importan. En una tarea, explica qué mide la escala y qué preguntas no responde.",
+          "Para sensibilidad dentinaria, distintas formulaciones pueden actuar por mecanismos diferentes. Una afirmación de alivio temporal no identifica la causa del dolor; esa evaluación pertenece a un profesional. Evita recomendar un producto por internet cuando una persona describe un síntoma nuevo o persistente. La guía se centra en lectura crítica, no en seleccionar tratamientos ni dosis."
+        ]
+      },
+      {
+        "title": "Prueba un cuadro comparativo",
+        "paragraphs": [
+          "Crea dos fichas de productos ficticios con afirmación, ingrediente, desenlace medido y límite de interpretación. Anota si la fuente corresponde a una guía científica, una evaluación de producto o un anuncio comercial. Después explica qué evidencia adicional pedirías para comparar resultados. Este ejercicio enseña a no confundir publicidad, mecanismo y beneficio clínico demostrado."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Dentífricos y sus componentes",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothpastes/"
+      }
+    ],
+    "related": [
+      "fluor-remineralizacion-esmalte-estudio",
+      "erosion-dental-frente-a-caries-estudio"
+    ]
+  },
+  {
+    "slug": "alimentacion-salud-oral-mas-alla-azucar",
+    "area": "odontologia",
+    "title": "Alimentación y salud oral: más allá del azúcar",
+    "description": "Organiza patrones alimentarios, acidez, exposición frecuente y contexto social sin reducir la nutrición a un alimento",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {
+        "title": "Define qué desenlace estudias",
+        "paragraphs": [
+          "La dieta puede influir en caries, erosión y otras condiciones orales por mecanismos diferentes. La ADA trata nutrición y salud oral como un conjunto de relaciones, no como una lista única de alimentos «buenos» o «malos». Para un trabajo, escoge un desenlace antes de leer resultados: una bebida ácida plantea una pregunta distinta de la frecuencia de azúcares fermentables o de una dieta limitada por dificultad para masticar.",
+          "Registra patrón, cantidad, frecuencia y momento de consumo cuando la fuente los informe. Una fotografía de una comida no representa toda la semana. La saliva, la disponibilidad de alimentos y las condiciones sociales también modifican el contexto. Evita culpar a una persona por un hábito sin preguntar por acceso, horarios, síntomas o recomendaciones médicas previas."
+        ]
+      },
+      {
+        "title": "Conecta boca y alimentación",
+        "paragraphs": [
+          "La relación funciona en dos direcciones: la alimentación puede afectar la boca y una dificultad oral puede limitar qué come alguien. Al estudiar un caso, pregunta si el artículo midió ingesta, lesión dental o calidad de vida y en qué orden temporal. No infieras que cambiar un alimento resolverá una lesión existente ni que una correlación demuestra causalidad.",
+          "La página ADA ofrece consideraciones sobre caries, erosión y alimentación. Contrástala con fuentes específicas para cada proceso antes de dar consejos. Un plan nutricional individual puede requerir profesionales de varias disciplinas, sobre todo ante enfermedad sistémica o trastornos alimentarios. Esta guía no establece dietas, restricciones ni sustitutos de una consulta clínica."
+        ]
+      },
+      {
+        "title": "Entrega una explicación con matices",
+        "paragraphs": [
+          "Prepara una tabla con tres columnas: exposición, mecanismo oral plausible y evidencia que faltaría para una recomendación. Incluye una fila sobre frecuencia de azúcares y otra sobre ácidos no bacterianos para mostrar que no son idénticos. Termina con una pregunta sobre acceso a alimentación saludable. El ejercicio busca razonamiento y comunicación respetuosa, no juzgar a pacientes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADA · Nutrición y salud oral",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/nutrition-and-oral-health/"
+      }
+    ],
+    "related": [
+      "biofilm-y-cariologia-basica",
+      "erosion-dental-frente-a-caries-estudio"
+    ]
+  }
+]

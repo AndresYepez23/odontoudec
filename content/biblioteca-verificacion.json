@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "comprobar-correcciones-retractaciones-articulo",
+    "area": "biblioteca",
+    "title": "Cómo comprobar correcciones y retractaciones de un artículo",
+    "description": "Verifica el estado editorial de una publicación antes de citarla en trabajos o materiales de salud.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Vuelve al registro de la revista", "paragraphs": [
+        "Un PDF guardado hace meses puede no mostrar una corrección publicada después. Abre el DOI o la página del artículo en la revista y busca avisos vinculados, fecha de actualización y enlaces a versiones. Crossref explica que las correcciones y retractaciones significativas suelen publicarse como documentos separados que señalan el texto afectado. Conserva el enlace a ambos documentos cuando una modificación cambie tu interpretación.",
+        "Si la revista muestra Crossmark, úsalo para consultar el estado que ha registrado el editor. También revisa la página de la revista porque no todos los artículos o editoriales participan en ese servicio. Una ausencia de alerta no es una certificación absoluta de validez. Comprueba que el título, DOI y autores coincidan con el trabajo que estás usando." ]},
+      {"title": "Distingue tipos de actualización", "paragraphs": [
+        "Una corrección puede arreglar un dato o una figura sin retirar todo el artículo. Una retractación indica que la publicación no debe leerse como evidencia sin la advertencia correspondiente. Lee el aviso completo para saber qué parte se afectó y por qué; evita resumirlo como si todas las correcciones tuvieran la misma gravedad. Si hay una expresión de preocupación, anota que la evaluación editorial puede seguir abierta.",
+        "Revisa además el registro en PubMed cuando corresponda, porque puede conectar el artículo con comentarios, erratas o avisos. No dependas únicamente de una cita copiada de otro trabajo: las bases y gestores pueden conservar metadatos anteriores. Actualiza tu biblioteca personal y deja una nota visible para no volver a utilizar una versión descontextualizada." ]},
+      {"title": "Cita el estado real", "paragraphs": [
+        "Si una lectura académica necesita mencionar el estudio por razones históricas, explica de forma explícita su estado y enlaza el aviso. Para sostener una conclusión clínica o de salud pública, busca evidencia vigente que no dependa de un resultado retirado. Registra la fecha de verificación y repite la revisión antes de entregar el trabajo. Esta comprobación editorial complementa, pero no reemplaza, la evaluación de métodos y sesgos." ]}
+    ],
+    "sources": [
+      {"label": "Crossref · Crossmark y estado de publicaciones", "url": "https://www.crossref.org/services/crossmark/"},
+      {"label": "Crossref · Control de versiones y retractaciones", "url": "https://www.crossref.org/documentation/crossmark/version-control-corrections-and-retractions"},
+      {"label": "PubMed · Ayuda del registro", "url": "https://pubmed.ncbi.nlm.nih.gov/help/"}
+    ],
+    "related": ["distinguir-preprint-articulo-revisado", "evaluar-revista-antes-de-enviar-articulo"]
+  },
+  {
+    "slug": "evaluar-riesgo-sesgo-ensayo",
+    "area": "biblioteca",
+    "title": "Riesgo de sesgo en un ensayo: preguntas para empezar",
+    "description": "Examina asignación, desviaciones, datos faltantes y medición de un resultado sin usar una lista de calidad mecánica.",
+    "reviewedAt": "2026-12-05",
+    "sections": [
+      {"title": "Define qué resultado vas a evaluar", "paragraphs": [
+        "El riesgo de sesgo se refiere a procesos que pueden desplazar sistemáticamente una estimación respecto de lo que ocurrió. No es una calificación general de prestigio de la revista ni del equipo investigador. El manual Cochrane de RoB 2 centra la evaluación en un resultado específico de un ensayo. Antes de usar una lista, identifica población, comparación, desenlace, momento de medición y estimación que quieres interpretar.",
+        "Dos desenlaces del mismo ensayo pueden tener información y riesgos distintos. Por ejemplo, un resultado medido con un instrumento objetivo y otro basado en una respuesta subjetiva no se analizan de manera idéntica. Guarda la cita exacta de los métodos y resultados que respalda cada juicio, y deja explícito cuando el informe no describe un procedimiento." ]},
+      {"title": "Revisa el camino de los datos", "paragraphs": [
+        "Pregunta cómo se generó y ocultó la asignación a grupos, si hubo cambios relevantes respecto de la intervención prevista y si los participantes sin seguimiento difieren de los que permanecieron. Observa cómo se midió el desenlace y si la elección o publicación de resultados corresponde al plan previo. Las respuestas requieren leer el protocolo, el registro y el artículo cuando estén disponibles; una sola palabra en el resumen rara vez basta.",
+        "Evita convertir cada ausencia de detalle en la misma conclusión automática. Explica qué información falta y qué dirección podría tener el sesgo en el resultado concreto. Tampoco interpretes un valor de p pequeño como prueba de que no hubo sesgo. El tamaño del efecto, la precisión y el riesgo de sesgo responden a preguntas diferentes." ]},
+      {"title": "Usa el juicio en una síntesis", "paragraphs": [
+        "Al comparar estudios, presenta el juicio y sus razones junto con la estimación y el contexto. Una revisión sistemática puede integrar esos juicios al valorar la certeza de la evidencia, pero el riesgo de sesgo de un ensayo no equivale por sí solo a la certeza de todo un conjunto de estudios. Para un trabajo formal, sigue la herramienta y el entrenamiento metodológico que pida la asignatura o el protocolo de revisión." ]}
+    ],
+    "sources": [
+      {"label": "Cochrane · Manual, capítulo de riesgo de sesgo en ensayos", "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"},
+      {"label": "Cochrane · Herramienta RoB 2", "url": "https://methods.cochrane.org/bias/resources/rob-2-revised-cochrane-risk-bias-tool-randomized-trials"}
+    ],
+    "related": ["interpretar-certeza-evidencia-grade", "leer-criticamente-un-articulo"]
+  }
+]
